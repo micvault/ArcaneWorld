@@ -110,8 +110,8 @@
       "mobs",
       "worldgen"
     ],
-    "entryCount": 0,
-    "documented": false
+    "entryCount": 12,
+    "documented": true
   },
   {
     "id": "goblintraders",

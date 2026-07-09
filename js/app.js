@@ -81,14 +81,16 @@ function handleEsc(e) {
 const wikiBases = {
   'alexs-mobs': 'https://alexs-mobs-unofficial.fandom.com/wiki/',
   'ice-and-fire': 'https://ice-and-fire-mod.fandom.com/wiki/',
-  'mowzies-mobs': 'https://mowziesmobs.fandom.com/wiki/'
+  'mowzies-mobs': 'https://mowziesmobs.fandom.com/wiki/',
+  'friends-and-foes-forge': 'https://github.com/Faboslav/friends-and-foes/wiki/'
 };
 
 function getWikiUrl(mob) {
+  if (mob.wikiUrl) return mob.wikiUrl;
   const base = wikiBases[mob.modId];
   if (!base) return null;
   
-  // Custom redirects for disambiguation pages on Fandom
+  // Custom redirects for disambiguation pages
   const overrides = {
     'blobfish': 'Blobfish_(mob)',
     'cosmic-cod': 'Cosmic_Cod_(mob)',
@@ -97,7 +99,20 @@ function getWikiUrl(mob) {
     'frostmaw': 'Frostmaws',
     'umvuthi-the-sunbird': 'Umvuthi,_the_Sunbird',
     'tongbi-the-sculptor': 'Tongbi,_the_Sculptor',
-    'elokosa': 'Upcoming_features'
+    'elokosa': 'Upcoming_features',
+    // Friends & Foes
+    'copper_golem': 'Copper-Golem',
+    'tuff_golem': 'Tuff-Golem',
+    'zombie_horse': 'Home',
+    'mauler': 'Mauler-(The-Great-Hunger)',
+    'beekeeper': 'Beekeeper',
+    'crab': 'Home',
+    'glare': 'Glare',
+    'moobloom': 'Moobloom',
+    'rascal': 'Rascal',
+    'iceologer': 'Iceologer',
+    'illusioner': 'Illusioner',
+    'wildfire': 'Wildfire'
   };
   
   let pageName = overrides[mob.id] || mob.name.replace(/\s+/g, '_');

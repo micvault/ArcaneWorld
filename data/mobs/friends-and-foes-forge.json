@@ -1,0 +1,407 @@
+{
+  "modId": "friends-and-foes-forge",
+  "modName": "Friends&Foes (Forge/NeoForge)",
+  "mobs": [
+    {
+      "id": "copper_golem",
+      "name": "Copper Golem",
+      "type": "passive",
+      "biomes": [
+        "Villages",
+        "Ancient Cities",
+        "Player-built"
+      ],
+      "health": 10,
+      "behavior": "A small passive mob that randomly presses nearby copper buttons. Spins its head for fun and wanders around the world. Slowly oxidizes through four stages, becoming slower with each stage until it freezes into a statue in the final oxidized state.",
+      "drops": [
+        {
+          "item": "Copper Ingot",
+          "chance": "100%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Created by stacking a copper block, carved pumpkin or jack o'lantern, and lightning rod on top. Can be waxed with honeycomb to prevent oxidation. Use an axe to scrape oxidation stages. Heal with copper ingots (+5 HP each). Two oxidized golems can also be found in village Copper Golem Workstation structures.",
+      "tameable": false,
+      "breedable": false,
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/copper_golem_2.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Copper-Golem",
+      "tags": [
+        "passive",
+        "utility",
+        "golem",
+        "constructed"
+      ]
+    },
+    {
+      "id": "crab",
+      "name": "Crab",
+      "type": "passive",
+      "biomes": [
+        "Mangrove Swamp",
+        "Beach"
+      ],
+      "health": 10,
+      "behavior": "A passive crustacean that scuttles along beaches and mangrove swamps. Waves its large claw and is capable of climbing mangrove roots and other surfaces. Occasionally burrows into sand.",
+      "drops": [
+        {
+          "item": "Crab Claw",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "The Crab Claw drop is used to brew a Potion of Reach, extending the player's block placement and breaking range. Crabs are breedable using kelp.",
+      "tameable": false,
+      "breedable": true,
+      "breedingItem": "Kelp",
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/crab_1.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Crab",
+      "tags": [
+        "passive",
+        "swamp",
+        "beach",
+        "breedable"
+      ]
+    },
+    {
+      "id": "glare",
+      "name": "Glare",
+      "type": "neutral",
+      "biomes": [
+        "Lush Caves"
+      ],
+      "health": 8,
+      "behavior": "A small floating, mossy companion that spawns in lush caves (light level 1 or higher). Untamed glares avoid dark areas. When tamed, it will fly toward dark spots within 8 blocks and become grumpy, alerting its owner that hostile mobs can spawn there. Feeds on cave vine glow berries within 12 blocks.",
+      "drops": [
+        {
+          "item": "Glow Berries",
+          "chance": "100%",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Max glow berry drops increased by 1 per level of Looting (up to 0-5 with Looting III).",
+      "tameable": true,
+      "tamingItem": "Glow Berries",
+      "tamingChance": "1/3",
+      "breedable": true,
+      "breedingItem": "Glow Berries",
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/glare_1.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Glare",
+      "tags": [
+        "neutral",
+        "caves",
+        "companion",
+        "tameable",
+        "breedable"
+      ]
+    },
+    {
+      "id": "moobloom",
+      "name": "Moobloom",
+      "type": "passive",
+      "biomes": [
+        "Flower Forest",
+        "Meadow"
+      ],
+      "health": 10,
+      "behavior": "A flower-covered cow variant that leaves a trail of yellow Buttercup flowers as it walks. Has a symbiotic relationship with Bees, which are attracted to it and can pollinate from it. Behaves like a standard cow otherwise.",
+      "drops": [
+        {
+          "item": "Raw Beef",
+          "chance": "100%",
+          "amount": "1-3"
+        },
+        {
+          "item": "Leather",
+          "chance": "100%",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Can be milked with a bucket to obtain Milk. Shearing a Moobloom yields Buttercup flowers and converts it into a regular cow. Bred using wheat. Part of the Moobloom, Beekeeper, Bee ecosystem in the mod.",
+      "tameable": false,
+      "breedable": true,
+      "breedingItem": "Wheat",
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/moobloom_2.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Moobloom",
+      "tags": [
+        "passive",
+        "forest",
+        "meadow",
+        "breedable",
+        "cow"
+      ]
+    },
+    {
+      "id": "rascal",
+      "name": "Rascal",
+      "type": "passive",
+      "biomes": [
+        "Mineshaft"
+      ],
+      "health": 20,
+      "behavior": "A shy passive mob exclusive to mineshafts that plays hide-and-seek with the player. If a player finds the Rascal three times, it rewards them with a bundle containing helpful items. The Rascal wanders randomly inside mineshafts and will vanish if attacked by a mob or player.",
+      "drops": [
+        {
+          "item": "Bundle (Reward)",
+          "chance": "100% (after found 3x)",
+          "amount": "1"
+        }
+      ],
+      "notes": "If damaged, the Rascal disappears, resetting the hide-and-seek counter. It does not naturally despawn; it only disappears when damaged.",
+      "tameable": false,
+      "breedable": false,
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/rascal_2.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Rascal",
+      "tags": [
+        "passive",
+        "underground",
+        "mineshaft",
+        "reward"
+      ]
+    },
+    {
+      "id": "tuff_golem",
+      "name": "Tuff Golem",
+      "type": "passive",
+      "biomes": [
+        "Player-built"
+      ],
+      "health": 20,
+      "behavior": "A statue-like utility golem that alternates between standing still as a display statue and waking up to roam and interact with the world. When active, it picks up nearby dropped items to display them on its body, then returns to sleep. Waxing with honeycomb locks it in its current pose permanently.",
+      "drops": [
+        {
+          "item": "Tuff",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Constructed by the player using tuff blocks, wool (for the cloak color), and a carved pumpkin or jack o'lantern on top. Use honeycomb to wax it and lock its pose.",
+      "tameable": false,
+      "breedable": false,
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_1.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Tuff-Golem",
+      "tags": [
+        "passive",
+        "utility",
+        "golem",
+        "constructed"
+      ]
+    },
+    {
+      "id": "iceologer",
+      "name": "Iceologer",
+      "type": "hostile",
+      "biomes": [
+        "Iceologer Cabin (Mountain peaks)",
+        "Raids (wave 5+)"
+      ],
+      "health": 24,
+      "behavior": "A hostile spell-casting illager armed with ice magic. Found in Iceologer Cabin structures and during raids from wave 5 and above. Maintains distance from players—retreating when approached, advancing when the player retreats. Casts two ice spells: one that freezes/slows its target, and one that summons a large ice chunk directly above the player, which falls and crushes all targets below.",
+      "drops": [
+        {
+          "item": "Totem of Freezing",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Blue Ice",
+          "chance": "100%",
+          "amount": "0-2"
+        },
+        {
+          "item": "Emerald",
+          "chance": "if killed by player",
+          "amount": "0-1"
+        },
+        {
+          "item": "Ominous Banner",
+          "chance": "if raid wave leader",
+          "amount": "1"
+        }
+      ],
+      "notes": "Looting enchantment increases blue ice and emerald drops (max 0-5 and 0-4 respectively). Cannot spawn in raids on Easy difficulty. Ice chunks break on tall structures and can harm other mobs. Also drops 5 XP when killed by a player or tamed wolf.",
+      "tameable": false,
+      "breedable": false,
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/iceologer_1.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Iceologer",
+      "tags": [
+        "hostile",
+        "mountains",
+        "illager",
+        "spellcaster",
+        "raid"
+      ]
+    },
+    {
+      "id": "illusioner",
+      "name": "Illusioner",
+      "type": "hostile",
+      "biomes": [
+        "Illusioner Shack",
+        "Raids (wave 5+)"
+      ],
+      "health": 32,
+      "behavior": "A hostile spell-casting illager armed with a bow. Found in Illusioner Shack structures and raids from wave 5 onward. Fires one arrow per second and uses two spells: casts Blindness on the target (only once per engagement on regional difficulty >2), and when hit, teleports away, becomes invisible for 3 seconds, and summons 8 illusions of itself arranged in a circle. Illusions attack the same target and disappear after taking one hit. All illusions vanish when the real Illusioner dies.",
+      "drops": [
+        {
+          "item": "Totem of Illusion",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Arrow",
+          "chance": "100%",
+          "amount": "0-2"
+        },
+        {
+          "item": "Emerald",
+          "chance": "if killed by player",
+          "amount": "0-1"
+        },
+        {
+          "item": "Ominous Banner",
+          "chance": "if raid wave leader",
+          "amount": "1"
+        }
+      ],
+      "notes": "Looting increases arrow drops (max 0-5) and emerald drops (max 0-4). Illusioner spawned in the Shack does not despawn naturally. Cannot spawn in Easy difficulty raids. Drops 5 XP when killed by player or tamed wolf.",
+      "tameable": false,
+      "breedable": false,
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/illusioner_2.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Illusioner",
+      "tags": [
+        "hostile",
+        "illager",
+        "spellcaster",
+        "raid",
+        "forest"
+      ]
+    },
+    {
+      "id": "wildfire",
+      "name": "Wildfire",
+      "type": "hostile",
+      "biomes": [
+        "Citadel (Nether)"
+      ],
+      "health": 100,
+      "behavior": "A powerful Nether boss protected by four rotating heat shield panels that must be destroyed to deal damage to its core. Attacks with rapid fireballs and large shockwave bursts, and can summon Blazes as reinforcements. The shields regenerate if not destroyed fast enough.",
+      "drops": [
+        {
+          "item": "Wildfire Crown",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Blaze Rod",
+          "chance": "100%",
+          "amount": "2-4"
+        },
+        {
+          "item": "Blaze Powder",
+          "chance": "100%",
+          "amount": "4-8"
+        }
+      ],
+      "notes": "Found in the Citadel structure in the Nether. Wearing the Wildfire Crown grants fire resistance and the ability to use shockwave abilities. The four heat shields must be destroyed to expose and damage the Wildfire's core.",
+      "tameable": false,
+      "breedable": false,
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/wildfire_2.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Wildfire",
+      "tags": [
+        "hostile",
+        "boss",
+        "nether",
+        "citadel",
+        "fire"
+      ]
+    },
+    {
+      "id": "zombie_horse",
+      "name": "Zombie Horse",
+      "type": "passive",
+      "biomes": [
+        "Plains",
+        "Savanna",
+        "Desert"
+      ],
+      "health": 15,
+      "behavior": "An undead horse variant that now spawns naturally in the world (a feature restored by this mod). Wanders passively and can be tamed and ridden. May occasionally be ridden by a Zombie Horseman.",
+      "drops": [
+        {
+          "item": "Rotten Flesh",
+          "chance": "100%",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "This mod restores the natural spawning of Zombie Horses that was removed from vanilla Minecraft. Can be tamed by hand-feeding (like a normal horse) but cannot wear armor. Considered undead for gameplay purposes.",
+      "tameable": true,
+      "tamingItem": "None (hand-tame by mounting)",
+      "breedable": false,
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/zombie_horse_1.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Zombie-Horse",
+      "tags": [
+        "passive",
+        "undead",
+        "mount",
+        "tameable"
+      ]
+    },
+    {
+      "id": "beekeeper",
+      "name": "Beekeeper",
+      "type": "passive",
+      "biomes": [
+        "Plains village",
+        "Savanna village",
+        "Taiga village"
+      ],
+      "health": 20,
+      "behavior": "A new villager profession dedicated to apiculture. Found in the Beekeeper Area structure that generates as part of plains, savanna, and taiga villages. When the assigned Beehive has a honey level of 5, the Beekeeper shears it to collect honeycombs. Completes the mod's Moobloom-Buttercup-Bee ecosystem.",
+      "drops": [],
+      "notes": "Workstation block is the Beehive. Unemployed villagers can take the Beekeeper profession. Trades include: Buttercup, Dandelion, Sunflower → Emeralds; Glass Bottle → Emerald; Emerald → Honey Bottle; Emerald → Honey Block; Emerald → Honeycomb; Emerald → Honeycomb Block.",
+      "tameable": false,
+      "breedable": false,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6gw_i1iQisqJJ8kHmQ5NNdyqOwMKdlMyBMF4P5QsTvJS-9Pr5D6LufgE&s=10",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Beekeeper",
+      "tags": [
+        "passive",
+        "villager",
+        "trader",
+        "plains",
+        "savanna",
+        "taiga"
+      ]
+    },
+    {
+      "id": "mauler",
+      "name": "Mauler (The Great Hunger)",
+      "type": "neutral",
+      "biomes": [
+        "Savanna",
+        "Badlands",
+        "Desert"
+      ],
+      "health": 14,
+      "behavior": "A small neutral mob inspired by the Great Hunger from the 2017 mob vote. Spawns on the surface in savanna, badlands, and desert biomes. Hunts small prey (chickens, rabbits, frogs, baby zombies, small slimes) and can burrow into the ground to ambush targets. Grows larger the more XP it stores. Becomes hostile toward any mob or player that attacks it.",
+      "drops": [
+        {
+          "item": "Stored Experience",
+          "chance": "100%",
+          "amount": "all stored XP as orbs"
+        }
+      ],
+      "notes": "Right-click a Mauler with an enchanted item or book to feed it — it eats the item and stores its XP. Right-click with empty glass bottle(s) to extract stored XP as Bottles o' Enchanting. The Mauler's size scales with how much XP it has stored. Biome variants have different appearances.",
+      "tameable": false,
+      "breedable": false,
+      "image": "https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/mauler_2.webp",
+      "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/Mauler-(The-Great-Hunger)",
+      "tags": [
+        "neutral",
+        "savanna",
+        "desert",
+        "badlands",
+        "xp-storage"
+      ]
+    }
+  ]
+}
