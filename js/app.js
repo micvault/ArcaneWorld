@@ -237,9 +237,15 @@ async function initIndexPage() {
   const modsListContainer = $('#mods-homepage-list');
   if (modsListContainer && modsList) {
     modsListContainer.innerHTML = '';
-    modsList.forEach((mod, idx) => {
-      const modCount = mobsDatabase.filter(m => m.modId === mod.id).length;
-      
+    
+    // Sort: Documented first, then alphabetically by name
+    const sortedMods = [...modsList].sort((a, b) => {
+      if (a.documented && !b.documented) return -1;
+      if (!a.documented && b.documented) return 1;
+      return a.name.localeCompare(b.name);
+    });
+
+    sortedMods.forEach((mod, idx) => {
       const card = document.createElement('div');
       card.className = 'mod-card-horizontal';
       card.style.animationDelay = `${idx * 0.05}s`;
@@ -259,7 +265,9 @@ async function initIndexPage() {
         <div class="mod-card-horizontal__content">
           <div class="mod-card-horizontal__title-row">
             <h3 class="mod-card-horizontal__title">${mod.name}</h3>
-            ${mod.featured ? '<span class="tag tag--boss" style="font-size:0.6rem;padding:2px 8px;border-radius:4px;">Featured</span>' : ''}
+            ${mod.documented 
+              ? '<span class="tag tag--passive" style="font-size:0.6rem;padding:2px 8px;border-radius:4px;text-transform:uppercase;">Documented</span>' 
+              : '<span class="tag tag--default" style="font-size:0.6rem;padding:2px 8px;border-radius:4px;text-transform:uppercase;background:rgba(255,255,255,0.06);color:var(--text-muted);border:1px solid rgba(255,255,255,0.06);">Undocumented</span>'}
           </div>
           <p class="mod-card-horizontal__description">${mod.description}</p>
           <div class="mod-card-horizontal__tags">

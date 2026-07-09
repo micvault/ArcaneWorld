@@ -6,9 +6,11 @@
     "icon": "https://cdn.modrinth.com/data/2cMuAZAp/fbe04602fb0fb336be05e7c40378156b49d50156_96.webp",
     "emoji": "🦎",
     "description": "Adds a wide variety of unique mobs with complex behaviors, drops, and interactions.",
-    "categories": ["mobs"],
+    "categories": [
+      "mobs"
+    ],
     "entryCount": 90,
-    "featured": true
+    "documented": true
   },
   {
     "id": "ice-and-fire",
@@ -17,8 +19,243 @@
     "icon": "https://cdn.modrinth.com/data/VpmCsizY/be6e93e98c3676ffc9216a7eb18fa70d48098502_96.webp",
     "emoji": "🐉",
     "description": "Adds mythical creatures like dragons, sea serpents, hippogryphs, and more.",
-    "categories": ["mobs", "boss"],
+    "categories": [
+      "mobs",
+      "boss"
+    ],
     "entryCount": 18,
-    "featured": true
+    "documented": true
+  },
+  {
+    "id": "bossesrise",
+    "name": "Bosses'Rise",
+    "slug": "bossesrise",
+    "icon": "https://cdn.modrinth.com/data/q2bV1Tm1/41d0f94487ef4a65de01026a13cc0932a7daf56f_96.webp",
+    "emoji": "🔮",
+    "description": "🐉 Bring Souls-like Bosses into your world",
+    "categories": [
+      "mobs",
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "the-bumblezone",
+    "name": "The Bumblezone - NeoForge/Forge",
+    "slug": "the-bumblezone",
+    "icon": "https://cdn.modrinth.com/data/38tpSycf/df51606c81b979611259890f4a9bb68e4c45aeb9.png",
+    "emoji": "🔮",
+    "description": "An unBEElievable dimension full of bees that becomes REALLY angry if you take their honey!",
+    "categories": [
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "deep-aether",
+    "name": "Deep Aether",
+    "slug": "deep-aether",
+    "icon": "https://cdn.modrinth.com/data/gcHIih5B/4c6fe24090f1f247b0ae0fcbcd3f532329d4e9ea_96.webp",
+    "emoji": "🔮",
+    "description": "Deep Aether is an addon for the original version of The Aether mod. It aims to add lots of new features to give players a chance to venture deeper into the Aether dimension, while also maintaining its original style.",
+    "categories": [
+      "adventure",
+      "mobs",
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "deeperdarker",
+    "name": "Deeper and Darker",
+    "slug": "deeperdarker",
+    "icon": "https://cdn.modrinth.com/data/fnAffV0n/be8023f374038c6bd8a52a0e5b2cbc4eb1a37746_96.webp",
+    "emoji": "🔮",
+    "description": "A Minecraft mod which features more blocks, items, armors, and hidden mysteries to complement the Deep Dark biome.",
+    "categories": [
+      "adventure",
+      "mobs",
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "eternal-nether",
+    "name": "Eternal Nether",
+    "slug": "eternal-nether",
+    "icon": "https://cdn.modrinth.com/data/s6R4jmL8/cd258579b012c6c7f9088538e88bff8245c6b63c_96.webp",
+    "emoji": "🔮",
+    "description": "New structures, mobs, and many Nether adventures await! A continuation of Bygone Nether by Izofar.",
+    "categories": [
+      "adventure",
+      "mobs",
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "friends-and-foes-forge",
+    "name": "Friends&Foes (Forge/NeoForge)",
+    "slug": "friends-and-foes-forge",
+    "icon": "https://cdn.modrinth.com/data/BOCJKD49/0d5db692d86ca2f99935ebc01123d4c55a714122_96.webp",
+    "emoji": "🔮",
+    "description": "Adds outvoted and forgotten mobs from the mob vote, expanding on their original concepts and adding new vanilla-like features. The mod includes: Copper Golem, Crab, Glare, Moobloom, Iceologer, Rascal, Tuff Golem, Wildfire, Illusioner, Zombie Horse",
+    "categories": [
+      "adventure",
+      "mobs",
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "goblintraders",
+    "name": "Goblin Traders",
+    "slug": "goblintraders",
+    "icon": "https://media.forgecdn.net/avatars/thumbnails/871/321/256/256/638288811545199466.png",
+    "emoji": "🔮",
+    "description": "Adds unique goblin traders that spawn underground or in the nether, offering valuable and rare custom trades.",
+    "categories": [
+      "mobs"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "illager-invasion",
+    "name": "Illager Invasion",
+    "slug": "illager-invasion",
+    "icon": "https://cdn.modrinth.com/data/jSV9w0J5/03f8cea7f5184d88454f7bf63f2b3c3a85577b1e_96.webp",
+    "emoji": "🔮",
+    "description": "The illagers are back! Be ready to fight new foes. A port of Illager Expansion.",
+    "categories": [
+      "adventure",
+      "mobs",
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "it-takes-a-pillage-continuation",
+    "name": "It Takes a Pillage Continuation",
+    "slug": "it-takes-a-pillage-continuation",
+    "icon": "https://cdn.modrinth.com/data/QOJOg1gE/305970c55e689be5950c9cdf60fa08c49c8cad7b_96.webp",
+    "emoji": "🔮",
+    "description": "The Pillagers have expanded their Civilization! They have set up encampments and fortresses all over the world! Do you have what it takes to overcome these new threats, and seize their precious loot?",
+    "categories": [
+      "adventure",
+      "mobs",
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "l_enders-cataclysm",
+    "name": "L_Ender's Cataclysm",
+    "slug": "l_enders-cataclysm",
+    "icon": "https://cdn.modrinth.com/data/46KJle7n/4de43b519c4b4ce09c5a3155e908da446dbf455a_96.webp",
+    "emoji": "🔮",
+    "description": "Cataclysm is a mod that adds difficult dungeons, challenging boss-fights and powerful items.",
+    "categories": [
+      "adventure",
+      "equipment",
+      "mobs"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "mowzies-mobs",
+    "name": "Mowzie's Mobs",
+    "slug": "mowzies-mobs",
+    "icon": "https://cdn.modrinth.com/data/BFbX9xcm/9a003725e2cf1cbe4e42807d394b87710b5c3e4d.png",
+    "emoji": "🔮",
+    "description": "Mowzie's Mobs adds a variety of fictional creatures to Minecraft, priding itself in unique AI, rich atmosphere, and fluid animations. Prove your might against new bosses and enemies and claim their magical abilities as your own.",
+    "categories": [
+      "adventure",
+      "magic",
+      "mobs"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "mutant-monsters",
+    "name": "Mutant Monsters",
+    "slug": "mutant-monsters",
+    "icon": "https://cdn.modrinth.com/data/derP0ten/56c47fb666da324d4c094465b6544fe970e0e064_96.webp",
+    "emoji": "🔮",
+    "description": "The mutants are back! Face scary creatures and powerful beasts like never before.",
+    "categories": [
+      "mobs"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "piglin-proliferation",
+    "name": "Piglin Proliferation",
+    "slug": "piglin-proliferation",
+    "icon": "https://cdn.modrinth.com/data/iRE67WIn/93d414a8f3194382e633a55c1af3500c4f67a00c_96.webp",
+    "emoji": "🔮",
+    "description": "Diversifies Piglins by giving unique features to their vanilla variants, and adds new Piglin types to fill specific gameplay niches.",
+    "categories": [
+      "adventure",
+      "mobs"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "twilightforest",
+    "name": "The Twilight Forest",
+    "slug": "twilightforest",
+    "icon": "https://media.forgecdn.net/avatars/thumbnails/66/370/64/64/635352783063286431.png",
+    "emoji": "🔮",
+    "description": "Explore a massive, dim forest dimension filled with unique dungeons, boss battle structures, and magical relics.",
+    "categories": [
+      "mobs",
+      "boss",
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "the-undergarden",
+    "name": "The Undergarden",
+    "slug": "the-undergarden",
+    "icon": "https://cdn.modrinth.com/data/Ejfl5qDL/443e97da9d964660d4e7dca17fc8e28a8e9e667f_96.webp",
+    "emoji": "🔮",
+    "description": "Deep underground, a forgotten land awaits.",
+    "categories": [
+      "adventure",
+      "equipment",
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "variants-and-ventures",
+    "name": "Variants&Ventures",
+    "slug": "variants-and-ventures",
+    "icon": "https://cdn.modrinth.com/data/lNDRiXkY/bd6e91737946cf99c155c94108e98df8248e3078_96.webp",
+    "emoji": "🔮",
+    "description": "Adds multiple new mob variants seamlessly integrated into your Minecraft world.",
+    "categories": [
+      "adventure",
+      "mobs",
+      "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
   }
 ]
