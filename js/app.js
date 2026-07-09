@@ -1,5 +1,5 @@
 /**
- * ArcaneMC Wiki — Core JavaScript (Unified SPA Database)
+ * Arcane World Wiki — Core JavaScript (Unified SPA Database)
  * Handles: data loading, hash-based routing, aggregations, filtering, global search, modals
  */
 
@@ -447,7 +447,7 @@ async function initSearchPage() {
 
     resultsContainer.innerHTML = matched.map(e => `
       <div class="search-result-item" id="search-result-${e.id}">
-        <span class="search-result-item__icon">${e.modIcon || '🔮'}</span>
+        <span class="search-result-item__icon">${e.modEmoji || '🔮'}</span>
         <div class="search-result-item__body">
           <div class="search-result-item__name">${e.name}</div>
           <div class="search-result-item__meta">
