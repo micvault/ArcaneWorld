@@ -103,13 +103,16 @@ function getWikiUrl(mob) {
 // =============================================
 function buildMobDetail(mob) {
   const typeTag = buildTag(mob.type.toUpperCase(), typeClass(mob.type));
-  const modTag = buildTag(`${mob.modEmoji || '🔮'} ${mob.modName}`, 'mod');
+  const modIconHTML = (mob.modIcon && mob.modIcon.startsWith('http'))
+    ? `<img src="${mob.modIcon}" alt="${mob.modName}" style="width:12px;height:12px;object-fit:contain;margin-right:6px;border-radius:2px;display:inline-block;vertical-align:middle;" />`
+    : `${mob.modEmoji || '🔮'} `;
+  const modTag = buildTag(`${modIconHTML}${mob.modName}`, 'mod');
   const extraTags = (mob.tags || []).map(t => buildTag(t, typeClass(t))).join('');
   
   const wikiUrl = getWikiUrl(mob);
   const wikiButtonHTML = wikiUrl ? `
     <a href="${wikiUrl}" target="_blank" rel="noopener noreferrer" class="btn-wiki">
-      📖 View Official Wiki Page ↗
+      View Official Wiki Page ↗
     </a>
   ` : '';
 
@@ -337,7 +340,10 @@ async function initMobsPage() {
       card.className = `mob-card animate-fadeup`;
       card.style.animationDelay = `${i * 0.03}s`;
       const typeTag = buildTag(mob.type.toUpperCase(), typeClass(mob.type));
-      const modTag = buildTag(`${mob.modEmoji || '🔮'} ${mob.modName}`, 'mod');
+      const modIconHTML = (mob.modIcon && mob.modIcon.startsWith('http'))
+        ? `<img src="${mob.modIcon}" alt="${mob.modName}" style="width:12px;height:12px;object-fit:contain;margin-right:6px;border-radius:2px;display:inline-block;vertical-align:middle;" />`
+        : `${mob.modEmoji || '🔮'} `;
+      const modTag = buildTag(`${modIconHTML}${mob.modName}`, 'mod');
       const extraTags = (mob.tags || []).map(t => buildTag(t, typeClass(t))).join('');
 
       const cardImageHTML = mob.image ? `
@@ -445,18 +451,23 @@ async function initSearchPage() {
       return;
     }
 
-    resultsContainer.innerHTML = matched.map(e => `
-      <div class="search-result-item" id="search-result-${e.id}">
-        <span class="search-result-item__icon">${e.modEmoji || '🔮'}</span>
-        <div class="search-result-item__body">
-          <div class="search-result-item__name">${e.name}</div>
-          <div class="search-result-item__meta">
-            ${e.modName} · ${buildTag(e.type, typeClass(e.type))} · ${e.biomes.join(', ') || 'Unknown biome'}
+    resultsContainer.innerHTML = matched.map(e => {
+      const iconHTML = (e.modIcon && e.modIcon.startsWith('http'))
+        ? `<img src="${e.modIcon}" alt="${e.modName}" style="width:20px;height:20px;object-fit:contain;border-radius:3px;" />`
+        : `<span>${e.modEmoji || '🔮'}</span>`;
+      return `
+        <div class="search-result-item" id="search-result-${e.id}">
+          <span class="search-result-item__icon" style="display:flex;align-items:center;justify-content:center;">${iconHTML}</span>
+          <div class="search-result-item__body">
+            <div class="search-result-item__name">${e.name}</div>
+            <div class="search-result-item__meta">
+              ${e.modName} · ${buildTag(e.type, typeClass(e.type))} · ${e.biomes.join(', ') || 'Unknown biome'}
+            </div>
           </div>
+          <span class="search-result-item__arrow">→</span>
         </div>
-        <span class="search-result-item__arrow">→</span>
-      </div>
-    `).join('');
+      `;
+    }).join('');
 
     // Attach click events on search list elements to trigger modal directly
     matched.forEach(e => {
