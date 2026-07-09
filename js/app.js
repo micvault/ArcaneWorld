@@ -312,14 +312,16 @@ async function initMobsPage() {
     if (modsList) {
       modsList.forEach(mod => {
         const modCount = mobsDatabase.filter(m => m.modId === mod.id).length;
-        select.innerHTML += `<option value="${mod.slug}">${mod.emoji || '🔮'} ${mod.name} (${modCount})</option>`;
+        if (modCount > 0) {
+          select.innerHTML += `<option value="${mod.slug}">${mod.emoji || '🔮'} ${mod.name} (${modCount})</option>`;
+        }
       });
     }
     select.value = selectedMod; // Reflect preselected mod
   }
 
   function getFilteredMobs() {
-    return mobsDatabase.filter(mob => {
+    const filtered = mobsDatabase.filter(mob => {
       const matchMod = selectedMod === 'all' || mob.modSlug === selectedMod;
       const matchType = selectedType === 'all' || 
                         (selectedType === 'tameable' ? (mob.tags || []).includes('tameable') : mob.type === selectedType);
@@ -330,6 +332,9 @@ async function initMobsPage() {
         (mob.biomes || []).some(b => b.toLowerCase().includes(searchQuery));
       return matchMod && matchType && matchSearch;
     });
+    
+    // Sort alphabetically by name
+    return filtered.sort((a, b) => a.name.localeCompare(b.name));
   }
 
   function renderMobGrid() {
