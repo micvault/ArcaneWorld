@@ -183,8 +183,8 @@
       "magic",
       "mobs"
     ],
-    "entryCount": 0,
-    "documented": false
+    "entryCount": 15,
+    "documented": true
   },
   {
     "id": "mutant-monsters",
@@ -254,6 +254,21 @@
       "adventure",
       "mobs",
       "worldgen"
+    ],
+    "entryCount": 0,
+    "documented": false
+  },
+  {
+    "id": "irons-spells-n-spellbooks",
+    "name": "Iron's Spells 'n Spellbooks",
+    "slug": "irons-spells-n-spellbooks",
+    "icon": "https://cdn.modrinth.com/data/s4OWxYQQ/6a1f5c6adb434a6c56c1975af6f4fbde3ba907ff.png",
+    "emoji": "🪄",
+    "description": "A magic mod bringing back the classic RPG spellcasting fantasy.",
+    "categories": [
+      "adventure",
+      "equipment",
+      "magic"
     ],
     "entryCount": 0,
     "documented": false

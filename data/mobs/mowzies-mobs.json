@@ -1,0 +1,382 @@
+{
+  "modId": "mowzies-mobs",
+  "modName": "Mowzie's Mobs",
+  "icon": "🔮",
+  "description": "Mowzie's Mobs adds a variety of fictional creatures to Minecraft, priding itself in unique AI, rich atmosphere, and fluid animations. Prove your might against new bosses and enemies and claim their magical abilities as your own.",
+  "mobs": [
+    {
+      "id": "foliaath",
+      "name": "Foliaath",
+      "type": "hostile",
+      "biomes": [
+        "Jungle",
+        "Jungle Hills",
+        "Modified Jungle"
+      ],
+      "health": 10,
+      "behavior": "Hostile carnivorous plant that disguises itself as a fern. Lunges forward to bite anything nearby when approached.",
+      "drops": [
+        {
+          "item": "Foliaath Seed",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Needs to be fed meat (like cows, sheep, or players) to grow. Only vulnerable when its mouth is open during an attack.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/b/b8/Foliaath_new.png",
+      "tags": [
+        "hostile",
+        "mobs"
+      ]
+    },
+    {
+      "id": "barakoa",
+      "name": "Barakoa",
+      "type": "hostile",
+      "biomes": [
+        "Savanna",
+        "Savanna Plateau",
+        "Shattered Savanna"
+      ],
+      "health": 20,
+      "behavior": "Small, masked tribesmen that travel in packs, hunting players and other mobs with poison blowdarts and spears.",
+      "drops": [
+        {
+          "item": "Barakoa Mask",
+          "chance": "15%",
+          "amount": "1"
+        },
+        {
+          "item": "Bone",
+          "chance": "50%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Wears masks that determine their combat class: Fighter, Hunter, Healer, Chieftain, etc.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/e/e5/Barakoa.png",
+      "tags": [
+        "hostile",
+        "mobs"
+      ]
+    },
+    {
+      "id": "barako",
+      "name": "Barako, the Sun Chief",
+      "type": "boss",
+      "biomes": [
+        "Savanna",
+        "Savanna Plateau"
+      ],
+      "health": 140,
+      "behavior": "Boss mob that sits stationary on a throne in Barakoa villages, summoning followers and casting powerful solar spells.",
+      "drops": [
+        {
+          "item": "Sol Visage",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Tamed Barakoa will follow you and defend you if you wear the Sol Visage mask.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/5/56/Barako%2C_the_Sun_Chief.png",
+      "tags": [
+        "boss",
+        "mobs"
+      ]
+    },
+    {
+      "id": "ferrous-wroughtnaut",
+      "name": "Ferrous Wroughtnaut",
+      "type": "boss",
+      "biomes": [
+        "Caves",
+        "Underground"
+      ],
+      "health": 40,
+      "behavior": "Heavily armored knight boss immune to all frontal attacks. Attacks with slow but devastating ground slams.",
+      "drops": [
+        {
+          "item": "Wrought Helm",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Axe of a Thousand Metals",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Only vulnerable in the glowing crack on its back. Strike when its axe gets stuck in the ground.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/8/85/Metalus_tormalus.png",
+      "tags": [
+        "boss",
+        "mobs"
+      ]
+    },
+    {
+      "id": "grottol",
+      "name": "Grottol",
+      "type": "neutral",
+      "biomes": [
+        "Caves",
+        "Underground"
+      ],
+      "health": 20,
+      "behavior": "Fast, neutral crystalline mob that runs away quickly when approached or attacked.",
+      "drops": [
+        {
+          "item": "Diamond",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Can only be damaged effectively using a Pickaxe.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/0/01/Grottol.png",
+      "tags": [
+        "neutral",
+        "mobs"
+      ]
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern",
+      "type": "passive",
+      "biomes": [
+        "Roofed Forest",
+        "Dark Forest"
+      ],
+      "health": 4,
+      "behavior": "Peaceful glowing floating creature that lights up canopy forests at night.",
+      "drops": [
+        {
+          "item": "Glowstone Dust",
+          "chance": "100%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Attracted to light sources. Harmless and adds to atmospheric ambient lighting.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/f/f5/Lantern.png",
+      "tags": [
+        "passive",
+        "mobs"
+      ]
+    },
+    {
+      "id": "naga",
+      "name": "Naga",
+      "type": "hostile",
+      "biomes": [
+        "Extreme Hills",
+        "Mountains",
+        "Cliffs"
+      ],
+      "health": 30,
+      "behavior": "Winged, acid-spitting serpent that flies dynamically around cliffs and dives to bite.",
+      "drops": [
+        {
+          "item": "Naga Fang",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Drops its venomous tooth when killed, which can be crafted into a dagger.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/a/a5/Naga_New.webp",
+      "tags": [
+        "hostile",
+        "mobs"
+      ]
+    },
+    {
+      "id": "frostmaw",
+      "name": "Frostmaw",
+      "type": "boss",
+      "biomes": [
+        "Frozen Peaks",
+        "Snowy Slopes",
+        "Cold Biomes"
+      ],
+      "health": 250,
+      "behavior": "Large, dangerous yeti-like boss that sleeps near ice arches, guarding a magical ice crystal.",
+      "drops": [
+        {
+          "item": "Ice Crystal",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Unleashes freezing ice breath when awake. Stealing the crystal triggers immediate combat.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/9/95/260px-Entity_MOWM_Frostmaw.png",
+      "tags": [
+        "boss",
+        "mobs"
+      ]
+    },
+    {
+      "id": "umvuthana",
+      "name": "Umvuthana",
+      "type": "hostile",
+      "biomes": [
+        "Savanna",
+        "Jungle"
+      ],
+      "health": 30,
+      "behavior": "Hostile tribal creatures related to the Barakoa, using magic bone shields and spears to block attacks and strike in groups.",
+      "drops": [
+        {
+          "item": "Umvuthana Mask",
+          "chance": "15%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Extremely agile warriors that leap to flank targets and coordinates shield blocks.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/2/2b/Umvuthana%28Fear%29.png",
+      "tags": [
+        "hostile",
+        "mobs"
+      ]
+    },
+    {
+      "id": "umvuthana-crane",
+      "name": "Umvuthana Crane",
+      "type": "neutral",
+      "biomes": [
+        "Swamp",
+        "Jungle",
+        "Savanna"
+      ],
+      "health": 15,
+      "behavior": "Large, neutral bird creature that is farmed, tamed, and ridden as a mount by the Umvuthana.",
+      "drops": [
+        {
+          "item": "Feather",
+          "chance": "100%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Docile creatures that add ambient fauna to jungle and savanna wetlands.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/7/71/Umvuthana_Crane.png",
+      "tags": [
+        "neutral",
+        "mobs"
+      ]
+    },
+    {
+      "id": "umvuthana-raptor",
+      "name": "Umvuthana Raptor",
+      "type": "hostile",
+      "biomes": [
+        "Savanna",
+        "Jungle"
+      ],
+      "health": 25,
+      "behavior": "Hostile, predatory bipedal dinosaur mounts ridden by Umvuthana warriors in battle.",
+      "drops": [
+        {
+          "item": "Reptile Hide",
+          "chance": "50%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Fierce mount that attacks by jumping high and slamming down on prey with sharp claws.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/2/28/Umvuthana_raptor.png",
+      "tags": [
+        "hostile",
+        "mobs"
+      ]
+    },
+    {
+      "id": "umvuthi-the-sunbird",
+      "name": "Umvuthi, the Sunbird",
+      "type": "boss",
+      "biomes": [
+        "Savanna",
+        "High Peaks"
+      ],
+      "health": 120,
+      "behavior": "Grand solar bird boss associated with sun magic. Flies at high speeds and fires solar beams.",
+      "drops": [
+        {
+          "item": "Sunbird Feather",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Can harness solar flares to damage attackers and cast healing spells on itself.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/3/30/Umvuthi-the-sunbird.png",
+      "tags": [
+        "boss",
+        "mobs"
+      ]
+    },
+    {
+      "id": "tongbi-the-sculptor",
+      "name": "Tongbi, the Sculptor",
+      "type": "boss",
+      "biomes": [
+        "Earthrend Monasteries",
+        "Mountains"
+      ],
+      "health": 100,
+      "behavior": "Boss. An ancient earth-shaping golem sculptor residing in the Earthrend Monastery, manipulating stones to crush trespassers.",
+      "drops": [
+        {
+          "item": "Sculptor's Staff",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Can only be challenged by offering a Bluff Rod. Teaches the player Geomancy upon defeat.",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.forgecdn.net%2Fattachments%2F1088%2F342%2Fsculptororthographic-png.png&n=-1",
+      "tags": [
+        "boss",
+        "mobs"
+      ]
+    },
+    {
+      "id": "bluff",
+      "name": "Bluff",
+      "type": "hostile",
+      "biomes": [
+        "Earthrend Monasteries",
+        "Mountains"
+      ],
+      "health": 20,
+      "behavior": "Like Blazes and Breezes, Bluffs are elemental magic given form. They throw rocks and hover, protecting areas of immense elemental power.",
+      "drops": [
+        {
+          "item": "Bluff Rod",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "They infested the Earthrend Monasteries after the monks disappeared. They drop Bluff Rods on death, which are used to repair Geomancy items and to start the Sculptor's test.",
+      "image": "https://static.wikia.nocookie.net/mowziesmobs/images/0/02/Bluff.png",
+      "tags": [
+        "hostile",
+        "mobs"
+      ]
+    },
+    {
+      "id": "elokosa",
+      "name": "Elokosa (Bilokosa)",
+      "type": "hostile",
+      "biomes": [
+        "Jungle"
+      ],
+      "health": 20,
+      "behavior": "Jungle pack hunters that lurk silently in the canopy during the day before transforming into terrifying, aggressive stalkers at night.",
+      "drops": [
+        {
+          "item": "Elokosa Paw",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Led by warlocks who wield moon magic. Their scythe-like tails are used for follow-up attacks. Drops the Elokosa Paw which applies effects based on the moon phase.",
+      "image": "https://i.imgur.com/QDFtmTI.png!",
+      "tags": [
+        "hostile",
+        "mobs"
+      ]
+    }
+  ]
+}

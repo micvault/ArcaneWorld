@@ -80,7 +80,8 @@ function handleEsc(e) {
 
 const wikiBases = {
   'alexs-mobs': 'https://alexs-mobs-unofficial.fandom.com/wiki/',
-  'ice-and-fire': 'https://ice-and-fire-mod.fandom.com/wiki/'
+  'ice-and-fire': 'https://ice-and-fire-mod.fandom.com/wiki/',
+  'mowzies-mobs': 'https://mowziesmobs.fandom.com/wiki/'
 };
 
 function getWikiUrl(mob) {
@@ -91,7 +92,12 @@ function getWikiUrl(mob) {
   const overrides = {
     'blobfish': 'Blobfish_(mob)',
     'cosmic-cod': 'Cosmic_Cod_(mob)',
-    'flying-fish': 'Flying_Fish_(mob)'
+    'flying-fish': 'Flying_Fish_(mob)',
+    'barakoa': 'Barakoas',
+    'frostmaw': 'Frostmaws',
+    'umvuthi-the-sunbird': 'Umvuthi,_the_Sunbird',
+    'tongbi-the-sculptor': 'Tongbi,_the_Sculptor',
+    'elokosa': 'Upcoming_features'
   };
   
   let pageName = overrides[mob.id] || mob.name.replace(/\s+/g, '_');
@@ -107,7 +113,7 @@ function buildMobDetail(mob) {
     ? `<img src="${mob.modIcon}" alt="${mob.modName}" style="width:12px;height:12px;object-fit:contain;margin-right:6px;border-radius:2px;display:inline-block;vertical-align:middle;" />`
     : `${mob.modEmoji || '🔮'} `;
   const modTag = buildTag(`${modIconHTML}${mob.modName}`, 'mod');
-  const extraTags = (mob.tags || []).map(t => buildTag(t, typeClass(t))).join('');
+  const extraTags = (mob.tags || []).filter(t => t.toLowerCase() !== mob.type.toLowerCase()).map(t => buildTag(t, typeClass(t))).join('');
   
   const wikiUrl = getWikiUrl(mob);
   const wikiButtonHTML = wikiUrl ? `
@@ -344,7 +350,7 @@ async function initMobsPage() {
         ? `<img src="${mob.modIcon}" alt="${mob.modName}" style="width:12px;height:12px;object-fit:contain;margin-right:6px;border-radius:2px;display:inline-block;vertical-align:middle;" />`
         : `${mob.modEmoji || '🔮'} `;
       const modTag = buildTag(`${modIconHTML}${mob.modName}`, 'mod');
-      const extraTags = (mob.tags || []).map(t => buildTag(t, typeClass(t))).join('');
+      const extraTags = (mob.tags || []).filter(t => t.toLowerCase() !== mob.type.toLowerCase()).map(t => buildTag(t, typeClass(t))).join('');
 
       const cardImageHTML = mob.image ? `
         <div class="mob-card__image-container">
