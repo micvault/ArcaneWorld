@@ -80,7 +80,7 @@ function handleEsc(e) {
 
 const wikiBases = {
   'alexs-mobs': 'https://alexs-mobs-unofficial.fandom.com/wiki/',
-  'ice-and-fire': 'https://iceandfire.fandom.com/wiki/'
+  'ice-and-fire': 'https://ice-and-fire-mod.fandom.com/wiki/'
 };
 
 function getWikiUrl(mob) {

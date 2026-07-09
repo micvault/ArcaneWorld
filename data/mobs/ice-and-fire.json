@@ -8,80 +8,553 @@
       "id": "fire-dragon",
       "name": "Fire Dragon",
       "type": "boss",
-      "biomes": ["Extreme Hills", "Roofed Forest", "Desert"],
-      "health": 200,
-      "behavior": "Extremely aggressive. Breathes fire in a wide cone. Has multiple attack stages as health decreases. Destroys terrain.",
-      "drops": [
-        { "item": "Dragon Skull", "chance": "100%", "amount": "1" },
-        { "item": "Dragon Scales", "chance": "100%", "amount": "5-12" },
-        { "item": "Dragon Blood", "chance": "100%", "amount": "1-3" },
-        { "item": "Dragon Heart", "chance": "25%", "amount": "1" }
+      "biomes": [
+        "Extreme Hills",
+        "Roofed Forest",
+        "Desert",
+        "Mesa"
       ],
-      "notes": "Fire Resistance is mandatory. Approach from behind or below. The tail sweeps are lethal at close range.",
-      "image": "assets/mobs/fire_dragon.png",
-      "tags": ["boss", "flying", "fire", "legendary", "tameable", "mountable"]
+      "health": 500,
+      "behavior": "Extremely aggressive boss. Breathes fire, bites, and tail-sweeps. Destroys terrain.",
+      "drops": [
+        {
+          "item": "Dragon Skull",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Fire Dragon Scales",
+          "chance": "100%",
+          "amount": "10-20"
+        },
+        {
+          "item": "Fire Dragon Blood",
+          "chance": "100%",
+          "amount": "1-3"
+        },
+        {
+          "item": "Dragon Heart",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Fire Resistance is mandatory. Obtained by hatching dragon eggs in fire. Can be tamed and ridden.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/2/2e/Fire_Dragon_V2.png",
+      "tags": [
+        "boss",
+        "flying",
+        "fire",
+        "legendary",
+        "tameable",
+        "mountable"
+      ]
     },
     {
       "id": "ice-dragon",
       "name": "Ice Dragon",
       "type": "boss",
-      "biomes": ["Ice Plains", "Cold Taiga", "Frozen Ocean"],
-      "health": 200,
-      "behavior": "Breathes a freezing beam that slows and deals heavy damage. Can summon ice spikes from the ground.",
-      "drops": [
-        { "item": "Dragon Skull", "chance": "100%", "amount": "1" },
-        { "item": "Dragon Scales", "chance": "100%", "amount": "5-12" },
-        { "item": "Dragon Blood", "chance": "100%", "amount": "1-3" },
-        { "item": "Dragon Heart", "chance": "25%", "amount": "1" }
+      "biomes": [
+        "Ice Plains",
+        "Cold Taiga",
+        "Frozen Ocean",
+        "Glacier"
       ],
-      "notes": "Frost Walker boots help. Stay mobile and dodge ice spike bursts. The freeze effect can pin you for seconds.",
-      "image": "assets/mobs/ice_dragon.png",
-      "tags": ["boss", "flying", "ice", "legendary", "tameable", "mountable"]
+      "health": 500,
+      "behavior": "Aggressive boss that breathes freezing ice beams. Freezes terrain and targets.",
+      "drops": [
+        {
+          "item": "Dragon Skull",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Ice Dragon Scales",
+          "chance": "100%",
+          "amount": "10-20"
+        },
+        {
+          "item": "Ice Dragon Blood",
+          "chance": "100%",
+          "amount": "1-3"
+        },
+        {
+          "item": "Dragon Heart",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Frost Walker boots help. Hatched by placing dragon eggs in water or ice to freeze. Can be tamed and ridden.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/9/91/Ice_Dragon_V2.png",
+      "tags": [
+        "boss",
+        "flying",
+        "ice",
+        "legendary",
+        "tameable",
+        "mountable"
+      ]
     },
     {
       "id": "lightning-dragon",
       "name": "Lightning Dragon",
       "type": "boss",
-      "biomes": ["Mesa", "Savanna Plateau"],
-      "health": 220,
-      "behavior": "Calls lightning strikes repeatedly. Immune to lightning. Fastest of all dragon types.",
-      "drops": [
-        { "item": "Dragon Skull", "chance": "100%", "amount": "1" },
-        { "item": "Dragon Scales", "chance": "100%", "amount": "5-12" },
-        { "item": "Lightning Dragon Blood", "chance": "100%", "amount": "1-3" }
+      "biomes": [
+        "Badlands",
+        "Savanna",
+        "Desert"
       ],
-      "notes": "Lightning rods do NOT stop it. Wear Netherite to resist, keep gaps for movement.",
-      "image": null,
-      "tags": ["boss", "flying", "lightning", "legendary", "tameable", "mountable"]
-    },
-    {
-      "id": "sea-serpent",
-      "name": "Sea Serpent",
-      "type": "hostile",
-      "biomes": ["Ocean", "Deep Ocean", "Frozen Ocean"],
-      "health": 120,
-      "behavior": "Lurks in deep water. Drags players underwater and constricts. Cannot be lured onto land easily.",
+      "health": 500,
+      "behavior": "Aggressive boss that strikes targets with devastating lightning streams.",
       "drops": [
-        { "item": "Sea Serpent Scale", "chance": "100%", "amount": "4-8" },
-        { "item": "Sea Serpent Fang", "chance": "60%", "amount": "1-3" }
+        {
+          "item": "Dragon Skull",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Lightning Dragon Scales",
+          "chance": "100%",
+          "amount": "10-20"
+        },
+        {
+          "item": "Lightning Dragon Blood",
+          "chance": "100%",
+          "amount": "1-3"
+        },
+        {
+          "item": "Dragon Heart",
+          "chance": "100%",
+          "amount": "1"
+        }
       ],
-      "notes": "Breathing potions are essential. The constrict attack deals massive continuous damage.",
-      "image": null,
-      "tags": ["aquatic", "hostile", "ocean"]
+      "notes": "Lightning rods do not stop it. Hatched by placing dragon eggs in rain. Can be tamed and ridden.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/8/87/Lightning_Dragon_V2.png",
+      "tags": [
+        "boss",
+        "flying",
+        "lightning",
+        "legendary",
+        "tameable",
+        "mountable"
+      ]
     },
     {
       "id": "hippogryph",
       "name": "Hippogryph",
       "type": "neutral",
-      "biomes": ["Plains", "Savanna", "Mountains"],
-      "health": 45,
-      "behavior": "Passive unless provoked. Can be tamed with rabbit feet. Once tamed, allows aerial riding.",
-      "drops": [
-        { "item": "Hippogryph Feather", "chance": "100%", "amount": "2-4" }
+      "biomes": [
+        "Mountains",
+        "Plains",
+        "Savanna"
       ],
-      "notes": "One of the earliest mounts you can get. Excellent for exploring before dragon taming.",
-      "image": null,
-      "tags": ["tameable", "mountable", "flying"]
+      "health": 40,
+      "behavior": "Neutral flying beast. Attacks players if provoked or near its nest.",
+      "drops": [
+        {
+          "item": "Hippogryph Feather",
+          "chance": "100%",
+          "amount": "1-3"
+        },
+        {
+          "item": "Leather",
+          "chance": "50%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Tamed with rabbit feet. Used as an early-game flying war mount.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/a/a3/Hippogriff_Hunting.png",
+      "tags": [
+        "neutral",
+        "flying",
+        "tameable",
+        "mountable"
+      ]
+    },
+    {
+      "id": "amphithere",
+      "name": "Amphithere",
+      "type": "neutral",
+      "biomes": [
+        "Jungle"
+      ],
+      "health": 50,
+      "behavior": "Neutral feathered serpent. Swims through jungle trees. Attacks if provoked.",
+      "drops": [
+        {
+          "item": "Amphithere Feather",
+          "chance": "100%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Tamed by jumping on its back and riding it until it accepts you. Great aerial speed mount.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/f/f8/Amp.png",
+      "tags": [
+        "neutral",
+        "flying",
+        "tameable",
+        "mountable"
+      ]
+    },
+    {
+      "id": "hippocampus",
+      "name": "Hippocampus",
+      "type": "passive",
+      "biomes": [
+        "Ocean",
+        "Deep Ocean"
+      ],
+      "health": 40,
+      "behavior": "Passive seafaring creature. Swims gracefully through the oceans.",
+      "drops": [
+        {
+          "item": "Hippocampus Fin",
+          "chance": "100%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Prismarine Crystals",
+          "chance": "50%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Tamed with kelp or prismarine crystals. Excellent underwater speed mount.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/d/db/Hippocampus.png",
+      "tags": [
+        "passive",
+        "aquatic",
+        "tameable",
+        "mountable"
+      ]
+    },
+    {
+      "id": "pixie",
+      "name": "Pixie",
+      "type": "passive",
+      "biomes": [
+        "Roofed Forest",
+        "Birch Forest"
+      ],
+      "health": 10,
+      "behavior": "Passive forest sprite. Steals random items from player inventories.",
+      "drops": [
+        {
+          "item": "Pixie Dust",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Can be caught in glass jars or tamed with cake to receive positive status effects.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/8/83/Pixies_V2.png",
+      "tags": [
+        "passive",
+        "flying",
+        "tameable"
+      ]
+    },
+    {
+      "id": "death-worm",
+      "name": "Death Worm",
+      "type": "hostile",
+      "biomes": [
+        "Desert",
+        "Badlands"
+      ],
+      "health": 40,
+      "behavior": "Hostile desert beast. Burrows under sand and leaps at prey. Aggressive to all.",
+      "drops": [
+        {
+          "item": "Death Worm Chitin",
+          "chance": "100%",
+          "amount": "1-4"
+        },
+        {
+          "item": "Death Worm Egg",
+          "chance": "10%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Can be tamed if hatched from a wild death worm egg. Giant variants can be ridden.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/8/8c/Death_Worm.png",
+      "tags": [
+        "hostile",
+        "tameable",
+        "mountable"
+      ]
+    },
+    {
+      "id": "cockatrice",
+      "name": "Cockatrice",
+      "type": "hostile",
+      "biomes": [
+        "Savanna",
+        "Desert"
+      ],
+      "health": 30,
+      "behavior": "Hostile chicken-like predator. Attacks players with a blinding, decaying stare.",
+      "drops": [
+        {
+          "item": "Cockatrice Eye",
+          "chance": "20%",
+          "amount": "1"
+        },
+        {
+          "item": "Feather",
+          "chance": "100%",
+          "amount": "1-3"
+        },
+        {
+          "item": "Chicken",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Tamed if hatched from a rotten egg. Will defend its owner with its death gaze.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/a/ae/Cockatrice_Male_and_Female.png",
+      "tags": [
+        "hostile",
+        "tameable"
+      ]
+    },
+    {
+      "id": "sea-serpent",
+      "name": "Sea Serpent",
+      "type": "hostile",
+      "biomes": [
+        "Ocean",
+        "Deep Ocean",
+        "Frozen Ocean"
+      ],
+      "health": 150,
+      "behavior": "Hostile sea monster. Leaps out of water to attack boats and constricts targets.",
+      "drops": [
+        {
+          "item": "Sea Serpent Scales",
+          "chance": "100%",
+          "amount": "5-15"
+        },
+        {
+          "item": "Sea Serpent Fang",
+          "chance": "100%",
+          "amount": "1-4"
+        }
+      ],
+      "notes": "Slaying them provides scales for making Sea Serpent Armor (provides water breathing).",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/7/73/Sea_Serpent_V2.png",
+      "tags": [
+        "hostile",
+        "aquatic",
+        "ocean"
+      ]
+    },
+    {
+      "id": "siren",
+      "name": "Siren",
+      "type": "hostile",
+      "biomes": [
+        "Ocean",
+        "Deep Ocean"
+      ],
+      "health": 50,
+      "behavior": "Hostile aquatic creature. Seduces nearby players with singing, pulling them into water.",
+      "drops": [
+        {
+          "item": "Shiny Scale",
+          "chance": "100%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Wear earplugs (made of wood and buttons) to block their charming song.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/0/0a/Siren.png",
+      "tags": [
+        "hostile",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "stymphalian-bird",
+      "name": "Stymphalian Bird",
+      "type": "hostile",
+      "biomes": [
+        "Swamp",
+        "Jungle"
+      ],
+      "health": 24,
+      "behavior": "Hostile metallic bird. Shoots sharp bronze feathers at players from the air.",
+      "drops": [
+        {
+          "item": "Stymphalian Bird Feather",
+          "chance": "100%",
+          "amount": "2-5"
+        },
+        {
+          "item": "Copper Ore",
+          "chance": "20%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Extremely dangerous in packs. Bring a shield to block their shooting feathers.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/3/3e/Stymphalian_Bird_Attacking_With_Its_Feathers.png",
+      "tags": [
+        "hostile",
+        "flying"
+      ]
+    },
+    {
+      "id": "troll",
+      "name": "Troll",
+      "type": "hostile",
+      "biomes": [
+        "Underground",
+        "Mountain Caves"
+      ],
+      "health": 80,
+      "behavior": "Hostile brute. Attacks players with giant clubs. Turns to stone in daylight.",
+      "drops": [
+        {
+          "item": "Troll Leather",
+          "chance": "100%",
+          "amount": "1-3"
+        },
+        {
+          "item": "Troll Tusk",
+          "chance": "50%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Very high armor. Explores underground caves. Daylight turns them to stone permanently.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/a/ae/All_3_Troll_Varients.png",
+      "tags": [
+        "hostile"
+      ]
+    },
+    {
+      "id": "myrmex",
+      "name": "Myrmex",
+      "type": "neutral",
+      "biomes": [
+        "Desert",
+        "Jungle"
+      ],
+      "health": 40,
+      "behavior": "Neutral colony insects. Living in castes (Workers, Soldiers, Sentinels, Queens).",
+      "drops": [
+        {
+          "item": "Myrmex Chitin",
+          "chance": "100%",
+          "amount": "1-3"
+        },
+        {
+          "item": "Myrmex Stinger",
+          "chance": "25%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Reputation system allows trading and taming if you feed the queen resin.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/9/98/AntBois.png",
+      "tags": [
+        "neutral",
+        "hostile"
+      ]
+    },
+    {
+      "id": "gorgon",
+      "name": "Gorgon",
+      "type": "boss",
+      "biomes": [
+        "Beach"
+      ],
+      "health": 100,
+      "behavior": "Hostile miniboss. Turns any creature that looks at her into stone statues.",
+      "drops": [
+        {
+          "item": "Gorgon Head",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Close your eyes (or wear a blindfold) during the fight to avoid instant petrification.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/0/03/Gorgon.png",
+      "tags": [
+        "boss"
+      ]
+    },
+    {
+      "id": "cyclops",
+      "name": "Cyclops",
+      "type": "boss",
+      "biomes": [
+        "Plains",
+        "Beach"
+      ],
+      "health": 150,
+      "behavior": "Hostile giant. Bludgeons players, kicks, and can eat sheep to heal.",
+      "drops": [
+        {
+          "item": "Cyclops Eye",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Blind them with a well-aimed arrow or run under their legs to escape.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/9/9a/Cyclops_V2.png",
+      "tags": [
+        "boss"
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "type": "hostile",
+      "biomes": [
+        "Graveyards",
+        "Forests"
+      ],
+      "health": 30,
+      "behavior": "Hostile spirit. Phases through walls and strikes with freezing scythe attacks.",
+      "drops": [
+        {
+          "item": "Ectoplasm",
+          "chance": "50%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Phantasmal Grave Dust",
+          "chance": "25%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Spawns at night near graveyard structures. Magic and fire are very effective.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/7/7f/Ghosts.png",
+      "tags": [
+        "hostile"
+      ]
+    },
+    {
+      "id": "hydra",
+      "name": "Hydra",
+      "type": "boss",
+      "biomes": [
+        "Swamp"
+      ],
+      "health": 250,
+      "behavior": "Hostile miniboss. Grows new heads and shoots venomous poison projectiles.",
+      "drops": [
+        {
+          "item": "Hydra Heart",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Hydra Fang",
+          "chance": "100%",
+          "amount": "2-6"
+        }
+      ],
+      "notes": "Use fire damage (like fire arrows or dragons) to prevent the cut heads from regenerating.",
+      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/9/9d/Hydra.png",
+      "tags": [
+        "boss"
+      ]
     }
   ]
 }
