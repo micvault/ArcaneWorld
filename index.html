@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArcaneMC Wiki — Modpack Encyclopedia</title>
+  <meta name="description" content="The complete wiki for the ArcaneMC modpack server. Browse mobs, bosses, items, and more from 300+ mods." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar__inner">
+      <a class="navbar__logo" href="#">
+        <span class="navbar__logo-icon">⚔️</span>
+        <span class="navbar__logo-text">Arcane<span>MC</span> Wiki</span>
+      </a>
+      <div class="navbar__nav" role="menubar">
+        <a class="navbar__link" href="#" role="menuitem">Home</a>
+        <a class="navbar__link" href="#search" role="menuitem">Search</a>
+      </div>
+      <a class="navbar__search-btn" href="#search" id="nav-search-btn" aria-label="Search wiki">
+        🔍 Search
+        <kbd>Ctrl K</kbd>
+      </a>
+    </div>
+  </nav>
+
+  <!-- VIEW: HOME -->
+  <div id="view-home" class="view-container">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg"></div>
+      <div class="container hero__inner">
+        <div class="hero__eyebrow">✨ Community Modpack Wiki</div>
+        <h1 class="hero__title" id="hero-title">ArcaneMC Encyclopedia</h1>
+        <p class="hero__subtitle">
+          Your definitive guide to the mobs, bosses, items, and worlds of the ArcaneMC modpack server.
+          Explore statistics, find biomes, and master every encounter.
+        </p>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num" id="hero-mod-count">—</span>
+            <span class="hero__stat-label">Documented Mods</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" id="hero-mob-count">—</span>
+            <span class="hero__stat-label">Mob Entries</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">🔥</span>
+            <span class="hero__stat-label">Live Wiki</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DATABASE CATEGORY GRID -->
+    <section class="section" aria-labelledby="db-section-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="db-section-title">Browse Database</h2>
+          <p class="section__subtitle">Select a category below to browse elements across all mods.</p>
+        </div>
+
+        <div class="category-grid" id="category-grid" role="list">
+          <!-- Mobs Card -->
+          <a class="category-card animate-fadeup delay-1" href="#mobs">
+            <span class="category-card__icon animate-float">🐾</span>
+            <h3 class="category-card__name">Mobs & Creatures</h3>
+            <p class="category-card__desc">Find statistics, spawn biomes, drops, and combat strategies for passive, neutral, hostile, and boss entities.</p>
+            <div class="category-card__footer">
+              <span class="category-card__count" id="count-mobs-badge">— entries</span>
+              <span class="category-card__action">Open →</span>
+            </div>
+          </a>
+
+          <!-- Items Card -->
+          <a class="category-card animate-fadeup delay-2" href="#items">
+            <span class="category-card__icon animate-float">📦</span>
+            <h3 class="category-card__name">Items & Equipment</h3>
+            <p class="category-card__desc">Look up tools, weapons, armor sets, resources, and custom mod gear along with recipes and stats.</p>
+            <div class="category-card__footer">
+              <span class="category-card__count" id="count-items-badge">0 entries</span>
+              <span class="category-card__action">Open →</span>
+            </div>
+          </a>
+
+          <!-- Dimensions Card -->
+          <a class="category-card animate-fadeup delay-3" href="#dimensions">
+            <span class="category-card__icon animate-float">🌌</span>
+            <h3 class="category-card__name">Dimensions & Worlds</h3>
+            <p class="category-card__desc">Guides to custom dimensions, biomes, structures, dungeons, and keys required to explore new realms.</p>
+            <div class="category-card__footer">
+              <span class="category-card__count" id="count-dimensions-badge">0 entries</span>
+              <span class="category-card__action">Open →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- VIEW: MOBS DATABASE -->
+  <div id="view-mobs" class="view-container" style="display: none;">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="mobs-hero-title" style="padding: 3rem 0 2rem; text-align:center;">
+      <div class="hero__bg"></div>
+      <div class="container" style="position:relative;z-index:1;">
+        <nav class="breadcrumb" aria-label="Breadcrumb" style="justify-content:center;margin-bottom:1.5rem;">
+          <a href="#">Home</a>
+          <span class="breadcrumb__sep">›</span>
+          <span aria-current="page">Mobs & Creatures</span>
+        </nav>
+        <h1>Mobs & Creatures</h1>
+        <p style="max-width:600px;margin:1rem auto 0;">The master database of all entities, bosses, and mythical beasts across the modpack.</p>
+      </div>
+    </section>
+
+    <!-- BROWSER -->
+    <section class="section" aria-labelledby="mob-section-title">
+      <div class="container">
+        <div class="section__header" style="text-align:left;">
+          <h2 class="section__title" id="mob-section-title">Database Explorer</h2>
+          <p class="section__subtitle">Use filters to narrow down mobs by their source mod, aggression type, or search term.</p>
+        </div>
+
+        <!-- FILTER BAR -->
+        <div class="filter-bar" role="toolbar" aria-label="Mob type filters">
+          <span class="filter-bar__label">Mod:</span>
+          <select id="mob-mod-select" class="filter-select" aria-label="Filter by mod">
+            <option value="all">All Mods</option>
+            <!-- Populated dynamically -->
+          </select>
+
+          <span class="filter-bar__label" style="margin-left: 10px;">Type:</span>
+          <button class="filter-btn active" data-filter="all" id="mob-filter-all">All</button>
+          <button class="filter-btn" data-filter="boss" id="mob-filter-boss">💀 Boss</button>
+          <button class="filter-btn" data-filter="hostile" id="mob-filter-hostile">⚔️ Hostile</button>
+          <button class="filter-btn" data-filter="neutral" id="mob-filter-neutral">😐 Neutral</button>
+          <button class="filter-btn" data-filter="passive" id="mob-filter-passive">🌿 Passive</button>
+          <button class="filter-btn" data-filter="tameable" id="mob-filter-tameable">⭐ Tameable</button>
+
+
+          <div class="filter-bar__search">
+            <span class="filter-bar__search-icon">🔍</span>
+            <input type="search" id="mob-search" placeholder="Search mobs..." aria-label="Search mobs" />
+          </div>
+        </div>
+
+        <!-- MOB GRID -->
+        <div class="mob-grid" id="mob-grid" role="list" aria-label="Mob list">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- VIEW: ITEMS PLACEHOLDER -->
+  <div id="view-items" class="view-container" style="display: none;">
+    <section class="hero" aria-labelledby="items-hero-title" style="padding: 3rem 0 2rem; text-align:center;">
+      <div class="hero__bg"></div>
+      <div class="container" style="position:relative;z-index:1;">
+        <nav class="breadcrumb" aria-label="Breadcrumb" style="justify-content:center;margin-bottom:1.5rem;">
+          <a href="#">Home</a>
+          <span class="breadcrumb__sep">›</span>
+          <span aria-current="page">Items & Equipment</span>
+        </nav>
+        <h1>Items & Equipment</h1>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="empty-state">
+          <span class="empty-state__icon">📦</span>
+          <h3 class="empty-state__title">Items Database Empty</h3>
+          <p class="empty-state__text">Items JSON data is not loaded yet. Items can be added under <code>data/items/</code> in the future.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- VIEW: DIMENSIONS PLACEHOLDER -->
+  <div id="view-dimensions" class="view-container" style="display: none;">
+    <section class="hero" aria-labelledby="dim-hero-title" style="padding: 3rem 0 2rem; text-align:center;">
+      <div class="hero__bg"></div>
+      <div class="container" style="position:relative;z-index:1;">
+        <nav class="breadcrumb" aria-label="Breadcrumb" style="justify-content:center;margin-bottom:1.5rem;">
+          <a href="#">Home</a>
+          <span class="breadcrumb__sep">›</span>
+          <span aria-current="page">Dimensions & Worlds</span>
+        </nav>
+        <h1>Dimensions & Worlds</h1>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="empty-state">
+          <span class="empty-state__icon">🌌</span>
+          <h3 class="empty-state__title">Dimensions Database Empty</h3>
+          <p class="empty-state__text">Dimensions JSON data is not loaded yet. Guides can be added under <code>data/dimensions/</code> in the future.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- VIEW: SEARCH -->
+  <div id="view-search" class="view-container" style="display: none;">
+    <section class="search-hero" aria-labelledby="search-title">
+      <div class="container--narrow">
+        <div class="hero__eyebrow">🔎 Global Search</div>
+        <h1 id="search-title">Find Anything</h1>
+        <p style="color:var(--text-secondary);margin-top:0.5rem;">
+          Search across all mobs, bosses, biomes, and tags in the wiki.
+        </p>
+        <div class="search-box" role="search">
+          <input
+            type="search"
+            id="global-search-input"
+            placeholder="e.g. Fire Dragon, Jungle, boss..."
+            aria-label="Search wiki"
+            autocomplete="off"
+          />
+          <span class="search-box__icon" aria-hidden="true">🔍</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-results" aria-live="polite" aria-label="Search results">
+      <div class="container--narrow">
+        <div id="search-results-list">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>ArcaneMC Wiki · Community maintained · Not affiliated with Mojang</p>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-label="Mob detail">
+    <div class="modal">
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

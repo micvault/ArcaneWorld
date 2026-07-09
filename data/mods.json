@@ -1,0 +1,22 @@
+[
+  {
+    "id": "alexs-mobs",
+    "name": "Alex's Mobs",
+    "slug": "alexs-mobs",
+    "icon": "🦎",
+    "description": "Adds a wide variety of unique mobs with complex behaviors, drops, and interactions.",
+    "categories": ["mobs"],
+    "entryCount": 90,
+    "featured": true
+  },
+  {
+    "id": "ice-and-fire",
+    "name": "Ice and Fire: Dragons",
+    "slug": "ice-and-fire",
+    "icon": "🐉",
+    "description": "Adds mythical creatures like dragons, sea serpents, hippogryphs, and more.",
+    "categories": ["mobs", "boss"],
+    "entryCount": 5,
+    "featured": true
+  }
+]

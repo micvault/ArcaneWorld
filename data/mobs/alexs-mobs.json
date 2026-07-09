@@ -1,0 +1,1899 @@
+{
+  "modId": "alexs-mobs",
+  "modName": "Alex's Mobs",
+  "icon": "🦎",
+  "description": "Alex's Mobs adds over 80 new mobs to the game with complex behaviors, unique drops, and special interactions with the world and the player.",
+  "mobs": [
+    {
+      "id": "alligator-snapping-turtle",
+      "name": "Alligator Snapping Turtle",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Alligator Snapping Turtle is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/a7/Alligator_Snapping_Turtle.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "anaconda",
+      "name": "Anaconda",
+      "type": "hostile",
+      "biomes": [
+        "Jungle",
+        "Swamp"
+      ],
+      "health": 60,
+      "behavior": "Ambushes from the water. Constricts targets to slow them down.",
+      "drops": [
+        {
+          "item": "Anaconda Fang",
+          "chance": "100%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Scale",
+          "chance": "70%",
+          "amount": "2-5"
+        }
+      ],
+      "notes": "Will actively chase prey in rivers. Watch deep jungle waters.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/a7/Green_Anaconda.png",
+      "tags": [
+        "aquatic",
+        "ambush",
+        "hostile"
+      ]
+    },
+    {
+      "id": "anteater",
+      "name": "Anteater",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Anteater is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/5/5b/Anteater.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "bald-eagle",
+      "name": "Bald Eagle",
+      "type": "passive",
+      "biomes": [
+        "Mountains",
+        "Forests"
+      ],
+      "health": 12,
+      "behavior": "Passive bird of prey. Tameable with salmon. Can carry players.",
+      "drops": [
+        {
+          "item": "Feather",
+          "chance": "100%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Tamed eagles can scout ahead when commanded.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/4c/Bald_Eagle.png",
+      "tags": [
+        "flyable",
+        "tameable",
+        "passive"
+      ]
+    },
+    {
+      "id": "banana-slug",
+      "name": "Banana Slug",
+      "type": "passive",
+      "biomes": [
+        "Jungles",
+        "Forests"
+      ],
+      "health": 4,
+      "behavior": "Slow-moving slug. Leaves slime trails. Bred with organic items.",
+      "drops": [
+        {
+          "item": "Slimeball",
+          "chance": "30%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Farming them is a great passive slime source.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/c/c2/Banana_Slug_1.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "bison",
+      "name": "Bison",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Bison is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/f/f6/Bison.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "blobfish",
+      "name": "Blobfish",
+      "type": "passive",
+      "biomes": [
+        "Deep Ocean"
+      ],
+      "health": 4,
+      "behavior": "Floats lazily. Melts and swells up if taken out of deep ocean water.",
+      "drops": [
+        {
+          "item": "Blobfish Blob",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Keep them in a bucket of deep sea water to maintain their shape.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/b/bc/Blobfish_Mob.png",
+      "tags": [
+        "passive",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "blue-jay",
+      "name": "Blue Jay",
+      "type": "passive",
+      "biomes": [
+        "Forests"
+      ],
+      "health": 6,
+      "behavior": "Chirps in tree canopies. Flees from footsteps.",
+      "drops": [],
+      "notes": "Good atmosphere mob.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/87/Blue_Jay.png",
+      "tags": [
+        "passive",
+        "flying"
+      ]
+    },
+    {
+      "id": "bone-serpent",
+      "name": "Bone Serpent",
+      "type": "hostile",
+      "biomes": [
+        "Nether (Lava Oceans)"
+      ],
+      "health": 20,
+      "behavior": "Swims in lava. Leaps out to bite players and spits fireballs.",
+      "drops": [
+        {
+          "item": "Bone Serpent Tooth",
+          "chance": "50%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Stay away from lava margins in the Nether. Fire resistance helps.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/46/Bone_Serpent.png",
+      "tags": [
+        "hostile",
+        "nether",
+        "lava"
+      ]
+    },
+    {
+      "id": "bunfungus",
+      "name": "Bunfungus",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Bunfungus is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/4e/Bunfungus.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "cachalot-whale",
+      "name": "Cachalot Whale",
+      "type": "neutral",
+      "biomes": [
+        "Deep Ocean"
+      ],
+      "health": 100,
+      "behavior": "Neutral leviathan. Smashes boats if attacked. Emits loud songs.",
+      "drops": [
+        {
+          "item": "Ambergris",
+          "chance": "100%",
+          "amount": "1-4"
+        }
+      ],
+      "notes": "Highly protective of their calves.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/07/Cachalot_Whale.png",
+      "tags": [
+        "neutral",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "caiman",
+      "name": "Caiman",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Caiman is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/72/Caiman.png",
+      "tags": [
+        "tameable",
+        "passive"
+      ]
+    },
+    {
+      "id": "capuchin-monkey",
+      "name": "Capuchin Monkey",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Capuchin Monkey is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/36/Capuchin_Monkey.png",
+      "tags": [
+        "tameable",
+        "passive"
+      ]
+    },
+    {
+      "id": "catfish",
+      "name": "Catfish",
+      "type": "passive",
+      "biomes": [
+        "Swamps",
+        "Rivers"
+      ],
+      "health": 10,
+      "behavior": "Bottom-feeding fish. Sinks under logs. Bred with raw worms.",
+      "drops": [
+        {
+          "item": "Raw Catfish",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Cooked catfish is a very solid early-game food option.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/2/29/Small_Catfish.png",
+      "tags": [
+        "passive",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "cave-centipede",
+      "name": "Cave Centipede",
+      "type": "hostile",
+      "biomes": [
+        "Caves (Underground)"
+      ],
+      "health": 25,
+      "behavior": "Drops from cave ceilings. Bites players, applying poison. Crawls on walls.",
+      "drops": [
+        {
+          "item": "Centipede Leg",
+          "chance": "100%",
+          "amount": "2-4"
+        }
+      ],
+      "notes": "Look up in deep caves. They hunt in small packs.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/b/b1/Cave_Centipede.png",
+      "tags": [
+        "hostile",
+        "caves",
+        "poisonous"
+      ]
+    },
+    {
+      "id": "cockroach",
+      "name": "Cockroach",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 4,
+      "behavior": "Survives almost anything. Can breed with rotten flesh. Plays maracas if given them.",
+      "drops": [],
+      "notes": "Immune to poison and wither status effects.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/d9/Cockroach.png",
+      "tags": [
+        "passive",
+        "insect"
+      ]
+    },
+    {
+      "id": "comb-jelly",
+      "name": "Comb Jelly",
+      "type": "passive",
+      "biomes": [
+        "Deep Ocean"
+      ],
+      "health": 4,
+      "behavior": "Glowing jelly that floats in ocean trenches. Harmless.",
+      "drops": [
+        {
+          "item": "Glowstone Dust",
+          "chance": "40%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Glows in the dark, lighting deep ocean trenches naturally.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/92/Blue_Comb_Jelly.png",
+      "tags": [
+        "passive",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "cosmaw",
+      "name": "Cosmaw",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Cosmaw is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/6/63/Cosmaw.png",
+      "tags": [
+        "tameable",
+        "passive"
+      ]
+    },
+    {
+      "id": "cosmic-cod",
+      "name": "Cosmic Cod",
+      "type": "passive",
+      "biomes": [
+        "The End (Void Highlands)"
+      ],
+      "health": 6,
+      "behavior": "Passive fish that floats in outer End space. Can swim in void skies.",
+      "drops": [
+        {
+          "item": "Cosmic Caviar",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Can be caught in water buckets. Useful for decorating sky aquariums.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/01/Cosmic_Cod_Mob.png",
+      "tags": [
+        "passive",
+        "end"
+      ]
+    },
+    {
+      "id": "crimson-mosquito",
+      "name": "Crimson Mosquito",
+      "type": "hostile",
+      "biomes": [
+        "Crimson Forest"
+      ],
+      "health": 10,
+      "behavior": "Sucks blood from players and mobs. Mutates into Warped Mosco if it feeds on a Warped Toad.",
+      "drops": [
+        {
+          "item": "Blood Sac",
+          "chance": "30%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Use a shield to prevent them from landing on you.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/75/Crimson_Mosquito.png",
+      "tags": [
+        "hostile",
+        "nether",
+        "flying"
+      ]
+    },
+    {
+      "id": "crocodile",
+      "name": "Crocodile",
+      "type": "hostile",
+      "biomes": [
+        "Swamps",
+        "Rivers"
+      ],
+      "health": 30,
+      "behavior": "Lurks underwater. Drags players down with high snap bites to drown them.",
+      "drops": [
+        {
+          "item": "Crocodile Scute",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Fight them on land where they are slower and have poor turning circles. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/d6/Crocodile.png",
+      "tags": [
+        "hostile",
+        "aquatic",
+        "tameable",
+        "breedable"
+      ]
+    },
+    {
+      "id": "crow",
+      "name": "Crow",
+      "type": "passive",
+      "biomes": [
+        "Plains",
+        "Forests"
+      ],
+      "health": 8,
+      "behavior": "Steals crops. Tameable with seeds. Can gather items.",
+      "drops": [
+        {
+          "item": "Feather",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Tamed crows can harvest crops automatically in a small radius.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/f/fa/Crow.png",
+      "tags": [
+        "helper",
+        "tameable",
+        "passive"
+      ]
+    },
+    {
+      "id": "devils-hole-pupfish",
+      "name": "Devil's Hole Pupfish",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Devil's Hole Pupfish is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/2/21/Devils_Hole_Pupfish.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "dropbear",
+      "name": "Dropbear",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Dropbear is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/33/Dropbear.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "elephant",
+      "name": "Elephant",
+      "type": "neutral",
+      "biomes": [
+        "Savanna",
+        "Jungle"
+      ],
+      "health": 80,
+      "behavior": "Massive mammal. Neutral unless attacked. Can be equipped with chests and sat.",
+      "drops": [
+        {
+          "item": "Elephant Tusk",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Excellent transport mount for long overland trading trips. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/76/Female_Elephant.png",
+      "tags": [
+        "neutral",
+        "mountable",
+        "tameable"
+      ]
+    },
+    {
+      "id": "emu",
+      "name": "Emu",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Emu is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/7b/Emu_1.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "endergrade",
+      "name": "Endergrade",
+      "type": "neutral",
+      "biomes": [
+        "The End"
+      ],
+      "health": 20,
+      "behavior": "Floats in End skies. Can be ridden with a saddle. Boosted with chorus fruit.",
+      "drops": [
+        {
+          "item": "Endgrade Scale",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Excellent air transport in the End before obtaining Elytra. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/e/e8/Endergrade.png",
+      "tags": [
+        "neutral",
+        "end",
+        "flying",
+        "mountable",
+        "tameable"
+      ]
+    },
+    {
+      "id": "enderiophage",
+      "name": "Enderiophage",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Enderiophage is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/d4/Enderiophage.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "farseer",
+      "name": "Farseer",
+      "type": "hostile",
+      "biomes": [
+        "The End"
+      ],
+      "health": 70,
+      "behavior": "Distorts dimensions. Speeds up and slows down time during combat.",
+      "drops": [
+        {
+          "item": "Farseer Eye",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Keep them pushed back with knockback weapons.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/6/6e/Farseer.png",
+      "tags": [
+        "hostile",
+        "end"
+      ]
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter",
+      "type": "passive",
+      "biomes": [
+        "Flower Forest",
+        "Plains"
+      ],
+      "health": 8,
+      "behavior": "Hovering creature shaped like a flower pot. Pollinates crops.",
+      "drops": [
+        {
+          "item": "Dandelion",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Can be placed in custom flower pots to decorate bases. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/ad/Flutter.png",
+      "tags": [
+        "passive",
+        "flower",
+        "tameable"
+      ]
+    },
+    {
+      "id": "fly",
+      "name": "Fly",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 2,
+      "behavior": "Annoying insect that buzzes around animals and waste. Can be bred with rotten flesh.",
+      "drops": [],
+      "notes": "Can be used to catch spiders or breed other animals.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/0c/Fly.png",
+      "tags": [
+        "passive",
+        "flying",
+        "insect"
+      ]
+    },
+    {
+      "id": "flying-fish",
+      "name": "Flying Fish",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Flying Fish is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/b/bc/Flying_Fish.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "frilled-shark",
+      "name": "Frilled Shark",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Frilled Shark is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/af/Frilled_Shark.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "froststalker",
+      "name": "Froststalker",
+      "type": "hostile",
+      "biomes": [
+        "Ice Plains",
+        "Frozen River"
+      ],
+      "health": 24,
+      "behavior": "Hunts in packs during snowstorms. Fast runner that leaps to attack.",
+      "drops": [
+        {
+          "item": "Frost Shard",
+          "chance": "100%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Stay indoors during blizzards. They track targets by heat signatures.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/4a/Spiked_Froststalker.png",
+      "tags": [
+        "hostile",
+        "cold"
+      ]
+    },
+    {
+      "id": "gazelle",
+      "name": "Gazelle",
+      "type": "passive",
+      "biomes": [
+        "Savanna",
+        "Plains"
+      ],
+      "health": 10,
+      "behavior": "Fleeing herbivore. Can be bred with wheat. Hunts by large predators.",
+      "drops": [
+        {
+          "item": "Mutton",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Good early game food source on savannas.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/4a/Gazelle.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "gelada-monkey",
+      "name": "Gelada Monkey",
+      "type": "neutral",
+      "biomes": [
+        "Mountain Slopes"
+      ],
+      "health": 14,
+      "behavior": "Neutral monkey. Grooms pack members. Flashes teeth if approached too fast.",
+      "drops": [],
+      "notes": "Walk slowly near them to avoid warning signs.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/3e/Gelada_Monkey.png",
+      "tags": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "giant-squid",
+      "name": "Giant Squid",
+      "type": "neutral",
+      "biomes": [
+        "Deep Ocean"
+      ],
+      "health": 50,
+      "behavior": "Fights sperm whales. Emits blinding ink when threatened.",
+      "drops": [
+        {
+          "item": "Squid Tentacle",
+          "chance": "80%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Usually spawns deep below sea levels.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/72/Giant_Squid.png",
+      "tags": [
+        "neutral",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "gorilla",
+      "name": "Gorilla",
+      "type": "neutral",
+      "biomes": [
+        "Jungle"
+      ],
+      "health": 35,
+      "behavior": "Neutral ape. Beats chest if threatened. Tameable with bananas.",
+      "drops": [
+        {
+          "item": "Leather",
+          "chance": "50%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Tamed gorillas protect their owner and throw heavy rocks at targets.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/84/Gorilla.png",
+      "tags": [
+        "neutral",
+        "tameable"
+      ]
+    },
+    {
+      "id": "grizzly-bear",
+      "name": "Grizzly Bear",
+      "type": "neutral",
+      "biomes": [
+        "Taiga",
+        "Forests"
+      ],
+      "health": 30,
+      "behavior": "Neutral unless cubs are near. Can be tamed with honey bottles to fight for you.",
+      "drops": [
+        {
+          "item": "Brown Fur",
+          "chance": "80%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Can be ridden if equipped with a saddle once tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/84/Grizzly_Bear.png",
+      "tags": [
+        "combat",
+        "mountable",
+        "tameable",
+        "neutral"
+      ]
+    },
+    {
+      "id": "guster",
+      "name": "Guster",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Guster is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/a4/Guster.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "hammerhead-shark",
+      "name": "Hammerhead Shark",
+      "type": "neutral",
+      "biomes": [
+        "Warm Ocean",
+        "Deep Ocean"
+      ],
+      "health": 30,
+      "behavior": "Neutral shark. Attacks hurt/bleeding players. Hunts fish.",
+      "drops": [
+        {
+          "item": "Shark Tooth",
+          "chance": "50%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Safe to swim with unless you take damage, which triggers their aggro.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/4f/Hammerhead_Shark.png",
+      "tags": [
+        "neutral",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "hummingbird",
+      "name": "Hummingbird",
+      "type": "passive",
+      "biomes": [
+        "Jungles"
+      ],
+      "health": 4,
+      "behavior": "Pollinates flowers. Sits on player shoulder if fed sugar water.",
+      "drops": [],
+      "notes": "Provides speed boost on shoulder. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/32/Hummingbird_1.png",
+      "tags": [
+        "passive",
+        "flying",
+        "tameable"
+      ]
+    },
+    {
+      "id": "jerboa",
+      "name": "Jerboa",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Jerboa is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/7a/Jerboa.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "kangaroo",
+      "name": "Kangaroo",
+      "type": "neutral",
+      "biomes": [
+        "Savanna"
+      ],
+      "health": 24,
+      "behavior": "Kicks threats. Can be equipped with boxing gloves for matches.",
+      "drops": [
+        {
+          "item": "Leather",
+          "chance": "80%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Feed them carrots to breed. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/5/56/Kangaroo.png",
+      "tags": [
+        "neutral",
+        "tameable"
+      ]
+    },
+    {
+      "id": "komodo-dragon",
+      "name": "Komodo Dragon",
+      "type": "hostile",
+      "biomes": [
+        "Savanna",
+        "Desert"
+      ],
+      "health": 40,
+      "behavior": "Attacks players. Its bite applies a venom debuff that deals damage over time.",
+      "drops": [
+        {
+          "item": "Komodo Dragon Scale",
+          "chance": "100%",
+          "amount": "3-5"
+        },
+        {
+          "item": "Komodo Dragon Tongue",
+          "chance": "50%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Venom persists for 30 seconds. Carry Antidote if farming these. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/93/Komodo_Dragon.png",
+      "tags": [
+        "venomous",
+        "hostile",
+        "tameable"
+      ]
+    },
+    {
+      "id": "laviathan",
+      "name": "Laviathan",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Laviathan is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/f/fa/Laviathan.png",
+      "tags": [
+        "tameable",
+        "passive"
+      ]
+    },
+    {
+      "id": "leafcutter-ant",
+      "name": "Leafcutter Ant",
+      "type": "neutral",
+      "biomes": [
+        "Jungle",
+        "Forests"
+      ],
+      "health": 4,
+      "behavior": "Hunts leaves to grow fungus in nests. Neutral unless hive is attacked.",
+      "drops": [],
+      "notes": "Can be used to farm mushroom blocks easily by leading them to leaves.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/04/Leafcutter_Ant.png",
+      "tags": [
+        "neutral",
+        "hive"
+      ]
+    },
+    {
+      "id": "lobster",
+      "name": "Lobster",
+      "type": "passive",
+      "biomes": [
+        "Beaches",
+        "Oceans"
+      ],
+      "health": 6,
+      "behavior": "Passive bottom-dweller. Can be bred with kelp.",
+      "drops": [
+        {
+          "item": "Lobster Tail",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Lobster tail can be cooked for high saturation food.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/9f/Lobster.png",
+      "tags": [
+        "passive",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "maned-wolf",
+      "name": "Maned Wolf",
+      "type": "neutral",
+      "biomes": [
+        "Savanna"
+      ],
+      "health": 18,
+      "behavior": "Long-legged canid. Neutral. Hunts small rodents at night.",
+      "drops": [],
+      "notes": "Will protect you if tamed with bones.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/f/f9/Maned_Wolf.png",
+      "tags": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "mantis-shrimp",
+      "name": "Mantis Shrimp",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Mantis Shrimp is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/b/b2/Green_Mantis_Shrimp_1.png",
+      "tags": [
+        "tameable",
+        "passive"
+      ]
+    },
+    {
+      "id": "mimic-octopus",
+      "name": "Mimic Octopus",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Mimic Octopus is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/84/Mimic_Octopus.png",
+      "tags": [
+        "tameable",
+        "passive"
+      ]
+    },
+    {
+      "id": "mimicube",
+      "name": "Mimicube",
+      "type": "hostile",
+      "biomes": [
+        "The End (End Cities)"
+      ],
+      "health": 30,
+      "behavior": "Copies the weapon or tool held in the player's main hand to hit back.",
+      "drops": [
+        {
+          "item": "Mimicream",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Hold an empty hand or a weak block to counter their copy ability.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/df/Mimicube.png",
+      "tags": [
+        "hostile",
+        "end",
+        "mimic"
+      ]
+    },
+    {
+      "id": "moose",
+      "name": "Moose",
+      "type": "neutral",
+      "biomes": [
+        "Snowy Taiga",
+        "Cold Forests"
+      ],
+      "health": 40,
+      "behavior": "Neutral herbivore. Charges at threats with antlers.",
+      "drops": [
+        {
+          "item": "Moose Antler",
+          "chance": "100%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Leather",
+          "chance": "80%",
+          "amount": "2-4"
+        }
+      ],
+      "notes": "Can be bred with dandelions.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/78/Antlered_Moose.png",
+      "tags": [
+        "neutral",
+        "cold"
+      ]
+    },
+    {
+      "id": "mudskipper",
+      "name": "Mudskipper",
+      "type": "neutral",
+      "biomes": [
+        "Swamps"
+      ],
+      "health": 8,
+      "behavior": "Amphibious fish. Neutral. Can hop on land and swim.",
+      "drops": [],
+      "notes": "Often sunbathes on mud blocks. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/e/e3/Mudskipper.png",
+      "tags": [
+        "neutral",
+        "aquatic",
+        "tameable"
+      ]
+    },
+    {
+      "id": "mungus",
+      "name": "Mungus",
+      "type": "passive",
+      "biomes": [
+        "Mushroom Fields"
+      ],
+      "health": 15,
+      "behavior": "Spreads mushroom spores. Tameable with mycelium.",
+      "drops": [
+        {
+          "item": "Red Mushroom",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Regenerates mushrooms on back. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/73/Mungus.png",
+      "tags": [
+        "passive",
+        "mushroom",
+        "tameable",
+        "breedable"
+      ]
+    },
+    {
+      "id": "murmur",
+      "name": "Murmur",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Murmur is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/c/c2/Murmur.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "type": "neutral",
+      "biomes": [
+        "Deep Ocean",
+        "Frozen Ocean"
+      ],
+      "health": 60,
+      "behavior": "Neutral pack hunter. Hunts seals. Highly dangerous if provoked.",
+      "drops": [
+        {
+          "item": "Orca Tooth",
+          "chance": "40%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "パックハンター. Avoid swimming near them in freezing waters.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/c/c9/Orca_0.png",
+      "tags": [
+        "neutral",
+        "aquatic",
+        "pack-hunter"
+      ]
+    },
+    {
+      "id": "platypus",
+      "name": "Platypus",
+      "type": "passive",
+      "biomes": [
+        "Rivers",
+        "Swamps"
+      ],
+      "health": 10,
+      "behavior": "Aquatic mammal. Tameable with crayfish. Detects items.",
+      "drops": [
+        {
+          "item": "Beaver Tail",
+          "chance": "20%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Helpful early-game pet to find hidden ores. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/5/5d/Platypus.png",
+      "tags": [
+        "aquatic",
+        "tameable",
+        "breedable",
+        "passive"
+      ]
+    },
+    {
+      "id": "potoo",
+      "name": "Potoo",
+      "type": "neutral",
+      "biomes": [
+        "Jungle"
+      ],
+      "health": 10,
+      "behavior": "Rare bird. Blends with logs. Neutral. Emits spooky call at night.",
+      "drops": [],
+      "notes": "Excellent camouflaging animal.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/38/Potoo.png",
+      "tags": [
+        "neutral",
+        "flying"
+      ]
+    },
+    {
+      "id": "raccoon",
+      "name": "Raccoon",
+      "type": "passive",
+      "biomes": [
+        "Forests",
+        "Plains"
+      ],
+      "health": 10,
+      "behavior": "Steals food and items from chests. Can be tamed with bread.",
+      "drops": [
+        {
+          "item": "Leather",
+          "chance": "30%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Keep your chests locked or closed, or keep a tamed dog nearby to scare them.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/7c/Raccoon.png",
+      "tags": [
+        "passive",
+        "tameable"
+      ]
+    },
+    {
+      "id": "rain-frog",
+      "name": "Rain Frog",
+      "type": "passive",
+      "biomes": [
+        "Jungle",
+        "Forests"
+      ],
+      "health": 6,
+      "behavior": "Squeaks when it rains. Sits on lilypads.",
+      "drops": [],
+      "notes": "Puff up to double size if threatened.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/89/Cream_Rain_Frog.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "rattlesnake",
+      "name": "Rattlesnake",
+      "type": "hostile",
+      "biomes": [
+        "Desert",
+        "Badlands"
+      ],
+      "health": 12,
+      "behavior": "Rattles tail to warn players. Attacks if they get too close, applying venom.",
+      "drops": [
+        {
+          "item": "Rattlesnake Rattle",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Listen for the rattling sound. Stay away to avoid the venom.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/6/6c/Rattlesnake.png",
+      "tags": [
+        "hostile",
+        "desert",
+        "venomous"
+      ]
+    },
+    {
+      "id": "rhinoceros",
+      "name": "Rhinoceros",
+      "type": "neutral",
+      "biomes": [
+        "Savanna"
+      ],
+      "health": 40,
+      "behavior": "Heavy armored beast. Charges at targets that provoke it and can break blocks.",
+      "drops": [
+        {
+          "item": "Rhino Horn",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Bait their charge into hard blocks to stun them, which is the only way to obtain their horn safely without killing them.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/33/Rhinoceros.png",
+      "tags": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "roadrunner",
+      "name": "Roadrunner",
+      "type": "passive",
+      "biomes": [
+        "Desert",
+        "Badlands"
+      ],
+      "health": 8,
+      "behavior": "Extremely fast runner. Preys on small insects. Can be bred with reptile soles.",
+      "drops": [
+        {
+          "item": "Feather",
+          "chance": "60%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Hard to catch. Useful benchmark for speed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/05/Roadrunner.png",
+      "tags": [
+        "fast",
+        "passive"
+      ]
+    },
+    {
+      "id": "rocky-roller",
+      "name": "Rocky Roller",
+      "type": "hostile",
+      "biomes": [
+        "Badlands",
+        "Caves"
+      ],
+      "health": 20,
+      "behavior": "Rolls into a heavy boulder wheel and charges at players.",
+      "drops": [
+        {
+          "item": "Rocky Shell",
+          "chance": "50%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Dodge the roll. Once they hit a block, they fall on their back and are vulnerable.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/ab/Rocky_Roller.png",
+      "tags": [
+        "hostile"
+      ]
+    },
+    {
+      "id": "sea-bear",
+      "name": "Sea Bear",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Sea Bear is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/6/60/Sea_Bear.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "seagull",
+      "name": "Seagull",
+      "type": "passive",
+      "biomes": [
+        "Beaches",
+        "Oceans"
+      ],
+      "health": 6,
+      "behavior": "Flies around beaches. Steals food from the player's main hand if hungry.",
+      "drops": [
+        {
+          "item": "Feather",
+          "chance": "80%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Keep food tucked away in your inventory to prevent thefts.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/9a/Seagull.png",
+      "tags": [
+        "passive",
+        "flying"
+      ]
+    },
+    {
+      "id": "seal",
+      "name": "Seal",
+      "type": "passive",
+      "biomes": [
+        "Cold Ocean",
+        "Frozen Ocean"
+      ],
+      "health": 20,
+      "behavior": "Marine animal. Sunbathes on icebergs. Bred with fish.",
+      "drops": [
+        {
+          "item": "Seal Blubber",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Seals will occasionally bring you gifts from underwater.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/8e/Seal.png",
+      "tags": [
+        "passive",
+        "aquatic",
+        "cold"
+      ]
+    },
+    {
+      "id": "shoebill",
+      "name": "Shoebill",
+      "type": "neutral",
+      "biomes": [
+        "Swamps"
+      ],
+      "health": 12,
+      "behavior": "Stands perfectly still. Attacks baby crocodiles and fish. Neutral to players.",
+      "drops": [
+        {
+          "item": "Feather",
+          "chance": "100%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Useful protector near your swamp bases to keep crocodiles clear.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/96/Shoebill.png",
+      "tags": [
+        "neutral",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "skelewag",
+      "name": "Skelewag",
+      "type": "hostile",
+      "biomes": [
+        "Oceans (near Shipwrecks)"
+      ],
+      "health": 15,
+      "behavior": "Skeletal swordfish that floats in deep water. Aggressive and charges rapidly at players.",
+      "drops": [
+        {
+          "item": "Skelewag Bone",
+          "chance": "80%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Their charges can knock you back significantly. Use shields to stun them.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/2/28/Skelewag.png",
+      "tags": [
+        "hostile",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "skreecher",
+      "name": "Skreecher",
+      "type": "hostile",
+      "biomes": [
+        "Deep Dark"
+      ],
+      "health": 15,
+      "behavior": "Blind. Screeches to alert wardens. Stay stealthy.",
+      "drops": [
+        {
+          "item": "Screamer Core",
+          "chance": "50%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Kill them quietly.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/ad/Skreecher.png",
+      "tags": [
+        "hostile",
+        "caves"
+      ]
+    },
+    {
+      "id": "skunk",
+      "name": "Skunk",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Skunk is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/79/Skunk.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "snow-leopard",
+      "name": "Snow Leopard",
+      "type": "passive",
+      "biomes": [
+        "Snowy Mountains"
+      ],
+      "health": 24,
+      "behavior": "Leaps down steep mountain slopes. Passive to players unless cornered.",
+      "drops": [
+        {
+          "item": "Leopard Fur",
+          "chance": "80%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Very agile climber.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/2/24/Snow_Leopard.png",
+      "tags": [
+        "passive",
+        "cold"
+      ]
+    },
+    {
+      "id": "soul-vulture",
+      "name": "Soul Vulture",
+      "type": "hostile",
+      "biomes": [
+        "Soul Sand Valley"
+      ],
+      "health": 12,
+      "behavior": "Skeletal vulture that attacks from nether skies. Attacks players to consume their soul energy.",
+      "drops": [
+        {
+          "item": "Bone Meal",
+          "chance": "100%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "They are attracted to souls. Keep torches or bright lights around to minimize their aggression.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/d7/Soul_Vulture.png",
+      "tags": [
+        "hostile",
+        "nether",
+        "flying"
+      ]
+    },
+    {
+      "id": "spectre",
+      "name": "Spectre",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Spectre is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/90/Spectre.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "straddler",
+      "name": "Straddler",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Straddler is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/c/cd/Straddler.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "stradpole",
+      "name": "Stradpole",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Stradpole is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/5/50/Stradpole.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "sugar-glider",
+      "name": "Sugar Glider",
+      "type": "passive",
+      "biomes": [
+        "Jungle",
+        "Forests"
+      ],
+      "health": 8,
+      "behavior": "Glides between trees. Tameable with sweet berries. Sits on shoulder.",
+      "drops": [],
+      "notes": "Prevents fall damage if sitting on your shoulder. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/b/b2/Sugar_Glider.png",
+      "tags": [
+        "passive",
+        "tameable"
+      ]
+    },
+    {
+      "id": "sunbird",
+      "name": "Sunbird",
+      "type": "passive",
+      "biomes": [
+        "Mountain Peaks"
+      ],
+      "health": 20,
+      "behavior": "Rare glowing bird that flies high in the sky. Gives speed and slow falling to nearby entities.",
+      "drops": [
+        {
+          "item": "Sunbird Feather",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Follow them to get slow falling when navigating steep mountain peaks.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/6/66/Sunbird.png",
+      "tags": [
+        "passive",
+        "flying",
+        "magic"
+      ]
+    },
+    {
+      "id": "tarantula-hawk",
+      "name": "Tarantula Hawk",
+      "type": "neutral",
+      "biomes": [
+        "Desert",
+        "Badlands"
+      ],
+      "health": 30,
+      "behavior": "Wasp that stings spiders. Applies paralysis status effect to targets.",
+      "drops": [
+        {
+          "item": "Tarantula Hawk Wing",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Paralysis freezes your movement completely for 5 seconds. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/08/Tarantula_Hawk.png",
+      "tags": [
+        "venomous",
+        "flying",
+        "tameable",
+        "neutral"
+      ]
+    },
+    {
+      "id": "tasmanian-devil",
+      "name": "Tasmanian Devil",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Tasmanian Devil is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/a8/Tasmanian_Devil.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "terrapin",
+      "name": "Terrapin",
+      "type": "hostile",
+      "biomes": [
+        "Swamps"
+      ],
+      "health": 12,
+      "behavior": "Aggressive small swamp turtle. Snaps at player feet.",
+      "drops": [
+        {
+          "item": "Terrapin Shell Piece",
+          "chance": "50%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Often found in muddy banks.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/94/Terrapin.png",
+      "tags": [
+        "hostile",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "type": "hostile",
+      "biomes": [
+        "Jungle",
+        "Snowy Taiga"
+      ],
+      "health": 50,
+      "behavior": "Stalks players through tall foliage. Pounces to pin targets down.",
+      "drops": [
+        {
+          "item": "Tiger Fur",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Very stealthy. Listen for rustling leaves in jungle brush.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/ae/Tiger.png",
+      "tags": [
+        "hostile",
+        "ambush"
+      ]
+    },
+    {
+      "id": "toucan",
+      "name": "Toucan",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Toucan is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/03/Toucan_1.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "triops",
+      "name": "Triops",
+      "type": "passive",
+      "biomes": [
+        "Desert",
+        "Badlands"
+      ],
+      "health": 4,
+      "behavior": "Passive, aquatic mobs that die if left on land for too long. Intimidates Crimson Mosquitoes, causing them to fly away.",
+      "drops": [],
+      "notes": "Can be collected using a Water Bucket. Can be bred using Carrots.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/1/16/Triops.png",
+      "tags": [
+        "passive",
+        "breedable",
+        "aquatic"
+      ]
+    },
+    {
+      "id": "tusklin",
+      "name": "Tusklin",
+      "type": "passive",
+      "biomes": [
+        "Any"
+      ],
+      "health": 20,
+      "behavior": "Tusklin is a creature added by Alex's Mobs.",
+      "drops": [],
+      "notes": "",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/1/18/Tusklin.png",
+      "tags": [
+        "passive"
+      ]
+    },
+    {
+      "id": "underminer",
+      "name": "Underminer",
+      "type": "neutral",
+      "biomes": [
+        "Underground (Mineshafts)"
+      ],
+      "health": 20,
+      "behavior": "Neutral, ghostly mob that can walk through walls. Often disappears temporarily if approached.",
+      "drops": [
+        {
+          "item": "Ghostly Pickaxe",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Can only be damaged by magic, such as Splash Potions. Reveals hidden ores in the walls of the mineshaft when active.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/a8/Underminer.png",
+      "tags": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "void-worm",
+      "name": "Void Worm",
+      "type": "boss",
+      "biomes": [
+        "The End (Void)"
+      ],
+      "health": 160,
+      "behavior": "Summoned in the void. Attacks by thrashing, shooting portals, and charge attacks.",
+      "drops": [
+        {
+          "item": "Void Worm Eye",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Void Worm Mandible",
+          "chance": "100%",
+          "amount": "2-4"
+        }
+      ],
+      "notes": "Bring slow falling potions. The worm can hit you even if you are falling in the void.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/d8/Void_Worm.png",
+      "tags": [
+        "boss",
+        "end",
+        "flying"
+      ]
+    },
+    {
+      "id": "warped-mosco",
+      "name": "Warped Mosco",
+      "type": "boss",
+      "biomes": [
+        "Nether (Warped Forest)"
+      ],
+      "health": 150,
+      "behavior": "Aggressive mutant spawned when a Crimson Mosquito bites a Warped Toad. Rapid melee slams.",
+      "drops": [
+        {
+          "item": "Hemolymph Sac",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Shield its melee rush to survive. Use ranged combat.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/3b/Warped_Mosco.png",
+      "tags": [
+        "boss",
+        "nether",
+        "mutated"
+      ]
+    },
+    {
+      "id": "warped-toad",
+      "name": "Warped Toad",
+      "type": "neutral",
+      "biomes": [
+        "Warped Forest"
+      ],
+      "health": 16,
+      "behavior": "Eats small Nether mobs like hoglins and piglins. Tameable.",
+      "drops": [
+        {
+          "item": "Warped Toad Wart",
+          "chance": "80%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Useful for clearing out Nether mobs near your base passively. Can be tamed.",
+      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/5/51/Warped_Toad.png",
+      "tags": [
+        "nether",
+        "tameable",
+        "neutral"
+      ]
+    }
+  ]
+}

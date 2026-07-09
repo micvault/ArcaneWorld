@@ -1,0 +1,87 @@
+{
+  "modId": "ice-and-fire",
+  "modName": "Ice and Fire: Dragons",
+  "icon": "🐉",
+  "description": "Ice and Fire adds legendary mythical creatures to Minecraft. Fight dragons, sea serpents, and encounter creatures from folklore — or tame them and ride them into battle.",
+  "mobs": [
+    {
+      "id": "fire-dragon",
+      "name": "Fire Dragon",
+      "type": "boss",
+      "biomes": ["Extreme Hills", "Roofed Forest", "Desert"],
+      "health": 200,
+      "behavior": "Extremely aggressive. Breathes fire in a wide cone. Has multiple attack stages as health decreases. Destroys terrain.",
+      "drops": [
+        { "item": "Dragon Skull", "chance": "100%", "amount": "1" },
+        { "item": "Dragon Scales", "chance": "100%", "amount": "5-12" },
+        { "item": "Dragon Blood", "chance": "100%", "amount": "1-3" },
+        { "item": "Dragon Heart", "chance": "25%", "amount": "1" }
+      ],
+      "notes": "Fire Resistance is mandatory. Approach from behind or below. The tail sweeps are lethal at close range.",
+      "image": "assets/mobs/fire_dragon.png",
+      "tags": ["boss", "flying", "fire", "legendary", "tameable", "mountable"]
+    },
+    {
+      "id": "ice-dragon",
+      "name": "Ice Dragon",
+      "type": "boss",
+      "biomes": ["Ice Plains", "Cold Taiga", "Frozen Ocean"],
+      "health": 200,
+      "behavior": "Breathes a freezing beam that slows and deals heavy damage. Can summon ice spikes from the ground.",
+      "drops": [
+        { "item": "Dragon Skull", "chance": "100%", "amount": "1" },
+        { "item": "Dragon Scales", "chance": "100%", "amount": "5-12" },
+        { "item": "Dragon Blood", "chance": "100%", "amount": "1-3" },
+        { "item": "Dragon Heart", "chance": "25%", "amount": "1" }
+      ],
+      "notes": "Frost Walker boots help. Stay mobile and dodge ice spike bursts. The freeze effect can pin you for seconds.",
+      "image": "assets/mobs/ice_dragon.png",
+      "tags": ["boss", "flying", "ice", "legendary", "tameable", "mountable"]
+    },
+    {
+      "id": "lightning-dragon",
+      "name": "Lightning Dragon",
+      "type": "boss",
+      "biomes": ["Mesa", "Savanna Plateau"],
+      "health": 220,
+      "behavior": "Calls lightning strikes repeatedly. Immune to lightning. Fastest of all dragon types.",
+      "drops": [
+        { "item": "Dragon Skull", "chance": "100%", "amount": "1" },
+        { "item": "Dragon Scales", "chance": "100%", "amount": "5-12" },
+        { "item": "Lightning Dragon Blood", "chance": "100%", "amount": "1-3" }
+      ],
+      "notes": "Lightning rods do NOT stop it. Wear Netherite to resist, keep gaps for movement.",
+      "image": null,
+      "tags": ["boss", "flying", "lightning", "legendary", "tameable", "mountable"]
+    },
+    {
+      "id": "sea-serpent",
+      "name": "Sea Serpent",
+      "type": "hostile",
+      "biomes": ["Ocean", "Deep Ocean", "Frozen Ocean"],
+      "health": 120,
+      "behavior": "Lurks in deep water. Drags players underwater and constricts. Cannot be lured onto land easily.",
+      "drops": [
+        { "item": "Sea Serpent Scale", "chance": "100%", "amount": "4-8" },
+        { "item": "Sea Serpent Fang", "chance": "60%", "amount": "1-3" }
+      ],
+      "notes": "Breathing potions are essential. The constrict attack deals massive continuous damage.",
+      "image": null,
+      "tags": ["aquatic", "hostile", "ocean"]
+    },
+    {
+      "id": "hippogryph",
+      "name": "Hippogryph",
+      "type": "neutral",
+      "biomes": ["Plains", "Savanna", "Mountains"],
+      "health": 45,
+      "behavior": "Passive unless provoked. Can be tamed with rabbit feet. Once tamed, allows aerial riding.",
+      "drops": [
+        { "item": "Hippogryph Feather", "chance": "100%", "amount": "2-4" }
+      ],
+      "notes": "One of the earliest mounts you can get. Excellent for exploring before dragon taming.",
+      "image": null,
+      "tags": ["tameable", "mountable", "flying"]
+    }
+  ]
+}

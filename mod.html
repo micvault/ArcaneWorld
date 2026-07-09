@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    const id = new URLSearchParams(window.location.search).get('id');
+    if (id) {
+      window.location.replace('index.html#mod=' + id);
+    } else {
+      window.location.replace('index.html');
+    }
+  </script>
+</head>
+<body>
+  Redirecting to the main wiki page...
+</body>
+</html>
