@@ -275,7 +275,7 @@ async function initIndexPage() {
           <div class="mod-card-horizontal__title-row">
             <h3 class="mod-card-horizontal__title">${mod.name}</h3>
             ${mod.documented 
-              ? '<span class="tag tag--passive" style="font-size:0.6rem;padding:2px 8px;border-radius:4px;text-transform:uppercase;">Documented</span>' 
+              ? '<span class="tag tag--passive" style="font-size:0.6rem;padding:2px 8px;border-radius:4px;text-transform:uppercase;">Mobs Documented</span>' 
               : '<span class="tag tag--default" style="font-size:0.6rem;padding:2px 8px;border-radius:4px;text-transform:uppercase;background:rgba(255,255,255,0.06);color:var(--text-muted);border:1px solid rgba(255,255,255,0.06);">Undocumented</span>'}
           </div>
           <p class="mod-card-horizontal__description">${mod.description}</p>
