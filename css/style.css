@@ -607,15 +607,7 @@ p  { line-height: 1.7; color: var(--text-secondary); }
   border: 1px solid var(--border-subtle);
   border-radius: var(--r-md);
   transition: all var(--mid);
-  cursor: pointer;
   animation: fadeUp 0.4s var(--ease) both;
-}
-
-.mod-card-horizontal:hover {
-  background: var(--bg-raised);
-  border-color: var(--border-glow);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-  transform: translateY(-2px);
 }
 
 .mod-card-horizontal__icon-wrapper {

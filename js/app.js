@@ -233,17 +233,8 @@ async function initIndexPage() {
   const mobsBadge = $('#count-mobs-badge');
   if (mobsBadge) mobsBadge.textContent = `${mobsDatabase.length} entries`;
 
-  const modsBadge = $('#count-mods-homepage-badge');
-  if (modsBadge) modsBadge.textContent = `${modsList ? modsList.length : 0} mods`;
-}
-
-// =============================================
-// MODS LIST VIEW — Documented Mods List Page (Modrinth style)
-// =============================================
-async function initModsListPage() {
-  await loadAllDatabase();
-
-  const modsListContainer = $('#mods-page-list');
+  // Populate Content Mods List directly on homepage
+  const modsListContainer = $('#mods-homepage-list');
   if (modsListContainer && modsList) {
     modsListContainer.innerHTML = '';
     modsList.forEach((mod, idx) => {
@@ -275,15 +266,7 @@ async function initModsListPage() {
             ${categoriesHTML}
           </div>
         </div>
-        <div class="mod-card-horizontal__meta">
-          <span class="mod-card-horizontal__count">${modCount}</span>
-          <span class="mod-card-horizontal__count-label">mobs</span>
-        </div>
       `;
-      card.addEventListener('click', () => {
-        preselectedMod = mod.slug;
-        window.location.hash = '#mobs';
-      });
       modsListContainer.appendChild(card);
     });
   }
@@ -512,12 +495,6 @@ function handleRouting() {
     if (mobsView) {
       mobsView.style.display = 'block';
       initMobsPage();
-    }
-  } else if (hash === '#mods') {
-    const modsView = $('#view-mods');
-    if (modsView) {
-      modsView.style.display = 'block';
-      initModsListPage();
     }
   } else if (hash === '#items') {
     const itemsView = $('#view-items');

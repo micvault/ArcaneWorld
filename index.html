@@ -97,42 +97,18 @@
               <span class="category-card__action">Open →</span>
             </div>
           </a>
-
-          <!-- Mods Card -->
-          <a class="category-card animate-fadeup delay-4" href="#mods">
-            <span class="category-card__icon animate-float">🔮</span>
-            <h3 class="category-card__name">Content Mods</h3>
-            <p class="category-card__desc">Browse the modpack's documented creator mods and view their specific mobs, items, and settings.</p>
-            <div class="category-card__footer">
-              <span class="category-card__count" id="count-mods-homepage-badge">— mods</span>
-              <span class="category-card__action">Open →</span>
-            </div>
-          </a>
         </div>
       </div>
     </section>
-  </div>
 
-  <!-- VIEW: MODS DATABASE -->
-  <div id="view-mods" class="view-container" style="display: none;">
-    <!-- HERO -->
-    <section class="hero" aria-labelledby="mods-hero-title" style="padding: 3rem 0 2rem; text-align:center;">
-      <div class="hero__bg"></div>
-      <div class="container" style="position:relative;z-index:1;">
-        <nav class="breadcrumb" aria-label="Breadcrumb" style="justify-content:center;margin-bottom:1.5rem;">
-          <a href="#">Home</a>
-          <span class="breadcrumb__sep">/</span>
-          <span class="breadcrumb__current">Documented Mods</span>
-        </nav>
-        <h1 class="hero__title" id="mods-hero-title">Documented Mods</h1>
-        <p class="hero__subtitle">Browse the content, creatures, and items added by each mod in the modpack.</p>
-      </div>
-    </section>
-
-    <!-- MODS LISTING -->
-    <section class="section">
+    <!-- CONTENT MODS GRID SECTION (Homepage Inline) -->
+    <section class="section" aria-labelledby="mods-section-title" style="border-top: 1px solid var(--border-subtle); padding-top: var(--sp-xl);">
       <div class="container">
-        <div class="mod-list" id="mods-page-list" role="list">
+        <div class="section__header">
+          <h2 class="section__title" id="mods-section-title">Documented Mods</h2>
+          <p class="section__subtitle">Browse the content, creatures, and items added by each mod in the modpack.</p>
+        </div>
+        <div class="mod-list" id="mods-homepage-list" role="list">
           <!-- Populated dynamically via JS -->
         </div>
       </div>
