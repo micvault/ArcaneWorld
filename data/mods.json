@@ -3,7 +3,8 @@
     "id": "alexs-mobs",
     "name": "Alex's Mobs",
     "slug": "alexs-mobs",
-    "icon": "🦎",
+    "icon": "https://cdn.modrinth.com/data/2cMuAZAp/fbe04602fb0fb336be05e7c40378156b49d50156_96.webp",
+    "emoji": "🦎",
     "description": "Adds a wide variety of unique mobs with complex behaviors, drops, and interactions.",
     "categories": ["mobs"],
     "entryCount": 90,
@@ -13,10 +14,11 @@
     "id": "ice-and-fire",
     "name": "Ice and Fire: Dragons",
     "slug": "ice-and-fire",
-    "icon": "🐉",
+    "icon": "https://cdn.modrinth.com/data/VpmCsizY/be6e93e98c3676ffc9216a7eb18fa70d48098502_96.webp",
+    "emoji": "🐉",
     "description": "Adds mythical creatures like dragons, sea serpents, hippogryphs, and more.",
     "categories": ["mobs", "boss"],
-    "entryCount": 19,
+    "entryCount": 18,
     "featured": true
   }
 ]

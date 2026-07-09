@@ -103,7 +103,7 @@ function getWikiUrl(mob) {
 // =============================================
 function buildMobDetail(mob) {
   const typeTag = buildTag(mob.type.toUpperCase(), typeClass(mob.type));
-  const modTag = buildTag(`${mob.modIcon || '🔮'} ${mob.modName}`, 'mod');
+  const modTag = buildTag(`${mob.modEmoji || '🔮'} ${mob.modName}`, 'mod');
   const extraTags = (mob.tags || []).map(t => buildTag(t, typeClass(t))).join('');
   
   const wikiUrl = getWikiUrl(mob);
@@ -186,6 +186,7 @@ function buildMobDetail(mob) {
 let modsList = null;       // Mods index cache
 let mobsDatabase = [];     // Unified list of all mobs from all mods
 let dataLoaded = false;    // Loading lock
+let preselectedMod = 'all';// Global filter carry-over for mod page redirection
 
 async function loadAllDatabase() {
   if (dataLoaded) return;
@@ -204,6 +205,7 @@ async function loadAllDatabase() {
           mob.modSlug = mod.slug;
           mob.modName = mod.name;
           mob.modIcon = mod.icon;
+          mob.modEmoji = mod.emoji;
           mobsDatabase.push(mob);
         });
       } catch (e) {
@@ -217,7 +219,7 @@ async function loadAllDatabase() {
 }
 
 // =============================================
-// INDEX PAGE — Dashboard Category Counts
+// INDEX PAGE — Dashboard Category Counts & Badges
 // =============================================
 async function initIndexPage() {
   await loadAllDatabase();
@@ -230,6 +232,61 @@ async function initIndexPage() {
   // Badges
   const mobsBadge = $('#count-mobs-badge');
   if (mobsBadge) mobsBadge.textContent = `${mobsDatabase.length} entries`;
+
+  const modsBadge = $('#count-mods-homepage-badge');
+  if (modsBadge) modsBadge.textContent = `${modsList ? modsList.length : 0} mods`;
+}
+
+// =============================================
+// MODS LIST VIEW — Documented Mods List Page (Modrinth style)
+// =============================================
+async function initModsListPage() {
+  await loadAllDatabase();
+
+  const modsListContainer = $('#mods-page-list');
+  if (modsListContainer && modsList) {
+    modsListContainer.innerHTML = '';
+    modsList.forEach((mod, idx) => {
+      const modCount = mobsDatabase.filter(m => m.modId === mod.id).length;
+      
+      const card = document.createElement('div');
+      card.className = 'mod-card-horizontal';
+      card.style.animationDelay = `${idx * 0.05}s`;
+      
+      const categoriesHTML = (mod.categories || []).map(cat => 
+        `<span class="tag tag--default">${cat}</span>`
+      ).join('');
+
+      const iconHTML = (mod.icon && mod.icon.startsWith('http'))
+        ? `<img src="${mod.icon}" alt="${mod.name}" style="width:100%;height:100%;object-fit:contain;" />`
+        : `<span>${mod.icon || '🔮'}</span>`;
+
+      card.innerHTML = `
+        <div class="mod-card-horizontal__icon-wrapper">
+          ${iconHTML}
+        </div>
+        <div class="mod-card-horizontal__content">
+          <div class="mod-card-horizontal__title-row">
+            <h3 class="mod-card-horizontal__title">${mod.name}</h3>
+            ${mod.featured ? '<span class="tag tag--boss" style="font-size:0.6rem;padding:2px 8px;border-radius:4px;">Featured</span>' : ''}
+          </div>
+          <p class="mod-card-horizontal__description">${mod.description}</p>
+          <div class="mod-card-horizontal__tags">
+            ${categoriesHTML}
+          </div>
+        </div>
+        <div class="mod-card-horizontal__meta">
+          <span class="mod-card-horizontal__count">${modCount}</span>
+          <span class="mod-card-horizontal__count-label">mobs</span>
+        </div>
+      `;
+      card.addEventListener('click', () => {
+        preselectedMod = mod.slug;
+        window.location.hash = '#mobs';
+      });
+      modsListContainer.appendChild(card);
+    });
+  }
 }
 
 // =============================================
@@ -241,6 +298,12 @@ async function initMobsPage() {
   const grid = $('#mob-grid');
   if (!grid) return;
 
+  // Filter state
+  let selectedMod = preselectedMod || 'all';
+  preselectedMod = 'all'; // Reset after applying
+  let selectedType = 'all';
+  let searchQuery = '';
+
   // Populate Mod Filter Select Dropdown
   const select = $('#mob-mod-select');
   if (select) {
@@ -249,15 +312,11 @@ async function initMobsPage() {
     if (modsList) {
       modsList.forEach(mod => {
         const modCount = mobsDatabase.filter(m => m.modId === mod.id).length;
-        select.innerHTML += `<option value="${mod.slug}">${mod.icon || '🔮'} ${mod.name} (${modCount})</option>`;
+        select.innerHTML += `<option value="${mod.slug}">${mod.emoji || '🔮'} ${mod.name} (${modCount})</option>`;
       });
     }
+    select.value = selectedMod; // Reflect preselected mod
   }
-
-  // Filter state
-  let selectedMod = 'all';
-  let selectedType = 'all';
-  let searchQuery = '';
 
   function getFilteredMobs() {
     return mobsDatabase.filter(mob => {
@@ -287,7 +346,7 @@ async function initMobsPage() {
       card.className = `mob-card animate-fadeup`;
       card.style.animationDelay = `${i * 0.03}s`;
       const typeTag = buildTag(mob.type.toUpperCase(), typeClass(mob.type));
-      const modTag = buildTag(`${mob.modIcon || '🔮'} ${mob.modName}`, 'mod');
+      const modTag = buildTag(`${mob.modEmoji || '🔮'} ${mob.modName}`, 'mod');
       const extraTags = (mob.tags || []).map(t => buildTag(t, typeClass(t))).join('');
 
       const cardImageHTML = mob.image ? `
@@ -453,6 +512,12 @@ function handleRouting() {
     if (mobsView) {
       mobsView.style.display = 'block';
       initMobsPage();
+    }
+  } else if (hash === '#mods') {
+    const modsView = $('#view-mods');
+    if (modsView) {
+      modsView.style.display = 'block';
+      initModsListPage();
     }
   } else if (hash === '#items') {
     const itemsView = $('#view-items');
