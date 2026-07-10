@@ -82,6 +82,7 @@ const wikiBases = {
   'alexs-mobs': 'https://alexs-mobs-unofficial.fandom.com/wiki/',
   'ice-and-fire': 'https://ice-and-fire-mod.fandom.com/wiki/',
   'mowzies-mobs': 'https://mowziesmobs.fandom.com/wiki/',
+  'the-aether': 'https://aether.wiki.gg/wiki/The_Aether/',
   'friends-and-foes-forge': 'https://github.com/Faboslav/friends-and-foes/wiki/'
 };
 

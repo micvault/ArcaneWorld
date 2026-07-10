@@ -1,0 +1,487 @@
+﻿{
+  "modId": "the-aether",
+  "modName": "The Aether",
+  "icon": "A",
+  "description": "The Aether adds a bright sky dimension filled with flying wildlife, dungeon guardians, hostile cloud creatures, and classic boss encounters.",
+  "mobs": [
+    {
+      "id": "aerbunny",
+      "name": "Aerbunny",
+      "type": "passive",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 6,
+      "behavior": "Passive sky rabbit that wanders the Aether and avoids direct combat.",
+      "drops": [
+        {
+          "item": "String",
+          "chance": "Common",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a passive mob. Known for resting on players' heads and slowing falls while carried.",
+      "image": "https://aether.wiki.gg/images/thumb/A1_Aerbunny_Modern.png/150px-A1_Aerbunny_Modern.png?adfa3e",
+      "tags": [
+        "passive",
+        "aether",
+        "flying"
+      ]
+    },
+    {
+      "id": "aerwhale",
+      "name": "Aerwhale",
+      "type": "passive",
+      "biomes": [
+        "The Aether Sky"
+      ],
+      "health": 50,
+      "behavior": "Massive passive creature that drifts through the Aether sky and does not attack players.",
+      "drops": [],
+      "notes": "Listed by the Aether wiki as a passive mob. More of an ambient sky giant than a combat target.",
+      "image": "https://aether.wiki.gg/images/Aerwhale_Render.png",
+      "tags": [
+        "passive",
+        "aether",
+        "flying",
+        "ambient"
+      ]
+    },
+    {
+      "id": "flying-cow",
+      "name": "Flying Cow",
+      "type": "passive",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 10,
+      "behavior": "Passive winged cow that behaves like livestock and can glide around the Aether landscape.",
+      "drops": [
+        {
+          "item": "Leather",
+          "chance": "Common",
+          "amount": "0-2"
+        },
+        {
+          "item": "Raw Beef",
+          "chance": "Common",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a passive mob. Can be saddled and ridden in classic Aether gameplay.",
+      "image": "https://aether.wiki.gg/images/Flying_Cow_Still_Render.png",
+      "tags": [
+        "passive",
+        "aether",
+        "flying",
+        "mountable"
+      ]
+    },
+    {
+      "id": "moa",
+      "name": "Moa",
+      "type": "passive",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 20,
+      "behavior": "Passive flightless bird that can become a valuable mount once raised and equipped.",
+      "drops": [
+        {
+          "item": "Moa Egg",
+          "chance": "Varies",
+          "amount": "0-1"
+        },
+        {
+          "item": "Feather",
+          "chance": "Common",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a passive mob. Moas are a signature Aether mount, with variants that differ in jump and flight capability.",
+      "image": "https://aether.wiki.gg/images/Modern_Blue_Moa.png",
+      "tags": [
+        "passive",
+        "aether",
+        "tameable",
+        "mountable"
+      ]
+    },
+    {
+      "id": "phyg",
+      "name": "Phyg",
+      "type": "passive",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 10,
+      "behavior": "Passive winged pig that roams the Aether and can be used as a flying mount.",
+      "drops": [
+        {
+          "item": "Raw Porkchop",
+          "chance": "Common",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a passive mob. A familiar pig-like creature adapted for the sky dimension.",
+      "image": "https://aether.wiki.gg/images/Phyg_Still_Render.png",
+      "tags": [
+        "passive",
+        "aether",
+        "flying",
+        "mountable"
+      ]
+    },
+    {
+      "id": "sheepuff",
+      "name": "Sheepuff",
+      "type": "passive",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 8,
+      "behavior": "Passive woolly creature that floats and wanders through the Aether.",
+      "drops": [
+        {
+          "item": "Wool",
+          "chance": "Common",
+          "amount": "1-3"
+        },
+        {
+          "item": "Raw Mutton",
+          "chance": "Common",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a passive mob. Functions as the Aether's sheep-like livestock.",
+      "image": "https://aether.wiki.gg/images/thumb/Sheepuff_Render.png/150px-Sheepuff_Render.png?67e9a4",
+      "tags": [
+        "passive",
+        "aether",
+        "livestock"
+      ]
+    },
+    {
+      "id": "whirlwind",
+      "name": "Whirlwind",
+      "type": "neutral",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 10,
+      "behavior": "Neutral air entity that moves like a small wind current and can disrupt nearby players or mobs.",
+      "drops": [],
+      "notes": "Listed by the Aether wiki as a neutral mob. The linked detail page is currently a placeholder, so stats are conservative.",
+      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/a/ad/Hostile_Whirlwind.jpg/revision/latest/scale-to-width-down/1000?cb=20180126123321",
+      "tags": [
+        "neutral",
+        "aether",
+        "flying"
+      ]
+    },
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "type": "neutral",
+      "biomes": [
+        "Silver Dungeon"
+      ],
+      "health": 50,
+      "behavior": "Neutral dungeon warrior that becomes hostile when challenged or provoked.",
+      "drops": [
+        {
+          "item": "Victory Medal",
+          "chance": "Common",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a neutral mob. Valkyries are tied to Silver Dungeon progression and the Valkyrie Queen encounter.",
+      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/d/d5/Valkyrie.png/revision/latest?cb=20180126123535",
+      "tags": [
+        "neutral",
+        "aether",
+        "dungeon"
+      ]
+    },
+    {
+      "id": "aechor-plant",
+      "name": "Aechor Plant",
+      "type": "hostile",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 20,
+      "behavior": "Hostile plant that attacks nearby players with poison needles.",
+      "drops": [
+        {
+          "item": "Aechor Petal",
+          "chance": "Common",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a hostile mob. Keep distance to avoid poison pressure.",
+      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/c/c4/Display_Aechor_Plant.png/revision/latest/scale-to-width-down/150?cb=20180811193651",
+      "tags": [
+        "hostile",
+        "aether",
+        "plant",
+        "poison"
+      ]
+    },
+    {
+      "id": "blue-swet",
+      "name": "Blue Swet",
+      "type": "hostile",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 8,
+      "behavior": "Hostile slime-like creature that jumps at players and can interfere with movement.",
+      "drops": [
+        {
+          "item": "Swet Ball",
+          "chance": "Common",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a hostile mob. Blue Swets are the common hostile Swet variant.",
+      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/5/5d/Display_Swet.png/revision/latest/scale-to-width-down/150?cb=20180227174641",
+      "tags": [
+        "hostile",
+        "aether",
+        "slime"
+      ]
+    },
+    {
+      "id": "golden-swet",
+      "name": "Golden Swet",
+      "type": "hostile",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 12,
+      "behavior": "Hostile rare Swet variant that leaps at players and can be more rewarding than blue Swets.",
+      "drops": [
+        {
+          "item": "Golden Amber",
+          "chance": "Rare",
+          "amount": "0-1"
+        },
+        {
+          "item": "Swet Ball",
+          "chance": "Common",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a hostile mob. Treat it like a rarer, more valuable Swet encounter.",
+      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/5/5d/Display_Swet.png/revision/latest/scale-to-width-down/150?cb=20180227174641",
+      "tags": [
+        "hostile",
+        "aether",
+        "slime",
+        "rare"
+      ]
+    },
+    {
+      "id": "cockatrice",
+      "name": "Cockatrice",
+      "type": "hostile",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 20,
+      "behavior": "Hostile flying predator that pressures players from the air.",
+      "drops": [
+        {
+          "item": "Feather",
+          "chance": "Common",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a hostile mob. Separate from similarly named creatures in other mods.",
+      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/0/04/Display_Cockatrice.png/revision/latest/scale-to-width-down/150?cb=20180811193742",
+      "tags": [
+        "hostile",
+        "aether",
+        "flying"
+      ]
+    },
+    {
+      "id": "evil-whirlwind",
+      "name": "Evil Whirlwind",
+      "type": "hostile",
+      "biomes": [
+        "The Aether"
+      ],
+      "health": 10,
+      "behavior": "Hostile wind entity that attacks players and disrupts movement.",
+      "drops": [],
+      "notes": "Listed by the Aether wiki as a hostile mob. The linked detail page is currently a placeholder, so stats are conservative.",
+      "image": "https://static.wikia.nocookie.net/aethermod/images/a/ad/Hostile_Whirlwind.jpg/revision/latest/scale-to-width-down/1000?cb=20110904224939",
+      "tags": [
+        "hostile",
+        "aether",
+        "flying"
+      ]
+    },
+    {
+      "id": "zephyr",
+      "name": "Zephyr",
+      "type": "hostile",
+      "biomes": [
+        "The Aether Sky"
+      ],
+      "health": 10,
+      "behavior": "Hostile cloud creature that floats through the sky and fires snowball-like projectiles.",
+      "drops": [
+        {
+          "item": "Cloud Parachute",
+          "chance": "Rare",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a hostile mob. Dangerous near island edges because knockback can send players into the void.",
+      "image": "https://aether.wiki.gg/images/A1_Zephyr_Modern.png",
+      "tags": [
+        "hostile",
+        "aether",
+        "flying",
+        "projectile"
+      ]
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "type": "hostile",
+      "biomes": [
+        "Bronze Dungeon"
+      ],
+      "health": 20,
+      "behavior": "Hostile dungeon guardian that attacks intruders inside Bronze Dungeons.",
+      "drops": [],
+      "notes": "Listed by the Aether wiki as a hostile mob. Commonly associated with Slider's dungeon path.",
+      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/0/0f/Display_Sentry_Guardian.png/revision/latest/scale-to-width-down/150?cb=20180126123038",
+      "tags": [
+        "hostile",
+        "aether",
+        "dungeon"
+      ]
+    },
+    {
+      "id": "mimic",
+      "name": "Mimic",
+      "type": "hostile",
+      "biomes": [
+        "Dungeons"
+      ],
+      "health": 20,
+      "behavior": "Hostile chest-like monster that disguises itself as loot before attacking players.",
+      "drops": [
+        {
+          "item": "Dungeon Loot",
+          "chance": "Varies",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a hostile mob. Approach suspicious chests carefully in dungeon areas.",
+      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/0/03/Display_Mimic.png/revision/latest/scale-to-width-down/150?cb=20180126123029",
+      "tags": [
+        "hostile",
+        "aether",
+        "dungeon"
+      ]
+    },
+    {
+      "id": "fire-minion",
+      "name": "Fire Minion",
+      "type": "hostile",
+      "biomes": [
+        "Gold Dungeon"
+      ],
+      "health": 20,
+      "behavior": "Hostile fire servant connected to the Sun Spirit encounter.",
+      "drops": [],
+      "notes": "Listed by the Aether wiki as a hostile mob. Expect fire pressure around Gold Dungeon combat.",
+      "image": "https://wiki.craftland.org/w/images/a/a2/Sunspirit.png",
+      "tags": [
+        "hostile",
+        "aether",
+        "fire",
+        "dungeon"
+      ]
+    },
+    {
+      "id": "slider",
+      "name": "Slider",
+      "type": "boss",
+      "biomes": [
+        "Bronze Dungeon"
+      ],
+      "health": 500,
+      "behavior": "Boss mob that charges around its arena and crushes players with heavy sliding attacks.",
+      "drops": [
+        {
+          "item": "Bronze Dungeon Treasure Key",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a boss mob. Can only be fought intentionally in its dungeon arena.",
+      "image": "https://aether.wiki.gg/images/thumb/SliderActive_Render.png/150px-SliderActive_Render.png?e8a4a5",
+      "tags": [
+        "boss",
+        "aether",
+        "dungeon"
+      ]
+    },
+    {
+      "id": "valkyrie-queen",
+      "name": "Valkyrie Queen",
+      "type": "boss",
+      "biomes": [
+        "Silver Dungeon"
+      ],
+      "health": 500,
+      "behavior": "Boss mob that commands the Silver Dungeon and challenges players in direct combat.",
+      "drops": [
+        {
+          "item": "Silver Dungeon Treasure Key",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a boss mob. Usually challenged after collecting enough Victory Medals from Valkyries.",
+      "image": "https://aether.wiki.gg/images/thumb/Valkyrie_Queen_Render.png/150px-Valkyrie_Queen_Render.png?63387a",
+      "tags": [
+        "boss",
+        "aether",
+        "dungeon"
+      ]
+    },
+    {
+      "id": "sun-spirit",
+      "name": "Sun Spirit",
+      "type": "boss",
+      "biomes": [
+        "Gold Dungeon"
+      ],
+      "health": 500,
+      "behavior": "Boss mob that controls fire-based hazards and anchors the Gold Dungeon encounter.",
+      "drops": [
+        {
+          "item": "Gold Dungeon Treasure Key",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Listed by the Aether wiki as a boss mob. Fire resistance and careful arena movement are valuable.",
+      "image": "https://aether.wiki.gg/images/Modern_Sun_Spirit.png",
+      "tags": [
+        "boss",
+        "aether",
+        "fire",
+        "dungeon"
+      ]
+    }
+  ]
+}

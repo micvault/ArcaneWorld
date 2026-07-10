@@ -27,6 +27,21 @@
     "documented": true
   },
   {
+    "id": "the-aether",
+    "name": "The Aether",
+    "slug": "the-aether",
+    "icon": "https://aether.wiki.gg/images/Logo_The_Aether.png?3ced56",
+    "emoji": "A",
+    "description": "A classic sky dimension mod with floating islands, dungeons, flying wildlife, hostile cloud creatures, and iconic boss encounters.",
+    "categories": [
+      "adventure",
+      "mobs",
+      "worldgen"
+    ],
+    "entryCount": 20,
+    "documented": true
+  },
+  {
     "id": "bossesrise",
     "name": "Bosses'Rise",
     "slug": "bossesrise",
