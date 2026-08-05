@@ -70,6 +70,58 @@
         </a>
       </div>
 
+      <div class="sidebar-group">
+        <div class="sidebar-group__title">Guides</div>
+        <a href="#guides" class="sidebar-link" id="nav-guides">
+          <span class="sidebar-link__icon">📖</span>
+          <span>Spellbook Guide</span>
+        </a>
+        <a href="#guides" class="sidebar-link">
+          <span class="sidebar-link__icon">🐉</span>
+          <span>Taming a Dragon</span>
+        </a>
+        <a href="#guides" class="sidebar-link">
+          <span class="sidebar-link__icon">🎩</span>
+          <span>Collecting Hats</span>
+        </a>
+        <a href="#guides" class="sidebar-link">
+          <span class="sidebar-link__icon">👺</span>
+          <span>Goblin Traders</span>
+        </a>
+        <a href="#guides" class="sidebar-link">
+          <span class="sidebar-link__icon">🚩</span>
+          <span>Claiming Chunks</span>
+        </a>
+        <a href="#guides" class="sidebar-link">
+          <span class="sidebar-link__icon">🎒</span>
+          <span>Upgraded Backpacks</span>
+        </a>
+        <a href="#guides" class="sidebar-link">
+          <span class="sidebar-link__icon">🧭</span>
+          <span>Compass (Locations)</span>
+        </a>
+        <a href="#guides" class="sidebar-link">
+          <span class="sidebar-link__icon">📗</span>
+          <span>XP Tome</span>
+        </a>
+        <a href="#guides" class="sidebar-link">
+          <span class="sidebar-link__icon">⛏️</span>
+          <span>Vein Mining</span>
+        </a>
+      </div>
+
+      <div class="sidebar-group">
+        <div class="sidebar-group__title">FAQs</div>
+        <a href="#faqs" class="sidebar-link" id="nav-faqs">
+          <span class="sidebar-link__icon">📥</span>
+          <span>How to install modpack</span>
+        </a>
+        <a href="#faqs" class="sidebar-link">
+          <span class="sidebar-link__icon">🔄</span>
+          <span>How to update modpack</span>
+        </a>
+      </div>
+
       <div class="sidebar-group" style="margin-top: auto;">
         <div class="sidebar-group__title">Mods Directory</div>
         <a href="#included-mods" class="sidebar-link" id="nav-included-mods">
@@ -261,6 +313,36 @@
           </div>
           <div class="mods-grid" id="items-page-grid">
             <!-- Populated dynamically via app.js from data/items.json -->
+          </div>
+        </section>
+      </div>
+
+      <!-- VIEW 7: GUIDES -->
+      <div id="view-guides" class="wiki-view" style="display: none;">
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <span style="font-size: 1.2rem;">📖</span>
+              Community & Developer Guides
+            </h2>
+          </div>
+          <div class="mods-grid" id="guides-page-grid">
+            <!-- Populated dynamically via app.js from data/guides.json -->
+          </div>
+        </section>
+      </div>
+
+      <!-- VIEW 8: FAQS -->
+      <div id="view-faqs" class="wiki-view" style="display: none;">
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <span style="font-size: 1.2rem;">❓</span>
+              Frequently Asked Questions (FAQs)
+            </h2>
+          </div>
+          <div class="mods-grid" id="faqs-page-grid">
+            <!-- Populated dynamically via app.js from data/faqs.json -->
           </div>
         </section>
       </div>

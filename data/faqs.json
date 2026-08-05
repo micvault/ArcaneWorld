@@ -1,0 +1,18 @@
+[
+  {
+    "id": "install-modpack",
+    "name": "How to install modpack",
+    "slug": "install-modpack",
+    "emoji": "📥",
+    "category": "Installation",
+    "description": "Step-by-step instructions on importing the Arcane World modpack zip file into Prism Launcher, CurseForge, or Modrinth App."
+  },
+  {
+    "id": "update-modpack",
+    "name": "How to update modpack",
+    "slug": "update-modpack",
+    "emoji": "🔄",
+    "category": "Updates",
+    "description": "How to update your modpack to the latest server release without losing your single-player saves, keybinds, or custom configs."
+  }
+]

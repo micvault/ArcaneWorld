@@ -161,6 +161,8 @@ let includedModsList = [];
 let magicSchoolsList = [];
 let dimensionsList = [];
 let itemsList = [];
+let guidesList = [];
+let faqsList = [];
 let dataLoaded = false;
 let currentModFilter = 'all';
 let currentTypeFilter = 'all';
@@ -183,6 +185,12 @@ async function loadAllDatabase() {
 
     const itemsData = await fetchJSON('data/items.json') || await fetchJSON('./data/items.json') || [];
     itemsList = itemsData;
+
+    const guidesData = await fetchJSON('data/guides.json') || await fetchJSON('./data/guides.json') || [];
+    guidesList = guidesData;
+
+    const faqsData = await fetchJSON('data/faqs.json') || await fetchJSON('./data/faqs.json') || [];
+    faqsList = faqsData;
 
     mobsDatabase = [];
 
@@ -228,6 +236,8 @@ function handleRouting() {
   const viewMagic = $('#view-magic-schools');
   const viewDimensions = $('#view-dimensions');
   const viewItems = $('#view-items');
+  const viewGuides = $('#view-guides');
+  const viewFaqs = $('#view-faqs');
 
   const navHome = $('#nav-home');
   const navMobs = $('#nav-mobs');
@@ -235,6 +245,8 @@ function handleRouting() {
   const navMagic = $('#nav-magic-schools');
   const navDimensions = $('#nav-dimensions');
   const navItems = $('#nav-items');
+  const navGuides = $('#nav-guides');
+  const navFaqs = $('#nav-faqs');
 
   if (hash.startsWith('#mobs')) {
     if (viewHome) viewHome.style.display = 'none';
@@ -243,6 +255,8 @@ function handleRouting() {
     if (viewMagic) viewMagic.style.display = 'none';
     if (viewDimensions) viewDimensions.style.display = 'none';
     if (viewItems) viewItems.style.display = 'none';
+    if (viewGuides) viewGuides.style.display = 'none';
+    if (viewFaqs) viewFaqs.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.add('active');
@@ -250,6 +264,8 @@ function handleRouting() {
     if (navMagic) navMagic.classList.remove('active');
     if (navDimensions) navDimensions.classList.remove('active');
     if (navItems) navItems.classList.remove('active');
+    if (navGuides) navGuides.classList.remove('active');
+    if (navFaqs) navFaqs.classList.remove('active');
 
     renderMobsGrid();
   } else if (hash.startsWith('#included-mods')) {
@@ -259,6 +275,8 @@ function handleRouting() {
     if (viewMagic) viewMagic.style.display = 'none';
     if (viewDimensions) viewDimensions.style.display = 'none';
     if (viewItems) viewItems.style.display = 'none';
+    if (viewGuides) viewGuides.style.display = 'none';
+    if (viewFaqs) viewFaqs.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.remove('active');
@@ -266,6 +284,8 @@ function handleRouting() {
     if (navMagic) navMagic.classList.remove('active');
     if (navDimensions) navDimensions.classList.remove('active');
     if (navItems) navItems.classList.remove('active');
+    if (navGuides) navGuides.classList.remove('active');
+    if (navFaqs) navFaqs.classList.remove('active');
 
     renderIncludedModsGrid();
   } else if (hash.startsWith('#magic-schools')) {
@@ -275,6 +295,8 @@ function handleRouting() {
     if (viewMagic) viewMagic.style.display = 'block';
     if (viewDimensions) viewDimensions.style.display = 'none';
     if (viewItems) viewItems.style.display = 'none';
+    if (viewGuides) viewGuides.style.display = 'none';
+    if (viewFaqs) viewFaqs.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.remove('active');
@@ -282,6 +304,8 @@ function handleRouting() {
     if (navMagic) navMagic.classList.add('active');
     if (navDimensions) navDimensions.classList.remove('active');
     if (navItems) navItems.classList.remove('active');
+    if (navGuides) navGuides.classList.remove('active');
+    if (navFaqs) navFaqs.classList.remove('active');
 
     renderMagicSchoolsGrid();
   } else if (hash.startsWith('#dimensions')) {
@@ -291,6 +315,8 @@ function handleRouting() {
     if (viewMagic) viewMagic.style.display = 'none';
     if (viewDimensions) viewDimensions.style.display = 'block';
     if (viewItems) viewItems.style.display = 'none';
+    if (viewGuides) viewGuides.style.display = 'none';
+    if (viewFaqs) viewFaqs.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.remove('active');
@@ -298,6 +324,8 @@ function handleRouting() {
     if (navMagic) navMagic.classList.remove('active');
     if (navDimensions) navDimensions.classList.add('active');
     if (navItems) navItems.classList.remove('active');
+    if (navGuides) navGuides.classList.remove('active');
+    if (navFaqs) navFaqs.classList.remove('active');
 
     renderDimensionsGrid();
   } else if (hash.startsWith('#items')) {
@@ -307,6 +335,8 @@ function handleRouting() {
     if (viewMagic) viewMagic.style.display = 'none';
     if (viewDimensions) viewDimensions.style.display = 'none';
     if (viewItems) viewItems.style.display = 'block';
+    if (viewGuides) viewGuides.style.display = 'none';
+    if (viewFaqs) viewFaqs.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.remove('active');
@@ -314,8 +344,50 @@ function handleRouting() {
     if (navMagic) navMagic.classList.remove('active');
     if (navDimensions) navDimensions.classList.remove('active');
     if (navItems) navItems.classList.add('active');
+    if (navGuides) navGuides.classList.remove('active');
+    if (navFaqs) navFaqs.classList.remove('active');
 
     renderItemsGrid();
+  } else if (hash.startsWith('#guides')) {
+    if (viewHome) viewHome.style.display = 'none';
+    if (viewMobs) viewMobs.style.display = 'none';
+    if (viewIncluded) viewIncluded.style.display = 'none';
+    if (viewMagic) viewMagic.style.display = 'none';
+    if (viewDimensions) viewDimensions.style.display = 'none';
+    if (viewItems) viewItems.style.display = 'none';
+    if (viewGuides) viewGuides.style.display = 'block';
+    if (viewFaqs) viewFaqs.style.display = 'none';
+
+    if (navHome) navHome.classList.remove('active');
+    if (navMobs) navMobs.classList.remove('active');
+    if (navIncluded) navIncluded.classList.remove('active');
+    if (navMagic) navMagic.classList.remove('active');
+    if (navDimensions) navDimensions.classList.remove('active');
+    if (navItems) navItems.classList.remove('active');
+    if (navGuides) navGuides.classList.add('active');
+    if (navFaqs) navFaqs.classList.remove('active');
+
+    renderGuidesGrid();
+  } else if (hash.startsWith('#faqs')) {
+    if (viewHome) viewHome.style.display = 'none';
+    if (viewMobs) viewMobs.style.display = 'none';
+    if (viewIncluded) viewIncluded.style.display = 'none';
+    if (viewMagic) viewMagic.style.display = 'none';
+    if (viewDimensions) viewDimensions.style.display = 'none';
+    if (viewItems) viewItems.style.display = 'none';
+    if (viewGuides) viewGuides.style.display = 'none';
+    if (viewFaqs) viewFaqs.style.display = 'block';
+
+    if (navHome) navHome.classList.remove('active');
+    if (navMobs) navMobs.classList.remove('active');
+    if (navIncluded) navIncluded.classList.remove('active');
+    if (navMagic) navMagic.classList.remove('active');
+    if (navDimensions) navDimensions.classList.remove('active');
+    if (navItems) navItems.classList.remove('active');
+    if (navGuides) navGuides.classList.remove('active');
+    if (navFaqs) navFaqs.classList.add('active');
+
+    renderFaqsGrid();
   } else {
     // Default to Home Dashboard
     if (viewHome) viewHome.style.display = 'block';
@@ -324,6 +396,8 @@ function handleRouting() {
     if (viewMagic) viewMagic.style.display = 'none';
     if (viewDimensions) viewDimensions.style.display = 'none';
     if (viewItems) viewItems.style.display = 'none';
+    if (viewGuides) viewGuides.style.display = 'none';
+    if (viewFaqs) viewFaqs.style.display = 'none';
 
     if (navHome) navHome.classList.add('active');
     if (navMobs) navMobs.classList.remove('active');
@@ -331,6 +405,8 @@ function handleRouting() {
     if (navMagic) navMagic.classList.remove('active');
     if (navDimensions) navDimensions.classList.remove('active');
     if (navItems) navItems.classList.remove('active');
+    if (navGuides) navGuides.classList.remove('active');
+    if (navFaqs) navFaqs.classList.remove('active');
   }
 }
 
@@ -380,6 +456,7 @@ function updateUIElements() {
   if ($('#badge-magic-schools')) $('#badge-magic-schools').textContent = magicSchoolsList.length || '8';
   if ($('#badge-dimensions')) $('#badge-dimensions').textContent = dimensionsList.length || '8';
   if ($('#badge-items')) $('#badge-items').textContent = itemsList.length || '3';
+  if ($('#badge-guides')) $('#badge-guides').textContent = guidesList.length || '4';
 
   // Update tile counters
   const bossCount = mobsDatabase.filter(m => m.type === 'boss').length;
@@ -645,6 +722,64 @@ function renderItemsGrid() {
       <div class="mod-card__footer">
         <span style="color: var(--accent-blue); font-weight: 600;">${item.type || 'Equipment'}</span>
         <span style="color: var(--text-dim); font-size: 0.78rem;">${item.slug}</span>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderGuidesGrid() {
+  const container = $('#guides-page-grid');
+  if (!container) return;
+
+  if (!guidesList || guidesList.length === 0) {
+    container.innerHTML = `
+      <div style="grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--text-muted); background: var(--bg-panel); border-radius: 8px; border: 1px dashed var(--border-dim);">
+        <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 4px;">No guides written yet</p>
+        <p style="font-size: 0.85rem;">Populate data/guides.json to list walkthroughs.</p>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = guidesList.map(guide => `
+    <div class="mod-card">
+      <div class="mod-card__header">
+        <div class="mod-card__icon">${guide.emoji || '📖'}</div>
+        <h3 class="mod-card__title">${guide.name}</h3>
+      </div>
+      <p class="mod-card__desc">${guide.description || 'Server guide and walkthrough.'}</p>
+      <div class="mod-card__footer">
+        <span style="color: var(--accent-gold); font-weight: 600;">${guide.mod || 'Arcane World'}</span>
+        <span class="btn-browse-mod">Read Guide →</span>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderFaqsGrid() {
+  const container = $('#faqs-page-grid');
+  if (!container) return;
+
+  if (!faqsList || faqsList.length === 0) {
+    container.innerHTML = `
+      <div style="grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--text-muted); background: var(--bg-panel); border-radius: 8px; border: 1px dashed var(--border-dim);">
+        <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 4px;">No FAQs documented yet</p>
+        <p style="font-size: 0.85rem;">Populate data/faqs.json to list FAQs.</p>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = faqsList.map(faq => `
+    <div class="mod-card">
+      <div class="mod-card__header">
+        <div class="mod-card__icon">${faq.emoji || '❓'}</div>
+        <h3 class="mod-card__title">${faq.name}</h3>
+      </div>
+      <p class="mod-card__desc">${faq.description || 'Frequently asked question.'}</p>
+      <div class="mod-card__footer">
+        <span style="color: var(--accent-purple); font-weight: 600;">${faq.category || 'FAQ'}</span>
+        <span class="btn-browse-mod">View Answer →</span>
       </div>
     </div>
   `).join('');
