@@ -1,10 +1,10 @@
 /**
- * Arcane World Wiki — Core JavaScript (Unified SPA Database)
- * Handles: data loading, hash-based routing, aggregations, filtering, global search, modals
+ * Arcane World Wiki — Core JavaScript (Unified SPA & Gaming Wiki Engine)
+ * Features: Parallel Promise.all data loading, Terraria-style sidebar navigation, live filtering, and modal popups.
  */
 
 // =============================================
-// UTILS
+// DOM UTILS
 // =============================================
 const $ = (sel, ctx = document) => ctx.querySelector(sel);
 const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
@@ -15,53 +15,48 @@ async function fetchJSON(path) {
   return res.json();
 }
 
-function typeClass(type) {
-  const map = {
-    boss: 'boss',
-    hostile: 'hostile',
-    neutral: 'neutral',
-    passive: 'passive',
-    tameable: 'tameable',
-    breedable: 'breedable'
-  };
-  return map[type] || 'default';
-}
-
-function buildTag(label, cls) {
-  return `<span class="tag tag--${cls || 'default'}">${label}</span>`;
-}
-
 function formatBiomes(arr) {
   if (!arr || arr.length === 0) return '—';
   return arr.join(', ');
 }
 
 // =============================================
-// NAVBAR ACTIVE LINK
+// WIKI SEARCH & DISAMBIGUATION REDIRECTS
 // =============================================
-function setActiveNav(hash) {
-  $$('.navbar__link').forEach(link => {
-    const href = link.getAttribute('href') || '';
-    if (hash === '#search') {
-      link.classList.toggle('active', href === '#search');
-    } else {
-      link.classList.toggle('active', href === '#' || href === '');
-    }
-  });
+const wikiBases = {
+  'alexs-mobs': 'https://alexs-mobs-unofficial.fandom.com/wiki/',
+  'ice-and-fire': 'https://ice-and-fire-mod.fandom.com/wiki/',
+  'mowzies-mobs': 'https://mowziesmobs.fandom.com/wiki/',
+  'the-aether': 'https://aether.wiki.gg/wiki/The_Aether/',
+  'friends-and-foes-forge': 'https://github.com/Faboslav/friends-and-foes/wiki/'
+};
+
+function getWikiUrl(mob) {
+  if (mob.wikiUrl) return mob.wikiUrl;
+  const base = wikiBases[mob.modId];
+  if (!base) return null;
+  
+  const overrides = {
+    'blobfish': 'Blobfish_(mob)',
+    'cosmic-cod': 'Cosmic_Cod_(mob)',
+    'flying-fish': 'Flying_Fish_(mob)',
+    'barakoa': 'Barakoas',
+    'frostmaw': 'Frostmaws'
+  };
+  
+  let pageName = overrides[mob.id] || mob.name.replace(/\s+/g, '_');
+  return base + encodeURIComponent(pageName);
 }
 
 // =============================================
-// MODAL
+// MODAL SYSTEM
 // =============================================
-let currentModal = null;
-
 function openModal(contentHTML) {
   const overlay = $('#modal-overlay');
   if (!overlay) return;
   $('#modal-content').innerHTML = contentHTML;
   overlay.classList.add('open');
   document.body.style.overflow = 'hidden';
-  currentModal = overlay;
   overlay.onclick = (e) => { if (e.target === overlay) closeModal(); };
   document.addEventListener('keydown', handleEsc);
 }
@@ -78,59 +73,10 @@ function handleEsc(e) {
   if (e.key === 'Escape') closeModal();
 }
 
-const wikiBases = {
-  'alexs-mobs': 'https://alexs-mobs-unofficial.fandom.com/wiki/',
-  'ice-and-fire': 'https://ice-and-fire-mod.fandom.com/wiki/',
-  'mowzies-mobs': 'https://mowziesmobs.fandom.com/wiki/',
-  'the-aether': 'https://aether.wiki.gg/wiki/The_Aether/',
-  'friends-and-foes-forge': 'https://github.com/Faboslav/friends-and-foes/wiki/'
-};
+function showMobDetail(mobId) {
+  const mob = mobsDatabase.find(m => m.id === mobId);
+  if (!mob) return;
 
-function getWikiUrl(mob) {
-  if (mob.wikiUrl) return mob.wikiUrl;
-  const base = wikiBases[mob.modId];
-  if (!base) return null;
-  
-  // Custom redirects for disambiguation pages
-  const overrides = {
-    'blobfish': 'Blobfish_(mob)',
-    'cosmic-cod': 'Cosmic_Cod_(mob)',
-    'flying-fish': 'Flying_Fish_(mob)',
-    'barakoa': 'Barakoas',
-    'frostmaw': 'Frostmaws',
-    'umvuthi-the-sunbird': 'Umvuthi,_the_Sunbird',
-    'tongbi-the-sculptor': 'Tongbi,_the_Sculptor',
-    'elokosa': 'Upcoming_features',
-    // Friends & Foes
-    'copper_golem': 'Copper-Golem',
-    'tuff_golem': 'Tuff-Golem',
-    'zombie_horse': 'Home',
-    'mauler': 'Mauler-(The-Great-Hunger)',
-    'beekeeper': 'Beekeeper',
-    'crab': 'Home',
-    'glare': 'Glare',
-    'moobloom': 'Moobloom',
-    'rascal': 'Rascal',
-    'iceologer': 'Iceologer',
-    'illusioner': 'Illusioner',
-    'wildfire': 'Wildfire'
-  };
-  
-  let pageName = overrides[mob.id] || mob.name.replace(/\s+/g, '_');
-  return base + encodeURIComponent(pageName);
-}
-
-// =============================================
-// MOB DETAIL HTML
-// =============================================
-function buildMobDetail(mob) {
-  const typeTag = buildTag(mob.type.toUpperCase(), typeClass(mob.type));
-  const modIconHTML = (mob.modIcon && mob.modIcon.startsWith('http'))
-    ? `<img src="${mob.modIcon}" alt="${mob.modName}" style="width:12px;height:12px;object-fit:contain;margin-right:6px;border-radius:2px;display:inline-block;vertical-align:middle;" />`
-    : `${mob.modEmoji || '🔮'} `;
-  const modTag = buildTag(`${modIconHTML}${mob.modName}`, 'mod');
-  const extraTags = (mob.tags || []).filter(t => t.toLowerCase() !== mob.type.toLowerCase()).map(t => buildTag(t, typeClass(t))).join('');
-  
   const wikiUrl = getWikiUrl(mob);
   const wikiButtonHTML = wikiUrl ? `
     <a href="${wikiUrl}" target="_blank" rel="noopener noreferrer" class="btn-wiki">
@@ -140,14 +86,9 @@ function buildMobDetail(mob) {
 
   const dropsRows = (mob.drops || []).map(d => `
     <tr>
-      <td>
-        <div class="drop-item">
-          <div class="drop-item__icon">📦</div>
-          <span>${d.item}</span>
-        </div>
-      </td>
-      <td class="drop-chance">${d.chance}</td>
-      <td class="drop-amount">${d.amount}</td>
+      <td>${d.item}</td>
+      <td><span style="color: var(--accent-gold);">${d.chance}</span></td>
+      <td>${d.amount}</td>
     </tr>
   `).join('');
 
@@ -157,61 +98,64 @@ function buildMobDetail(mob) {
     </div>
   ` : '';
 
-  return `
+  const contentHTML = `
     <button class="modal__close" onclick="closeModal()" aria-label="Close">✕</button>
     ${imageHTML}
-    <div class="modal__content-body" style="padding-top: ${mob.image ? 'var(--sp-md)' : '0'};">
-      <div class="modal__eyebrow" style="gap: 8px;">
-        ${modTag}
-        ${typeTag}
-        ${extraTags}
-      </div>
+    <div style="padding-top: 4px;">
+      <span class="mob-card__mod-tag" style="display: inline-block; margin-bottom: 8px;">${mob.modName}</span>
       <h2 class="modal__title">${mob.name}</h2>
-      <p class="modal__desc">${mob.behavior}</p>
+      <p class="modal__desc">${mob.behavior || 'No detailed behavior description available.'}</p>
 
-      <p class="modal__section-title">Stats</p>
       <div class="modal__grid">
         <div class="modal__stat">
           <div class="modal__stat-label">❤️ Health Points</div>
-          <div class="modal__stat-value modal__stat-value--hp">${mob.health} HP</div>
+          <div class="modal__stat-value" style="color: var(--tag-boss);">${mob.health} HP</div>
         </div>
         <div class="modal__stat">
-          <div class="modal__stat-label">🌍 Biomes</div>
+          <div class="modal__stat-label">🌍 Spawn Biomes</div>
           <div class="modal__stat-value">${formatBiomes(mob.biomes)}</div>
         </div>
       </div>
 
       ${dropsRows ? `
-      <p class="modal__section-title">Drops</p>
-      <table class="drops-table">
-        <thead>
-          <tr>
-            <th>Item</th>
-            <th>Chance</th>
-            <th>Amount</th>
-          </tr>
-        </thead>
-        <tbody>${dropsRows}</tbody>
-      </table>
+      <div style="margin-top: 16px;">
+        <div class="modal__stat-label">📦 Item Drops</div>
+        <table class="drops-table">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Chance</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+          <tbody>${dropsRows}</tbody>
+        </table>
+      </div>
       ` : ''}
 
       ${mob.notes ? `
-      <p class="modal__section-title">Survival Tips</p>
-      <div class="modal__notes">${mob.notes}</div>
+      <div style="margin-top: 16px;">
+        <div class="modal__stat-label">💡 Survival Tips</div>
+        <p style="font-size: 0.85rem; color: var(--text-muted); background: var(--bg-input); padding: 10px; border-radius: 4px; border: 1px solid var(--border-dim);">${mob.notes}</p>
+      </div>
       ` : ''}
       
       ${wikiButtonHTML}
     </div>
   `;
+
+  openModal(contentHTML);
 }
 
 // =============================================
-// DATABASE AGGREGATOR
+// DATABASE PARALLEL LOADER
 // =============================================
-let modsList = null;       // Mods index cache
-let mobsDatabase = [];     // Unified list of all mobs from all mods
-let dataLoaded = false;    // Loading lock
-let preselectedMod = 'all';// Global filter carry-over for mod page redirection
+let modsList = [];
+let mobsDatabase = [];
+let dataLoaded = false;
+let currentModFilter = 'all';
+let currentTypeFilter = 'all';
+let currentSearchQuery = '';
 
 async function loadAllDatabase() {
   if (dataLoaded) return;
@@ -219,351 +163,211 @@ async function loadAllDatabase() {
     modsList = await fetchJSON('./data/mods.json');
     mobsDatabase = [];
 
-    // Aggregating all mobs dynamically
-    for (const mod of modsList) {
-      try {
-        const data = await fetchJSON(`./data/mobs/${mod.slug}.json`);
-        const mobs = data.mobs || [];
-        mobs.forEach(mob => {
-          // Attach mod metadata directly onto mob object for unified rendering
-          mob.modId = mod.id;
-          mob.modSlug = mod.slug;
-          mob.modName = mod.name;
-          mob.modIcon = mod.icon;
-          mob.modEmoji = mod.emoji;
-          mobsDatabase.push(mob);
-        });
-      } catch (e) {
-        console.warn(`Could not load data for mod "${mod.name}":`, e);
-      }
-    }
-    dataLoaded = true;
-  } catch (e) {
-    console.error("Failed to load databases:", e);
-  }
-}
-
-// =============================================
-// INDEX PAGE — Dashboard Category Counts & Badges
-// =============================================
-async function initIndexPage() {
-  await loadAllDatabase();
-
-  const modCountEl = $('#hero-mod-count');
-  const mobCountEl = $('#hero-mob-count');
-  if (modCountEl) modCountEl.textContent = modsList ? modsList.length : 0;
-  if (mobCountEl) mobCountEl.textContent = mobsDatabase.length;
-
-  // Badges
-  const mobsBadge = $('#count-mobs-badge');
-  if (mobsBadge) mobsBadge.textContent = `${mobsDatabase.length} entries`;
-
-  // Populate Content Mods List directly on homepage
-  const modsListContainer = $('#mods-homepage-list');
-  if (modsListContainer && modsList) {
-    modsListContainer.innerHTML = '';
-    
-    // Sort: Documented first, then alphabetically by name
-    const sortedMods = [...modsList].sort((a, b) => {
-      if (a.documented && !b.documented) return -1;
-      if (!a.documented && b.documented) return 1;
-      return a.name.localeCompare(b.name);
-    });
-
-    sortedMods.forEach((mod, idx) => {
-      const card = document.createElement('div');
-      card.className = 'mod-card-horizontal';
-      card.style.animationDelay = `${idx * 0.05}s`;
-      
-      const categoriesHTML = (mod.categories || []).map(cat => 
-        `<span class="tag tag--default">${cat}</span>`
-      ).join('');
-
-      const iconHTML = (mod.icon && mod.icon.startsWith('http'))
-        ? `<img src="${mod.icon}" alt="${mod.name}" style="width:100%;height:100%;object-fit:contain;" />`
-        : `<span>${mod.icon || '🔮'}</span>`;
-
-      card.innerHTML = `
-        <div class="mod-card-horizontal__icon-wrapper">
-          ${iconHTML}
-        </div>
-        <div class="mod-card-horizontal__content">
-          <div class="mod-card-horizontal__title-row">
-            <h3 class="mod-card-horizontal__title">${mod.name}</h3>
-            ${mod.documented 
-              ? '<span class="tag tag--passive" style="font-size:0.6rem;padding:2px 8px;border-radius:4px;text-transform:uppercase;">Mobs Documented</span>' 
-              : '<span class="tag tag--default" style="font-size:0.6rem;padding:2px 8px;border-radius:4px;text-transform:uppercase;background:rgba(255,255,255,0.06);color:var(--text-muted);border:1px solid rgba(255,255,255,0.06);">Undocumented</span>'}
-          </div>
-          <p class="mod-card-horizontal__description">${mod.description}</p>
-          <div class="mod-card-horizontal__tags">
-            ${categoriesHTML}
-          </div>
-        </div>
-      `;
-      modsListContainer.appendChild(card);
-    });
-  }
-}
-
-// =============================================
-// MOBS EXPLORER VIEW — Unified DB Explorer
-// =============================================
-async function initMobsPage() {
-  await loadAllDatabase();
-
-  const grid = $('#mob-grid');
-  if (!grid) return;
-
-  // Filter state
-  let selectedMod = preselectedMod || 'all';
-  preselectedMod = 'all'; // Reset after applying
-  let selectedType = 'all';
-  let searchQuery = '';
-
-  // Populate Mod Filter Select Dropdown
-  const select = $('#mob-mod-select');
-  if (select) {
-    const totalCount = mobsDatabase.length;
-    select.innerHTML = `<option value="all">All Mods (${totalCount})</option>`;
-    if (modsList) {
-      modsList.forEach(mod => {
-        const modCount = mobsDatabase.filter(m => m.modId === mod.id).length;
-        if (modCount > 0) {
-          select.innerHTML += `<option value="${mod.slug}">${mod.emoji || '🔮'} ${mod.name} (${modCount})</option>`;
-        }
-      });
-    }
-    select.value = selectedMod; // Reflect preselected mod
-  }
-
-  function getFilteredMobs() {
-    const filtered = mobsDatabase.filter(mob => {
-      const matchMod = selectedMod === 'all' || mob.modSlug === selectedMod;
-      const matchType = selectedType === 'all' || 
-                        (selectedType === 'tameable' ? (mob.tags || []).includes('tameable') : mob.type === selectedType);
-      const matchSearch = !searchQuery ||
-        mob.name.toLowerCase().includes(searchQuery) ||
-        mob.behavior.toLowerCase().includes(searchQuery) ||
-        mob.modName.toLowerCase().includes(searchQuery) ||
-        (mob.biomes || []).some(b => b.toLowerCase().includes(searchQuery));
-      return matchMod && matchType && matchSearch;
-    });
-    
-    // Sort alphabetically by name
-    return filtered.sort((a, b) => a.name.localeCompare(b.name));
-  }
-
-  function renderMobGrid() {
-    grid.innerHTML = '';
-    const filtered = getFilteredMobs();
-
-    if (filtered.length === 0) {
-      grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1"><span class="empty-state__icon">🔍</span><h3 class="empty-state__title">No mobs found</h3><p class="empty-state__text">Try adjusting your filters.</p></div>`;
-      return;
-    }
-
-    filtered.forEach((mob, i) => {
-      const card = document.createElement('div');
-      card.className = `mob-card animate-fadeup`;
-      card.style.animationDelay = `${i * 0.03}s`;
-      const typeTag = buildTag(mob.type.toUpperCase(), typeClass(mob.type));
-      const modIconHTML = (mob.modIcon && mob.modIcon.startsWith('http'))
-        ? `<img src="${mob.modIcon}" alt="${mob.modName}" style="width:12px;height:12px;object-fit:contain;margin-right:6px;border-radius:2px;display:inline-block;vertical-align:middle;" />`
-        : `${mob.modEmoji || '🔮'} `;
-      const modTag = buildTag(`${modIconHTML}${mob.modName}`, 'mod');
-      const extraTags = (mob.tags || []).filter(t => t.toLowerCase() !== mob.type.toLowerCase()).map(t => buildTag(t, typeClass(t))).join('');
-
-      const cardImageHTML = mob.image ? `
-        <div class="mob-card__image-container">
-          <img src="${mob.image}" alt="${mob.name}" class="mob-card__image" />
-        </div>
-      ` : '';
-
-      card.innerHTML = `
-        ${cardImageHTML}
-        <div class="mob-card__header">
-          <div>
-            <div class="mob-card__name">${mob.name}</div>
-            <div class="mob-card__biomes">📍 ${formatBiomes(mob.biomes)}</div>
-          </div>
-          <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px;">
-            ${typeTag}
-            <span class="mob-card__hp">❤️ ${mob.health}</span>
-          </div>
-        </div>
-        <div class="mob-card__body">
-          <p class="mob-card__behavior">${mob.behavior}</p>
-          <div class="mob-card__tags" style="gap: 6px;">
-            ${modTag}
-            ${extraTags}
-          </div>
-        </div>
-      `;
-      card.addEventListener('click', () => openModal(buildMobDetail(mob)));
-      grid.appendChild(card);
-    });
-  }
-
-  // Render initial list
-  renderMobGrid();
-
-  // Mod Select Dropdown listener
-  if (select) {
-    const newSelect = select.cloneNode(true);
-    select.parentNode.replaceChild(newSelect, select);
-    newSelect.addEventListener('change', (e) => {
-      selectedMod = e.target.value;
-      renderMobGrid();
-    });
-  }
-
-  // Reset Type Filter active highlights
-  $$('#view-mobs .filter-btn').forEach(b => b.classList.toggle('active', b.dataset.filter === 'all'));
-
-  // Type Filter buttons listeners
-  const filterButtons = $$('#view-mobs .filter-btn');
-  filterButtons.forEach(btn => {
-    const clone = btn.cloneNode(true);
-    btn.parentNode.replaceChild(clone, btn);
-  });
-
-  $$('#view-mobs .filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      selectedType = btn.dataset.filter;
-      $$('#view-mobs .filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      renderMobGrid();
-    });
-  });
-
-  // Search input
-  const searchInput = $('#mob-search');
-  if (searchInput) {
-    const newSearchInput = searchInput.cloneNode(true);
-    searchInput.parentNode.replaceChild(newSearchInput, searchInput);
-    newSearchInput.addEventListener('input', () => {
-      searchQuery = newSearchInput.value.toLowerCase().trim();
-      renderMobGrid();
-    });
-  }
-}
-
-// =============================================
-// GLOBAL SEARCH PAGE
-// =============================================
-async function initSearchPage() {
-  await loadAllDatabase();
-
-  const input = $('#global-search-input');
-  const resultsContainer = $('#search-results-list');
-  if (!input || !resultsContainer) return;
-
-  function renderResults(query) {
-    const q = query.toLowerCase().trim();
-    if (!q) {
-      resultsContainer.innerHTML = `<div class="search-empty"><span class="search-empty-icon">🔎</span><p>Start typing to search mobs, biomes, and tags...</p></div>`;
-      return;
-    }
-
-    const matched = mobsDatabase.filter(e =>
-      e.name.toLowerCase().includes(q) ||
-      e.modName.toLowerCase().includes(q) ||
-      e.type.toLowerCase().includes(q) ||
-      e.biomes.some(b => b.toLowerCase().includes(q)) ||
-      e.tags.some(t => t.toLowerCase().includes(q))
+    // Parallel fetch using Promise.all for instant loading!
+    const results = await Promise.all(
+      modsList.map(mod => 
+        fetchJSON(`./data/mobs/${mod.slug}.json`)
+          .then(data => ({ mod, mobs: data.mobs || [] }))
+          .catch(err => {
+            console.warn(`Could not load mod data for "${mod.name}"`, err);
+            return { mod, mobs: [] };
+          })
+      )
     );
 
-    if (matched.length === 0) {
-      resultsContainer.innerHTML = `<div class="search-empty"><span class="search-empty-icon">😶</span><p>No results for "<strong>${query}</strong>"</p></div>`;
-      return;
-    }
+    results.forEach(({ mod, mobs }) => {
+      mobs.forEach(mob => {
+        mob.modId = mod.id;
+        mob.modSlug = mod.slug;
+        mob.modName = mod.name;
+        mob.modIcon = mod.icon;
+        mob.modEmoji = mod.emoji;
+        mobsDatabase.push(mob);
+      });
+    });
 
-    resultsContainer.innerHTML = matched.map(e => {
-      const iconHTML = (e.modIcon && e.modIcon.startsWith('http'))
-        ? `<img src="${e.modIcon}" alt="${e.modName}" style="width:20px;height:20px;object-fit:contain;border-radius:3px;" />`
-        : `<span>${e.modEmoji || '🔮'}</span>`;
+    dataLoaded = true;
+    updateUIElements();
+    renderMobsGrid();
+  } catch (err) {
+    console.error("Failed to load databases:", err);
+  }
+}
+
+// =============================================
+// UI RENDERERS & COUNTERS
+// =============================================
+function updateUIElements() {
+  // Update counts
+  if ($('#hero-mod-count')) $('#hero-mod-count').textContent = modsList.length;
+  if ($('#hero-mob-count')) $('#hero-mob-count').textContent = mobsDatabase.length;
+  if ($('#badge-total-mobs')) $('#badge-total-mobs').textContent = mobsDatabase.length;
+
+  // Update tile counters
+  const bossCount = mobsDatabase.filter(m => m.type === 'boss').length;
+  const hostileCount = mobsDatabase.filter(m => m.type === 'hostile').length;
+  const tameableCount = mobsDatabase.filter(m => m.tameable || (m.tags && m.tags.includes('tameable'))).length;
+  const passiveCount = mobsDatabase.filter(m => m.type === 'passive').length;
+
+  if ($('#tile-boss-count')) $('#tile-boss-count').textContent = `${bossCount} entries`;
+  if ($('#tile-hostile-count')) $('#tile-hostile-count').textContent = `${hostileCount} entries`;
+  if ($('#tile-tameable-count')) $('#tile-tameable-count').textContent = `${tameableCount} entries`;
+  if ($('#tile-passive-count')) $('#tile-passive-count').textContent = `${passiveCount} entries`;
+
+  // Populate Mod Selector & Sidebar Mods Directory
+  const select = $('#mob-mod-select');
+  const sidebarList = $('#sidebar-mods-list');
+
+  if (select) {
+    select.innerHTML = `<option value="all">All Mods (${mobsDatabase.length})</option>` +
+      modsList.map(m => `<option value="${m.slug}">${m.emoji || '📦'} ${m.name}</option>`).join('');
+  }
+
+  if (sidebarList) {
+    sidebarList.innerHTML = modsList.map(mod => {
+      const count = mobsDatabase.filter(m => m.modSlug === mod.slug).length;
       return `
-        <div class="search-result-item" id="search-result-${e.id}">
-          <span class="search-result-item__icon" style="display:flex;align-items:center;justify-content:center;">${iconHTML}</span>
-          <div class="search-result-item__body">
-            <div class="search-result-item__name">${e.name}</div>
-            <div class="search-result-item__meta">
-              ${e.modName} · ${buildTag(e.type, typeClass(e.type))} · ${e.biomes.join(', ') || 'Unknown biome'}
-            </div>
-          </div>
-          <span class="search-result-item__arrow">→</span>
-        </div>
+        <a href="#mobs" class="sidebar-link" onclick="filterByMod('${mod.slug}')">
+          <span class="sidebar-link__icon">${mod.emoji || '📦'}</span>
+          <span>${mod.name}</span>
+          <span class="sidebar-badge">${count}</span>
+        </a>
       `;
     }).join('');
+  }
+}
 
-    // Attach click events on search list elements to trigger modal directly
-    matched.forEach(e => {
-      const item = $(`#search-result-${e.id}`);
-      if (item) {
-        item.addEventListener('click', () => openModal(buildMobDetail(e)));
+function renderMobsGrid() {
+  const container = $('#mobs-grid');
+  if (!container) return;
+
+  const filtered = mobsDatabase.filter(mob => {
+    // Mod filter
+    if (currentModFilter !== 'all' && mob.modSlug !== currentModFilter) return false;
+
+    // Type filter
+    if (currentTypeFilter !== 'all') {
+      if (currentTypeFilter === 'tameable') {
+        const isTameable = mob.tameable || (mob.tags && mob.tags.includes('tameable'));
+        if (!isTameable) return false;
+      } else if (mob.type !== currentTypeFilter) {
+        return false;
       }
+    }
+
+    // Search query
+    if (currentSearchQuery) {
+      const q = currentSearchQuery.toLowerCase();
+      const matchName = mob.name.toLowerCase().includes(q);
+      const matchMod = mob.modName.toLowerCase().includes(q);
+      const matchBiome = (mob.biomes || []).some(b => b.toLowerCase().includes(q));
+      if (!matchName && !matchMod && !matchBiome) return false;
+    }
+
+    return true;
+  });
+
+  if (filtered.length === 0) {
+    container.innerHTML = `
+      <div style="grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--text-muted); background: var(--bg-panel); border-radius: 8px; border: 1px dashed var(--border-dim);">
+        <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 4px;">No mobs found</p>
+        <p style="font-size: 0.85rem;">Try adjusting your search query or filters.</p>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = filtered.map(mob => {
+    const typeClass = `tag--${mob.type || 'passive'}`;
+    const imgHTML = mob.image ? `<img src="${mob.image}" alt="${mob.name}" class="mob-card__img" loading="lazy" />` : `<span style="font-size:2.5rem;">🐾</span>`;
+
+    return `
+      <div class="mob-card" onclick="showMobDetail('${mob.id}')">
+        <div class="mob-card__header">
+          <span class="mob-card__mod-tag">${mob.modName}</span>
+          <span class="mob-card__type-badge ${typeClass}">${mob.type}</span>
+        </div>
+        <div class="mob-card__image-container">
+          ${imgHTML}
+        </div>
+        <h3 class="mob-card__title">${mob.name}</h3>
+        <p class="mob-card__behavior">${mob.behavior || 'Click to view stats and spawn biomes.'}</p>
+        <div class="mob-card__footer">
+          <span class="mob-card__hp">❤️ ${mob.health} HP</span>
+          <span style="color: var(--text-dim); font-size: 0.72rem;">View Details →</span>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+// =============================================
+// FILTER ACTIONS & LISTENERS
+// =============================================
+function filterByType(type) {
+  currentTypeFilter = type;
+  $$('.filter-pill').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.type === type);
+  });
+  renderMobsGrid();
+  // Scroll smoothly to database section if triggered from tile grid
+  const dbSection = $('#mob-mod-select');
+  if (dbSection) dbSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function filterByMod(modSlug) {
+  currentModFilter = modSlug;
+  const select = $('#mob-mod-select');
+  if (select) select.value = modSlug;
+  renderMobsGrid();
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  loadAllDatabase();
+
+  // Mod Select Listener
+  const modSelect = $('#mob-mod-select');
+  if (modSelect) {
+    modSelect.addEventListener('change', (e) => {
+      currentModFilter = e.target.value;
+      renderMobsGrid();
     });
   }
 
-  const newInput = input.cloneNode(true);
-  input.parentNode.replaceChild(newInput, input);
-  newInput.addEventListener('input', () => renderResults(newInput.value));
-  renderResults(newInput.value);
-  newInput.focus();
-}
+  // Type Pills Listener
+  const pills = $$('.filter-pill');
+  pills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+      currentTypeFilter = pill.dataset.type;
+      renderMobsGrid();
+    });
+  });
 
-// =============================================
-// KEYBOARD SHORTCUT (⌘/Ctrl+K → search)
-// =============================================
-document.addEventListener('keydown', (e) => {
-  if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
-    e.preventDefault();
-    window.location.hash = '#search';
-    $('#global-search-input')?.focus();
+  // Search Inputs Listener
+  const searchInput = $('#mob-search-input');
+  const globalSearchInput = $('#global-search-input');
+
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      currentSearchQuery = e.target.value;
+      renderMobsGrid();
+    });
   }
+
+  if (globalSearchInput) {
+    globalSearchInput.addEventListener('input', (e) => {
+      currentSearchQuery = e.target.value;
+      renderMobsGrid();
+    });
+  }
+
+  // Ctrl + K Shortcut
+  document.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+      e.preventDefault();
+      if (globalSearchInput) globalSearchInput.focus();
+    }
+  });
 });
-
-// =============================================
-// SPA ROUTER
-// =============================================
-function handleRouting() {
-  const hash = window.location.hash || '';
-  
-  window.scrollTo(0, 0);
-  closeModal();
-
-  // Hide all view containers
-  $$('.view-container').forEach(view => view.style.display = 'none');
-  setActiveNav(hash);
-
-  if (hash === '#mobs') {
-    const mobsView = $('#view-mobs');
-    if (mobsView) {
-      mobsView.style.display = 'block';
-      initMobsPage();
-    }
-  } else if (hash === '#items') {
-    const itemsView = $('#view-items');
-    if (itemsView) itemsView.style.display = 'block';
-  } else if (hash === '#dimensions') {
-    const dimView = $('#view-dimensions');
-    if (dimView) dimView.style.display = 'block';
-  } else if (hash === '#search') {
-    const searchView = $('#view-search');
-    if (searchView) {
-      searchView.style.display = 'block';
-      initSearchPage();
-    }
-  } else {
-    // Homepage
-    const homeView = $('#view-home');
-    if (homeView) {
-      homeView.style.display = 'block';
-      initIndexPage();
-    }
-  }
-}
-
-// Events
-window.addEventListener('hashchange', handleRouting);
-window.addEventListener('DOMContentLoaded', handleRouting);
