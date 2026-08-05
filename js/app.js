@@ -674,7 +674,7 @@ function getSchoolIconHTML(schoolName, emojiFallback = '📖') {
     'nature': { icon: 'assets/schools/schools/nature_icon.png', emoji: '🌿' },
     'arcane': { emoji: '🪄' },
     'abyssal': { emoji: '🌌' },
-    'technomancy': { emoji: '⚙️' }
+    'technomancy': { icon: 'assets/schools/schools/technomancy_icon.png', emoji: '⚙️' }
   };
 
   const key = Object.keys(iconMap).find(k => name.includes(k));
@@ -692,8 +692,8 @@ function openSchoolDetailModal(book) {
   
   const rawStats = book.whenEquipped || book.bonuses || [];
   const bonusesList = Array.isArray(rawStats) && rawStats.length > 0
-    ? rawStats.map(stat => `<li style="font-size: 0.88rem; color: var(--text-main); font-weight: 600; margin-bottom: 2px;">• ${stat}</li>`).join('')
-    : (typeof rawStats === 'string' && rawStats ? `<li style="font-size: 0.88rem; color: var(--text-main); font-weight: 600;">• ${rawStats}</li>` : '');
+    ? rawStats.map(stat => `<div>${stat}</div>`).join('')
+    : (typeof rawStats === 'string' && rawStats ? `<div>${rawStats}</div>` : '');
 
   const iconHTML = book.image 
     ? `<img src="${book.image}" alt="${book.name}" style="width: 32px; height: 32px; object-fit: contain;" />`
@@ -720,10 +720,10 @@ function openSchoolDetailModal(book) {
     <div class="modal__body">
       ${bonusesList ? `
         <div style="margin-bottom: 16px;">
-          <div class="modal__stat-label" style="margin-bottom: 6px; color: var(--accent-gold);">⚡ When Equipped</div>
-          <ul style="list-style: none; padding: 0; margin: 0; background: var(--bg-input); padding: 10px 14px; border-radius: 6px; border: 1px solid var(--border-dim);">
+          <div class="modal__stat-label" style="margin-bottom: 6px; color: var(--accent-gold);">⚡ When Equipped:</div>
+          <div style="background: var(--bg-input); padding: 12px 16px; border-radius: 6px; border: 1px solid var(--border-dim); font-size: 0.88rem; color: #a5b4fc; font-weight: 600; line-height: 1.7;">
             ${bonusesList}
-          </ul>
+          </div>
         </div>
       ` : ''}
 
@@ -772,8 +772,10 @@ function renderMagicSchoolsGrid() {
       : '';
 
     const rawStats = book.whenEquipped || book.bonuses || [];
-    const statsPills = Array.isArray(rawStats) && rawStats.length > 0
-      ? rawStats.map(stat => `<span style="font-size: 0.74rem; font-weight: 600; color: var(--accent-gold); background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.25); padding: 2px 7px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;">⚡ ${stat}</span>`).join('')
+    const statsListHTML = Array.isArray(rawStats) && rawStats.length > 0
+      ? `<div style="margin-top: 8px; padding: 6px 10px; background: rgba(15, 23, 42, 0.4); border-left: 2px solid var(--accent-purple); border-radius: 4px; font-size: 0.78rem; line-height: 1.5; color: #a5b4fc; font-weight: 500;">` +
+        rawStats.map(stat => `<div>${stat}</div>`).join('') +
+        `</div>`
       : '';
 
     const obtainText = (book.obtain && book.obtain !== 'Unknown') ? book.obtain : '';
@@ -788,11 +790,7 @@ function renderMagicSchoolsGrid() {
           </div>
         </div>
         ${obtainText ? `<p class="mod-card__desc" style="margin-bottom: 10px;">${obtainText}</p>` : ''}
-        ${statsPills ? `
-          <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px;">
-            ${statsPills}
-          </div>
-        ` : ''}
+        ${statsListHTML}
         <div class="mod-card__footer" style="margin-top: 12px;">
           <span style="color: var(--accent-gold); font-weight: 600;">${book.mod || 'Iron\'s Spells \'n Spellbooks'}</span>
           <span class="btn-browse-mod">View Details →</span>
