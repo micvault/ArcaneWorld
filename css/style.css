@@ -314,8 +314,8 @@ input, select {
    ============================================= */
 .wiki-main {
   padding: var(--sp-lg);
-  max-width: 1300px;
   width: 100%;
+  max-width: 1600px;
 }
 
 /* Hero / Welcome Panel */
