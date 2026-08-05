@@ -1,6 +1,6 @@
 /**
  * Arcane World Wiki — Core JavaScript (Unified SPA & Gaming Wiki Engine)
- * Features: Parallel Promise.all data loading, Terraria-style sidebar navigation, live filtering, and modal popups.
+ * Features: View router, Promise.all parallel data loading, Terraria-style sidebar navigation, live filtering, and modal popups.
  */
 
 // =============================================
@@ -148,7 +148,7 @@ function showMobDetail(mobId) {
 }
 
 // =============================================
-// DATABASE PARALLEL LOADER
+// GLOBAL STATE & PARALLEL DATA LOADER
 // =============================================
 let modsList = [];
 let mobsDatabase = [];
@@ -188,10 +188,73 @@ async function loadAllDatabase() {
 
     dataLoaded = true;
     updateUIElements();
-    renderMobsGrid();
+    handleRouting();
   } catch (err) {
     console.error("Failed to load databases:", err);
   }
+}
+
+// =============================================
+// ROUTER & VIEW SWITCHER
+// =============================================
+function handleRouting() {
+  const hash = window.location.hash || '#home';
+
+  const viewHome = $('#view-home');
+  const viewMobs = $('#view-mobs');
+  const navHome = $('#nav-home');
+  const navMobs = $('#nav-mobs');
+
+  if (hash.startsWith('#mobs')) {
+    if (viewHome) viewHome.style.display = 'none';
+    if (viewMobs) viewMobs.style.display = 'block';
+
+    if (navHome) navHome.classList.remove('active');
+    if (navMobs) navMobs.classList.add('active');
+
+    renderMobsGrid();
+  } else {
+    // Default to Home Dashboard
+    if (viewHome) viewHome.style.display = 'block';
+    if (viewMobs) viewMobs.style.display = 'none';
+
+    if (navHome) navHome.classList.add('active');
+    if (navMobs) navMobs.classList.remove('active');
+  }
+}
+
+function openMobsPageWithType(type) {
+  currentTypeFilter = type;
+  currentModFilter = 'all';
+  
+  // Sync select input
+  const modSelect = $('#mob-mod-select');
+  if (modSelect) modSelect.value = 'all';
+
+  // Sync pills
+  $$('.filter-pill').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.type === type);
+  });
+
+  window.location.hash = '#mobs';
+  handleRouting();
+}
+
+function openMobsPageWithMod(modSlug) {
+  currentModFilter = modSlug;
+  currentTypeFilter = 'all';
+
+  // Sync select input
+  const modSelect = $('#mob-mod-select');
+  if (modSelect) modSelect.value = modSlug;
+
+  // Sync pills
+  $$('.filter-pill').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.type === 'all');
+  });
+
+  window.location.hash = '#mobs';
+  handleRouting();
 }
 
 // =============================================
@@ -214,9 +277,10 @@ function updateUIElements() {
   if ($('#tile-tameable-count')) $('#tile-tameable-count').textContent = `${tameableCount} entries`;
   if ($('#tile-passive-count')) $('#tile-passive-count').textContent = `${passiveCount} entries`;
 
-  // Populate Mod Selector & Sidebar Mods Directory
+  // Populate Mod Selectors & Sidebar
   const select = $('#mob-mod-select');
   const sidebarList = $('#sidebar-mods-list');
+  const homeModsGrid = $('#home-mods-grid');
 
   if (select) {
     select.innerHTML = `<option value="all">All Mods (${mobsDatabase.length})</option>` +
@@ -227,11 +291,31 @@ function updateUIElements() {
     sidebarList.innerHTML = modsList.map(mod => {
       const count = mobsDatabase.filter(m => m.modSlug === mod.slug).length;
       return `
-        <a href="#mobs" class="sidebar-link" onclick="filterByMod('${mod.slug}')">
+        <a href="#mobs" class="sidebar-link" onclick="openMobsPageWithMod('${mod.slug}')">
           <span class="sidebar-link__icon">${mod.emoji || '📦'}</span>
           <span>${mod.name}</span>
           <span class="sidebar-badge">${count}</span>
         </a>
+      `;
+    }).join('');
+  }
+
+  // Render Home Dashboard Featured Mods Cards
+  if (homeModsGrid) {
+    homeModsGrid.innerHTML = modsList.map(mod => {
+      const count = mobsDatabase.filter(m => m.modSlug === mod.slug).length;
+      return `
+        <div class="mod-card" onclick="openMobsPageWithMod('${mod.slug}')">
+          <div class="mod-card__header">
+            <div class="mod-card__icon">${mod.emoji || '📦'}</div>
+            <h3 class="mod-card__title">${mod.name}</h3>
+          </div>
+          <p class="mod-card__desc">${mod.description || `Explore ${count} custom mobs, items, and features added by ${mod.name}.`}</p>
+          <div class="mod-card__footer">
+            <span style="color: var(--text-dim);">${count} Mobs</span>
+            <span class="btn-browse-mod">Browse Mobs →</span>
+          </div>
+        </div>
       `;
     }).join('');
   }
@@ -302,28 +386,11 @@ function renderMobsGrid() {
 }
 
 // =============================================
-// FILTER ACTIONS & LISTENERS
+// LISTENERS & EVENT HANDLERS
 // =============================================
-function filterByType(type) {
-  currentTypeFilter = type;
-  $$('.filter-pill').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.type === type);
-  });
-  renderMobsGrid();
-  // Scroll smoothly to database section if triggered from tile grid
-  const dbSection = $('#mob-mod-select');
-  if (dbSection) dbSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
-}
-
-function filterByMod(modSlug) {
-  currentModFilter = modSlug;
-  const select = $('#mob-mod-select');
-  if (select) select.value = modSlug;
-  renderMobsGrid();
-}
-
 document.addEventListener('DOMContentLoaded', () => {
   loadAllDatabase();
+  window.addEventListener('hashchange', handleRouting);
 
   // Mod Select Listener
   const modSelect = $('#mob-mod-select');
@@ -352,6 +419,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       currentSearchQuery = e.target.value;
+      if (window.location.hash !== '#mobs') {
+        window.location.hash = '#mobs';
+      }
       renderMobsGrid();
     });
   }
@@ -359,6 +429,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (globalSearchInput) {
     globalSearchInput.addEventListener('input', (e) => {
       currentSearchQuery = e.target.value;
+      if (window.location.hash !== '#mobs') {
+        window.location.hash = '#mobs';
+      }
       renderMobsGrid();
     });
   }

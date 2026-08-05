@@ -84,118 +84,138 @@
     <!-- MAIN CONTENT AREA -->
     <main class="wiki-main">
 
-      <!-- HERO / WELCOME PANEL -->
-      <section class="wiki-hero-panel">
-        <div class="wiki-hero__eyebrow">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-          Official Server Encyclopedia
-        </div>
-        <h1 class="wiki-hero__title">Welcome to the Arcane World Wiki</h1>
-        <p class="wiki-hero__desc">
-          Your definitive guide to creatures, bosses, items, biomes, and dimensions in the Arcane World modpack. Use the explorer below to filter statistics, drops, and survival strategies.
-        </p>
-        <div class="wiki-hero__stats">
-          <div class="stat-pill">
-            <span class="stat-pill__val" id="hero-mod-count">5</span>
-            <span class="stat-pill__lbl">Listed Mods</span>
-          </div>
-          <div class="stat-pill">
-            <span class="stat-pill__val" id="hero-mob-count">108</span>
-            <span class="stat-pill__lbl">Entity Entries</span>
-          </div>
-          <div class="stat-pill">
-            <span class="stat-pill__val" style="color: var(--accent-emerald);">100%</span>
-            <span class="stat-pill__lbl">Database Accuracy</span>
-          </div>
-        </div>
-      </section>
+      <!-- VIEW 1: HOME DASHBOARD -->
+      <div id="view-home" class="wiki-view">
 
-      <!-- VISUAL CATEGORY GRID (Terraria Style) -->
-      <section class="wiki-section">
-        <div class="wiki-section__header">
-          <h2 class="wiki-section__title">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
-            Quick Category Directory
-          </h2>
-        </div>
+        <!-- HERO / WELCOME PANEL -->
+        <section class="wiki-hero-panel">
+          <div class="wiki-hero__eyebrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            Official Server Encyclopedia
+          </div>
+          <h1 class="wiki-hero__title">Welcome to the Arcane World Wiki</h1>
+          <p class="wiki-hero__desc">
+            Your definitive guide to creatures, bosses, items, biomes, and dimensions in the Arcane World modpack. Select a mod or category below to explore statistics, drops, and survival strategies.
+          </p>
+          <div class="wiki-hero__stats">
+            <div class="stat-pill">
+              <span class="stat-pill__val" id="hero-mod-count">5</span>
+              <span class="stat-pill__lbl">Listed Mods</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-pill__val" id="hero-mob-count">108</span>
+              <span class="stat-pill__lbl">Entity Entries</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-pill__val" style="color: var(--accent-emerald);">100%</span>
+              <span class="stat-pill__lbl">Database Accuracy</span>
+            </div>
+          </div>
+        </section>
 
-        <div class="wiki-tile-grid">
-          <div class="wiki-tile" onclick="filterByType('boss')">
-            <div class="wiki-tile__icon-box" style="color: var(--tag-boss);">👹</div>
-            <div class="wiki-tile__content">
-              <span class="wiki-tile__name">Boss Encounter Mobs</span>
-              <span class="wiki-tile__desc">High-HP legendary bosses & rewards</span>
-              <span class="wiki-tile__badge" id="tile-boss-count">— entries</span>
+        <!-- VISUAL CATEGORY GRID (Terraria Style) -->
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              Quick Category Directory
+            </h2>
+          </div>
+
+          <div class="wiki-tile-grid">
+            <div class="wiki-tile" onclick="openMobsPageWithType('boss')">
+              <div class="wiki-tile__icon-box" style="color: var(--tag-boss);">👹</div>
+              <div class="wiki-tile__content">
+                <span class="wiki-tile__name">Boss Encounter Mobs</span>
+                <span class="wiki-tile__desc">High-HP legendary bosses & rewards</span>
+                <span class="wiki-tile__badge" id="tile-boss-count">— entries</span>
+              </div>
+            </div>
+
+            <div class="wiki-tile" onclick="openMobsPageWithType('hostile')">
+              <div class="wiki-tile__icon-box" style="color: var(--tag-hostile);">⚔️</div>
+              <div class="wiki-tile__content">
+                <span class="wiki-tile__name">Hostile Creatures</span>
+                <span class="wiki-tile__desc">Dangerous monsters & night spawns</span>
+                <span class="wiki-tile__badge" id="tile-hostile-count">— entries</span>
+              </div>
+            </div>
+
+            <div class="wiki-tile" onclick="openMobsPageWithType('tameable')">
+              <div class="wiki-tile__icon-box" style="color: var(--tag-passive);">🐾</div>
+              <div class="wiki-tile__content">
+                <span class="wiki-tile__name">Tameable Pets</span>
+                <span class="wiki-tile__desc">Companions, mounts & taming items</span>
+                <span class="wiki-tile__badge" id="tile-tameable-count">— entries</span>
+              </div>
+            </div>
+
+            <div class="wiki-tile" onclick="openMobsPageWithType('passive')">
+              <div class="wiki-tile__icon-box" style="color: var(--accent-blue);">🌿</div>
+              <div class="wiki-tile__content">
+                <span class="wiki-tile__name">Passive Wildlife</span>
+                <span class="wiki-tile__desc">Ambient animals, fish & farm mobs</span>
+                <span class="wiki-tile__badge" id="tile-passive-count">— entries</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SERVER MODS DIRECTORY (Featured on Home) -->
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+              Included Server Mods
+            </h2>
+          </div>
+          <div class="mods-grid" id="home-mods-grid">
+            <!-- Populated dynamically via JS -->
+          </div>
+        </section>
+
+      </div>
+
+      <!-- VIEW 2: MOBS & BOSSES DATABASE -->
+      <div id="view-mobs" class="wiki-view" style="display: none;">
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
+              Mobs & Bosses Database
+            </h2>
+          </div>
+
+          <!-- FILTER TOOLBAR -->
+          <div class="filter-toolbar">
+            <div class="filter-toolbar__controls">
+              <select id="mob-mod-select" class="filter-select" aria-label="Filter by mod">
+                <option value="all">All Mods</option>
+                <!-- Populated dynamically -->
+              </select>
+
+              <div class="filter-pills" id="type-filter-pills">
+                <button class="filter-pill active" data-type="all">All Types</button>
+                <button class="filter-pill" data-type="boss">Bosses</button>
+                <button class="filter-pill" data-type="hostile">Hostile</button>
+                <button class="filter-pill" data-type="neutral">Neutral</button>
+                <button class="filter-pill" data-type="passive">Passive</button>
+                <button class="filter-pill" data-type="tameable">Tameable</button>
+              </div>
+            </div>
+
+            <div class="main-search-box">
+              <span class="main-search-box__icon">🔍</span>
+              <input type="text" id="mob-search-input" placeholder="Filter by name, biome..." />
             </div>
           </div>
 
-          <div class="wiki-tile" onclick="filterByType('hostile')">
-            <div class="wiki-tile__icon-box" style="color: var(--tag-hostile);">⚔️</div>
-            <div class="wiki-tile__content">
-              <span class="wiki-tile__name">Hostile Creatures</span>
-              <span class="wiki-tile__desc">Dangerous monsters & night spawns</span>
-              <span class="wiki-tile__badge" id="tile-hostile-count">— entries</span>
-            </div>
+          <!-- MOBS GRID -->
+          <div class="mobs-grid" id="mobs-grid">
+            <!-- Populated dynamically via app.js -->
           </div>
-
-          <div class="wiki-tile" onclick="filterByType('tameable')">
-            <div class="wiki-tile__icon-box" style="color: var(--tag-passive);">🐾</div>
-            <div class="wiki-tile__content">
-              <span class="wiki-tile__name">Tameable Pets</span>
-              <span class="wiki-tile__desc">Companions, mounts & taming items</span>
-              <span class="wiki-tile__badge" id="tile-tameable-count">— entries</span>
-            </div>
-          </div>
-
-          <div class="wiki-tile" onclick="filterByType('passive')">
-            <div class="wiki-tile__icon-box" style="color: var(--accent-blue);">🌿</div>
-            <div class="wiki-tile__content">
-              <span class="wiki-tile__name">Passive Wildlife</span>
-              <span class="wiki-tile__desc">Ambient animals, fish & farm mobs</span>
-              <span class="wiki-tile__badge" id="tile-passive-count">— entries</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- DATABASE EXPLORER SECTION -->
-      <section class="wiki-section">
-        <div class="wiki-section__header">
-          <h2 class="wiki-section__title">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-            Database Explorer
-          </h2>
-        </div>
-
-        <!-- FILTER TOOLBAR -->
-        <div class="filter-toolbar">
-          <div class="filter-toolbar__controls">
-            <select id="mob-mod-select" class="filter-select" aria-label="Filter by mod">
-              <option value="all">All Mods</option>
-              <!-- Populated dynamically -->
-            </select>
-
-            <div class="filter-pills" id="type-filter-pills">
-              <button class="filter-pill active" data-type="all">All Types</button>
-              <button class="filter-pill" data-type="boss">Bosses</button>
-              <button class="filter-pill" data-type="hostile">Hostile</button>
-              <button class="filter-pill" data-type="neutral">Neutral</button>
-              <button class="filter-pill" data-type="passive">Passive</button>
-              <button class="filter-pill" data-type="tameable">Tameable</button>
-            </div>
-          </div>
-
-          <div class="main-search-box">
-            <span class="main-search-box__icon">🔍</span>
-            <input type="text" id="mob-search-input" placeholder="Filter by name, biome..." />
-          </div>
-        </div>
-
-        <!-- MOBS GRID -->
-        <div class="mobs-grid" id="mobs-grid">
-          <!-- Populated dynamically via app.js -->
-        </div>
-      </section>
+        </section>
+      </div>
 
     </main>
   </div>
