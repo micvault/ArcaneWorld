@@ -1,0 +1,46 @@
+{
+  "modId": "deeperdarker",
+  "modName": "Deeper and Darker",
+  "mobs": [
+    {
+      "id": "sculk_snapper",
+      "name": "Sculk Snapper",
+      "type": "hostile",
+      "health": 45,
+      "biomes": [
+        "Otherside Dimension"
+      ],
+      "behavior": "A blind sculk predator that listens for vibration and snaps its massive jaw shut on unsuspecting prey.",
+      "image": "https://cdn.modrinth.com/data/fnAffV0n/be8023f374038c6bd8a52a0e5b2cbc4eb1a37746_96.webp",
+      "wikiUrl": "https://modrinth.com/mod/deeperdarker",
+      "drops": [
+        {
+          "item": "Sculk Bone",
+          "chance": "100%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Sneak on Wool blocks to remain completely silent."
+    },
+    {
+      "id": "stalker",
+      "name": "The Stalker",
+      "type": "hostile",
+      "health": 60,
+      "biomes": [
+        "Otherside Ancient Temple"
+      ],
+      "behavior": "A shadowy sculk creature that stalks players from behind, striking when they turn away.",
+      "image": "https://cdn.modrinth.com/data/fnAffV0n/be8023f374038c6bd8a52a0e5b2cbc4eb1a37746_96.webp",
+      "wikiUrl": "https://modrinth.com/mod/deeperdarker",
+      "drops": [
+        {
+          "item": "Soul Dust",
+          "chance": "80%",
+          "amount": "2-4"
+        }
+      ],
+      "notes": "Maintain direct line of sight to freeze it in place!"
+    }
+  ]
+}

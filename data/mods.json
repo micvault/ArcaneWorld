@@ -95,8 +95,8 @@
       "mobs",
       "worldgen"
     ],
-    "entryCount": 0,
-    "documented": false
+    "entryCount": 2,
+    "documented": true
   },
   {
     "id": "eternal-nether",
@@ -138,8 +138,8 @@
     "categories": [
       "mobs"
     ],
-    "entryCount": 0,
-    "documented": false
+    "entryCount": 2,
+    "documented": true
   },
   {
     "id": "illager-invasion",
@@ -153,8 +153,8 @@
       "mobs",
       "worldgen"
     ],
-    "entryCount": 0,
-    "documented": false
+    "entryCount": 4,
+    "documented": true
   },
   {
     "id": "it-takes-a-pillage-continuation",
@@ -183,8 +183,8 @@
       "equipment",
       "mobs"
     ],
-    "entryCount": 0,
-    "documented": false
+    "entryCount": 8,
+    "documented": true
   },
   {
     "id": "mowzies-mobs",
@@ -211,8 +211,8 @@
     "categories": [
       "mobs"
     ],
-    "entryCount": 0,
-    "documented": false
+    "entryCount": 4,
+    "documented": true
   },
   {
     "id": "piglin-proliferation",
@@ -240,8 +240,8 @@
       "boss",
       "worldgen"
     ],
-    "entryCount": 0,
-    "documented": false
+    "entryCount": 7,
+    "documented": true
   },
   {
     "id": "the-undergarden",
@@ -255,8 +255,8 @@
       "equipment",
       "worldgen"
     ],
-    "entryCount": 0,
-    "documented": false
+    "entryCount": 4,
+    "documented": true
   },
   {
     "id": "variants-and-ventures",
@@ -285,7 +285,7 @@
       "equipment",
       "magic"
     ],
-    "entryCount": 0,
-    "documented": false
+    "entryCount": 9,
+    "documented": true
   }
 ]

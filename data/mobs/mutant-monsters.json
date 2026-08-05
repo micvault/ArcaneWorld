@@ -1,0 +1,86 @@
+{
+  "modId": "mutant-monsters",
+  "modName": "Mutant Monsters",
+  "mobs": [
+    {
+      "id": "mutant_zombie",
+      "name": "Mutant Zombie",
+      "type": "boss",
+      "health": 150,
+      "biomes": [
+        "Overworld (Rare Spawn via Chemical X)"
+      ],
+      "behavior": "A hulking mutated zombie with 3 life stages. Uses roar stuns, ground slams that toss blocks into the air, and heavy punches.",
+      "image": "https://cdn.modrinth.com/data/derP0ten/56c47fb666da324d4c094465b6544fe970e0e064_96.webp",
+      "wikiUrl": "https://modrinth.com/mod/mutant-monsters",
+      "drops": [
+        {
+          "item": "Hulk Hammer",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "You MUST burn its corpse with fire after depleting its HP, or it will revive with partial health!"
+    },
+    {
+      "id": "mutant_creeper",
+      "name": "Mutant Creeper",
+      "type": "boss",
+      "health": 120,
+      "biomes": [
+        "Overworld"
+      ],
+      "behavior": "A scary 4-legged creeper mutant. Spawns creeper minions, leaps high into the sky to crush players, and unleashes a massive lethal explosion upon death.",
+      "image": "https://cdn.modrinth.com/data/derP0ten/56c47fb666da324d4c094465b6544fe970e0e064_96.webp",
+      "wikiUrl": "https://modrinth.com/mod/mutant-monsters",
+      "drops": [
+        {
+          "item": "Creeper Egg",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Run away immediately when its death animation begins to survive the final blast!"
+    },
+    {
+      "id": "mutant_skeleton",
+      "name": "Mutant Skeleton",
+      "type": "boss",
+      "health": 150,
+      "biomes": [
+        "Overworld"
+      ],
+      "behavior": "A multi-jointed skeletal horror firing multi-arrow volleys, rib-cage crushing melee attacks, and backward acrobatics.",
+      "image": "https://cdn.modrinth.com/data/derP0ten/56c47fb666da324d4c094465b6544fe970e0e064_96.webp",
+      "wikiUrl": "https://modrinth.com/mod/mutant-monsters",
+      "drops": [
+        {
+          "item": "Mutant Skeleton Armor Set",
+          "chance": "100%",
+          "amount": "1-2 parts"
+        }
+      ],
+      "notes": "Use shields to deflect its rapid 5-arrow barrage."
+    },
+    {
+      "id": "mutant_enderman",
+      "name": "Mutant Enderman",
+      "type": "boss",
+      "health": 200,
+      "biomes": [
+        "Overworld / End"
+      ],
+      "behavior": "An entity of void terror with 4 arms. Teleports enemies into the air, hurls 4 terrain blocks simultaneously, and causes blindness.",
+      "image": "https://cdn.modrinth.com/data/derP0ten/56c47fb666da324d4c094465b6544fe970e0e064_96.webp",
+      "wikiUrl": "https://modrinth.com/mod/mutant-monsters",
+      "drops": [
+        {
+          "item": "Ender Soul Hand",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Wear a Carved Pumpkin or Ender Goggles to prevent gaze agro."
+    }
+  ]
+}

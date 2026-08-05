@@ -1,0 +1,240 @@
+{
+  "modId": "irons-spells-n-spellbooks",
+  "modName": "Iron's Spells 'n Spellbooks",
+  "mobs": [
+    {
+      "id": "dead_king",
+      "name": "The Dead King",
+      "type": "boss",
+      "health": 150,
+      "biomes": [
+        "Catacombs Dungeon"
+      ],
+      "behavior": "A multi-phase undead boss found at the bottom of Catacombs dungeons. Wields dark magic spells, summons skeleton minions, and wields a massive greatsword.",
+      "image": "https://raw.githubusercontent.com/iron431/Irons-Spells-n-Spellbooks/1.20.1/src/main/resources/assets/irons_spellbooks/textures/entity/dead_king/dead_king.png",
+      "wikiUrl": "https://github.com/iron431/Irons-Spells-n-Spellbooks/wiki/The-Dead-King",
+      "drops": [
+        {
+          "item": "Blood Staff",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Arcane Essence",
+          "chance": "100%",
+          "amount": "4-12"
+        },
+        {
+          "item": "Blank Scroll",
+          "chance": "100%",
+          "amount": "2-5"
+        }
+      ],
+      "notes": "Prepare Holy and Fire magic to counter his life-drain and minion summons!"
+    },
+    {
+      "id": "pyromancer",
+      "name": "Pyromancer",
+      "type": "hostile",
+      "health": 60,
+      "biomes": [
+        "Nether",
+        "Mountain Peaks",
+        "Structures"
+      ],
+      "behavior": "Hostile mage specializing in Fire magic. Casts Fireballs, Wall of Fire, and Fire Breath at long range.",
+      "image": "https://raw.githubusercontent.com/iron431/Irons-Spells-n-Spellbooks/1.20.1/src/main/resources/assets/irons_spellbooks/textures/entity/pyromancer.png",
+      "wikiUrl": "https://github.com/iron431/Irons-Spells-n-Spellbooks/wiki/Pyromancer",
+      "drops": [
+        {
+          "item": "Fire Spell Book",
+          "chance": "25%",
+          "amount": "1"
+        },
+        {
+          "item": "Blaze Powder",
+          "chance": "60%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Wear Fire Resistance gear to negate their burn damage!"
+    },
+    {
+      "id": "cryomancer",
+      "name": "Cryomancer",
+      "type": "hostile",
+      "health": 60,
+      "biomes": [
+        "Ice Plains",
+        "Frozen Peaks",
+        "Snowy Taiga"
+      ],
+      "behavior": "Hostile mage skilled in Ice magic. Freezes targets with Icicles, Ray of Frost, and Blizzard spells.",
+      "image": "https://raw.githubusercontent.com/iron431/Irons-Spells-n-Spellbooks/1.20.1/src/main/resources/assets/irons_spellbooks/textures/entity/cryomancer.png",
+      "wikiUrl": "https://github.com/iron431/Irons-Spells-n-Spellbooks/wiki/Cryomancer",
+      "drops": [
+        {
+          "item": "Ice Runic Paper",
+          "chance": "30%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Snowball",
+          "chance": "100%",
+          "amount": "4-8"
+        }
+      ],
+      "notes": "Keep moving to dodge their slow-inducing Ray of Frost."
+    },
+    {
+      "id": "archevoker",
+      "name": "Archevoker",
+      "type": "boss",
+      "health": 75,
+      "biomes": [
+        "Woodland Mansions",
+        "Illager Camps"
+      ],
+      "behavior": "Master of Evocation magic. Casts Fang Swirls, Magic Missiles, and summons spectral claymores to strike enemies.",
+      "image": "https://raw.githubusercontent.com/iron431/Irons-Spells-n-Spellbooks/1.20.1/src/main/resources/assets/irons_spellbooks/textures/entity/archevoker.png",
+      "wikiUrl": "https://github.com/iron431/Irons-Spells-n-Spellbooks/wiki/Archevoker",
+      "drops": [
+        {
+          "item": "Evoker Spell Book",
+          "chance": "50%",
+          "amount": "1"
+        },
+        {
+          "item": "Totem of Undying",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Stay out of the glowing magic circles on the floor to avoid heavy fang damage."
+    },
+    {
+      "id": "apothecarist",
+      "name": "Apothecarist",
+      "type": "hostile",
+      "health": 60,
+      "biomes": [
+        "Swamp",
+        "Old Growth Taiga"
+      ],
+      "behavior": "Hostile alchemical mage throwing acid orbs, poison clouds, and healing himself when wounded.",
+      "image": "https://raw.githubusercontent.com/iron431/Irons-Spells-n-Spellbooks/1.20.1/src/main/resources/assets/irons_spellbooks/textures/entity/apothecarist.png",
+      "wikiUrl": "https://github.com/iron431/Irons-Spells-n-Spellbooks/wiki/Apothecarist",
+      "drops": [
+        {
+          "item": "Nature Essence",
+          "chance": "50%",
+          "amount": "1-3"
+        },
+        {
+          "item": "Glass Bottle",
+          "chance": "80%",
+          "amount": "2-4"
+        }
+      ],
+      "notes": "Drink Milk or use Poison Immunity rings to nullify splash potions."
+    },
+    {
+      "id": "necromancer",
+      "name": "Necromancer",
+      "type": "hostile",
+      "health": 60,
+      "biomes": [
+        "Catacombs",
+        "Soul Sand Valley"
+      ],
+      "behavior": "Dark caster that summons waves of Skeletons and Vexes while shooting Wither Skulls.",
+      "image": "https://raw.githubusercontent.com/iron431/Irons-Spells-n-Spellbooks/1.20.1/src/main/resources/assets/irons_spellbooks/textures/entity/necromancer.png",
+      "wikiUrl": "https://github.com/iron431/Irons-Spells-n-Spellbooks/wiki/Necromancer",
+      "drops": [
+        {
+          "item": "Ender Essence",
+          "chance": "30%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Wither Bone",
+          "chance": "40%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Focus down the Necromancer first to stop continuous minion spawning."
+    },
+    {
+      "id": "priest",
+      "name": "Priest",
+      "type": "hostile",
+      "health": 60,
+      "biomes": [
+        "Plains",
+        "Villages"
+      ],
+      "behavior": "Divine spellcaster that channels Holy magic, casting Sunbeams and Guiding Bolts while healing allies.",
+      "image": "https://raw.githubusercontent.com/iron431/Irons-Spells-n-Spellbooks/1.20.1/src/main/resources/assets/irons_spellbooks/textures/entity/priest.png",
+      "wikiUrl": "https://github.com/iron431/Irons-Spells-n-Spellbooks/wiki/Priest",
+      "drops": [
+        {
+          "item": "Holy Spell Scroll",
+          "chance": "35%",
+          "amount": "1"
+        },
+        {
+          "item": "Divine Pearl",
+          "chance": "20%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Extremely effective healer in group encounters."
+    },
+    {
+      "id": "cultist",
+      "name": "Cultist",
+      "type": "hostile",
+      "health": 40,
+      "biomes": [
+        "Underground Ruins",
+        "Catacombs"
+      ],
+      "behavior": "Fanatical acolyte wielding daggers and basic eldritch orbs in worship of ancient entities.",
+      "image": "https://raw.githubusercontent.com/iron431/Irons-Spells-n-Spellbooks/1.20.1/src/main/resources/assets/irons_spellbooks/textures/entity/cultist.png",
+      "wikiUrl": "https://github.com/iron431/Irons-Spells-n-Spellbooks/wiki/Cultist",
+      "drops": [
+        {
+          "item": "Arcane Fabric",
+          "chance": "40%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Weak individually but dangerous in ritual groups."
+    },
+    {
+      "id": "citadel_keeper",
+      "name": "Citadel Keeper",
+      "type": "hostile",
+      "health": 80,
+      "biomes": [
+        "Catacombs Fortress"
+      ],
+      "behavior": "Heavily armored knight guarding the inner chambers of the Dead King's citadel. Uses heavy shield bashes and ground stomps.",
+      "image": "https://raw.githubusercontent.com/iron431/Irons-Spells-n-Spellbooks/1.20.1/src/main/resources/assets/irons_spellbooks/textures/entity/citadel_keeper.png",
+      "wikiUrl": "https://github.com/iron431/Irons-Spells-n-Spellbooks/wiki/Citadel-Keeper",
+      "drops": [
+        {
+          "item": "Keeper Helmet",
+          "chance": "15%",
+          "amount": "1"
+        },
+        {
+          "item": "Iron Ingot",
+          "chance": "100%",
+          "amount": "2-4"
+        }
+      ],
+      "notes": "Flank behind him when he raises his heavy tower shield."
+    }
+  ]
+}

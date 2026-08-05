@@ -1,0 +1,97 @@
+{
+  "modId": "the-undergarden",
+  "modName": "The Undergarden",
+  "mobs": [
+    {
+      "id": "masticator",
+      "name": "The Masticator",
+      "type": "boss",
+      "health": 300,
+      "biomes": [
+        "Catacombs / Undergarden Ruins"
+      ],
+      "behavior": "A gigantic, mouth-filled abomination boss that devours blocks and enemies alike in the subterranean underworld.",
+      "image": "https://raw.githubusercontent.com/quek04/Undergarden/main/src/main/resources/assets/undergarden/textures/entity/masticator.png",
+      "wikiUrl": "https://github.com/quek04/Undergarden/wiki/Masticator",
+      "drops": [
+        {
+          "item": "Masticator Scale",
+          "chance": "100%",
+          "amount": "4-8"
+        },
+        {
+          "item": "Resplendent Spark",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Keep your distance during its bite animation to avoid massive armor-ignoring damage."
+    },
+    {
+      "id": "forgotten_guardian",
+      "name": "Forgotten Guardian",
+      "type": "boss",
+      "health": 160,
+      "biomes": [
+        "Catacombs Fortress"
+      ],
+      "behavior": "An ancient stony construct armed with a heavy Forgotten ingot hammer guarding underground reliquaries.",
+      "image": "https://raw.githubusercontent.com/quek04/Undergarden/main/src/main/resources/assets/undergarden/textures/entity/forgotten_guardian.png",
+      "wikiUrl": "https://github.com/quek04/Undergarden/wiki/Forgotten-Guardian",
+      "drops": [
+        {
+          "item": "Forgotten Ingot",
+          "chance": "100%",
+          "amount": "2-4"
+        },
+        {
+          "item": "Forgotten Nugget",
+          "chance": "100%",
+          "amount": "4-8"
+        }
+      ],
+      "notes": "Use Uricite weapons for bonus damage against Forgotten constructs."
+    },
+    {
+      "id": "rotbeast",
+      "name": "Rotbeast",
+      "type": "hostile",
+      "health": 80,
+      "biomes": [
+        "Smogstem Forest",
+        "Barren Abyss"
+      ],
+      "behavior": "A mutated fungal beast infected by the Rot, charging enemies with high speed and disease slowness.",
+      "image": "https://raw.githubusercontent.com/quek04/Undergarden/main/src/main/resources/assets/undergarden/textures/entity/rotbeast.png",
+      "wikiUrl": "https://github.com/quek04/Undergarden/wiki/Rotbeast",
+      "drops": [
+        {
+          "item": "Utherium Crystal",
+          "chance": "20%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Inflicts Rot poison on hit; carry Milk buckets or anti-rot remedies."
+    },
+    {
+      "id": "gloomper",
+      "name": "Gloomper",
+      "type": "neutral",
+      "health": 40,
+      "biomes": [
+        "Mushroom Bog"
+      ],
+      "behavior": "A large bouncy frog-like creature that leaps across subterranean bogs.",
+      "image": "https://raw.githubusercontent.com/quek04/Undergarden/main/src/main/resources/assets/undergarden/textures/entity/gloomper.png",
+      "wikiUrl": "https://github.com/quek04/Undergarden/wiki/Gloomper",
+      "drops": [
+        {
+          "item": "Gloomper Leg",
+          "chance": "80%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "Can be ridden using a Gloomgourd on a Stick!"
+    }
+  ]
+}

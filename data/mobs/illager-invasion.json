@@ -1,0 +1,94 @@
+{
+  "modId": "illager-invasion",
+  "modName": "Illager Invasion",
+  "mobs": [
+    {
+      "id": "invoker",
+      "name": "Invoker",
+      "type": "boss",
+      "health": 120,
+      "biomes": [
+        "Illager Citadel",
+        "Raids"
+      ],
+      "behavior": "A master illager warlord that channels telekinetic forcefields, fire pillars, and heavy telekinetic throws.",
+      "image": "https://cdn.modrinth.com/data/jSV9w0J5/03f8cea7f5184d88454f7bf63f2b3c3a85577b1e_96.webp",
+      "wikiUrl": "https://modrinth.com/mod/illager-invasion",
+      "drops": [
+        {
+          "item": "Platinum Chunk",
+          "chance": "100%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Hallowed Gem",
+          "chance": "50%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Dodge his telekinetic levitation pulse by ducking under low arches."
+    },
+    {
+      "id": "pyromancer",
+      "name": "Pyromancer",
+      "type": "hostile",
+      "health": 32,
+      "biomes": [
+        "Illager Forts",
+        "Raids"
+      ],
+      "behavior": "Wields a flame torch throwing fireballs that leave lasting magma fire trails.",
+      "image": "https://cdn.modrinth.com/data/jSV9w0J5/03f8cea7f5184d88454f7bf63f2b3c3a85577b1e_96.webp",
+      "wikiUrl": "https://modrinth.com/mod/illager-invasion",
+      "drops": [
+        {
+          "item": "Fire Charge",
+          "chance": "60%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "High priority target in raid waves to prevent town burnings."
+    },
+    {
+      "id": "necromancer",
+      "name": "Necromancer",
+      "type": "hostile",
+      "health": 40,
+      "biomes": [
+        "Illager Forts"
+      ],
+      "behavior": "Summons undead illagers from the ground to shield himself while casting dark arrows.",
+      "image": "https://cdn.modrinth.com/data/jSV9w0J5/03f8cea7f5184d88454f7bf63f2b3c3a85577b1e_96.webp",
+      "wikiUrl": "https://modrinth.com/mod/illager-invasion",
+      "drops": [
+        {
+          "item": "Undead Essence",
+          "chance": "40%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Destroy his skull staff before he raises extra waves of guards."
+    },
+    {
+      "id": "basher",
+      "name": "Basher",
+      "type": "hostile",
+      "health": 50,
+      "biomes": [
+        "Illager Camps",
+        "Raids"
+      ],
+      "behavior": "A muscular illager wielding a heavy shield and mace that stuns players on impact.",
+      "image": "https://cdn.modrinth.com/data/jSV9w0J5/03f8cea7f5184d88454f7bf63f2b3c3a85577b1e_96.webp",
+      "wikiUrl": "https://modrinth.com/mod/illager-invasion",
+      "drops": [
+        {
+          "item": "Iron Mace",
+          "chance": "20%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Use axes to disable his shield in combat."
+    }
+  ]
+}

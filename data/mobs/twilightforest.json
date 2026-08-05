@@ -1,0 +1,181 @@
+{
+  "modId": "twilightforest",
+  "modName": "The Twilight Forest",
+  "mobs": [
+    {
+      "id": "naga",
+      "name": "The Naga",
+      "type": "boss",
+      "health": 200,
+      "biomes": [
+        "Naga Courtyard"
+      ],
+      "behavior": "A serpentine green boss that slithers rapidly around its courtyard walls, breaking stone pillars as it charges.",
+      "image": "https://twilightforest.wiki.gg/images/4/47/Naga.png",
+      "wikiUrl": "https://twilightforest.wiki.gg/wiki/Naga",
+      "drops": [
+        {
+          "item": "Naga Scale",
+          "chance": "100%",
+          "amount": "6-12"
+        },
+        {
+          "item": "Naga Trophy",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Sidestep its straight charge attack to strike its vulnerable head."
+    },
+    {
+      "id": "twilight_lich",
+      "name": "Twilight Lich",
+      "type": "boss",
+      "health": 100,
+      "biomes": [
+        "Lich Tower"
+      ],
+      "behavior": "An ancient undead sorcerer residing at the peak of Lich Towers. Protected by a shield of 5 magic shields, throwing ender pearls and fireballs.",
+      "image": "https://twilightforest.wiki.gg/images/8/8e/Twilight_Lich.png",
+      "wikiUrl": "https://twilightforest.wiki.gg/wiki/Twilight_Lich",
+      "drops": [
+        {
+          "item": "Lich Scepter",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Lich Trophy",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Deflect its glowing ender projectiles back at the Lich using your sword to break its shields!"
+    },
+    {
+      "id": "hydra",
+      "name": "The Hydra",
+      "type": "boss",
+      "health": 360,
+      "biomes": [
+        "Hydra Lair"
+      ],
+      "behavior": "A multi-headed reptilian terror spawning in fiery swamps. Grows additional heads when damaged and breathes fire, mortar bombs, and bite attacks.",
+      "image": "https://twilightforest.wiki.gg/images/0/05/Hydra.png",
+      "wikiUrl": "https://twilightforest.wiki.gg/wiki/Hydra",
+      "drops": [
+        {
+          "item": "Hydra Chop",
+          "chance": "100%",
+          "amount": "12-24"
+        },
+        {
+          "item": "Fiery Blood",
+          "chance": "100%",
+          "amount": "5-10"
+        },
+        {
+          "item": "Hydra Trophy",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Shoot into its open mouth when it prepares to roar or breathe fire for critical extra damage!"
+    },
+    {
+      "id": "ur_ghast",
+      "name": "Ur-Ghast",
+      "type": "boss",
+      "health": 250,
+      "biomes": [
+        "Dark Tower"
+      ],
+      "behavior": "A massive tentacles ghast boss hovering atop the Dark Tower. Summons Ghastlings and weeps tantrum rains.",
+      "image": "https://twilightforest.wiki.gg/images/6/6c/Ur-Ghast.png",
+      "wikiUrl": "https://twilightforest.wiki.gg/wiki/Ur-Ghast",
+      "drops": [
+        {
+          "item": "Carminite",
+          "chance": "100%",
+          "amount": "8-16"
+        },
+        {
+          "item": "Fiery Tears",
+          "chance": "100%",
+          "amount": "5-10"
+        }
+      ],
+      "notes": "Activate the Ghast Traps surrounding the tower arena to pull the Ur-Ghast down and deal huge damage!"
+    },
+    {
+      "id": "alpha_yeti",
+      "name": "Alpha Yeti",
+      "type": "boss",
+      "health": 200,
+      "biomes": [
+        "Yeti Lair"
+      ],
+      "behavior": "A giant ferocious furred beast dwelling in snowy caves. Throws ice bombs and enters a rampage state when wounded.",
+      "image": "https://twilightforest.wiki.gg/images/5/52/Alpha_Yeti.png",
+      "wikiUrl": "https://twilightforest.wiki.gg/wiki/Alpha_Yeti",
+      "drops": [
+        {
+          "item": "Alpha Yeti Fur",
+          "chance": "100%",
+          "amount": "6-10"
+        },
+        {
+          "item": "Ice Bomb",
+          "chance": "100%",
+          "amount": "4-8"
+        }
+      ],
+      "notes": "Stay clear when he pounds his chest and starts throwing falling ice boulders."
+    },
+    {
+      "id": "snow_queen",
+      "name": "Snow Queen",
+      "type": "boss",
+      "health": 200,
+      "biomes": [
+        "Aurora Palace"
+      ],
+      "behavior": "Ruler of the ice palace riding atop a floating ice crystal matrix. Casts ice beams and summons snow guardians.",
+      "image": "https://twilightforest.wiki.gg/images/d/d4/Snow_Queen.png",
+      "wikiUrl": "https://twilightforest.wiki.gg/wiki/Snow_Queen",
+      "drops": [
+        {
+          "item": "Tri-Bow",
+          "chance": "50%",
+          "amount": "1"
+        },
+        {
+          "item": "Seeker Bow",
+          "chance": "50%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Target her head when she hovers low; her ice sled blocks damage from below."
+    },
+    {
+      "id": "quest_ram",
+      "name": "Quest Ram",
+      "type": "passive",
+      "health": 70,
+      "biomes": [
+        "Enchanted Grove"
+      ],
+      "behavior": "A rare magical ram with colorful stripe patterns. Accepts 16 colors of wool to reward valuable magical treasure.",
+      "image": "https://twilightforest.wiki.gg/images/9/91/Quest_Ram.png",
+      "wikiUrl": "https://twilightforest.wiki.gg/wiki/Quest_Ram",
+      "drops": [
+        {
+          "item": "Crumble Horn",
+          "chance": "100%",
+          "amount": "1 (upon quest completion)"
+        }
+      ],
+      "notes": "Feed it 1 of every Minecraft wool color to receive the magical Quest Ram reward!"
+    }
+  ]
+}

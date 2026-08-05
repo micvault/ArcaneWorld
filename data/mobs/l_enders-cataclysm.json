@@ -1,0 +1,191 @@
+{
+  "modId": "l_enders-cataclysm",
+  "modName": "L_Ender's Cataclysm",
+  "mobs": [
+    {
+      "id": "ignis",
+      "name": "Ignis",
+      "type": "boss",
+      "health": 400,
+      "biomes": [
+        "Burning Arena (Nether)"
+      ],
+      "behavior": "A towering fiery knight boss found in the Nether Burning Arena. Wields the Incinerator sword, unleashing firestorms, shield breaks, and multi-stage phase transitions.",
+      "image": "https://static.wikia.nocookie.net/lenders-cataclysm/images/4/4b/Ignis_Render.png",
+      "wikiUrl": "https://lenders-cataclysm.fandom.com/wiki/Ignis",
+      "drops": [
+        {
+          "item": "Incinerator",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Ignite Essence",
+          "chance": "100%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Requires Nethex Core key to summon. Use Fire Protection IV and high mobility mounts!"
+    },
+    {
+      "id": "netherite_monstrosity",
+      "name": "Netherite Monstrosity",
+      "type": "boss",
+      "health": 500,
+      "biomes": [
+        "Soul Blacksmith"
+      ],
+      "behavior": "A colossal beast clad in thick Netherite armor. Slams the ground with a massive hammer, releasing lava pillars and pulling players with soul magnetic waves.",
+      "image": "https://static.wikia.nocookie.net/lenders-cataclysm/images/5/52/Netherite_Monstrosity.png",
+      "wikiUrl": "https://lenders-cataclysm.fandom.com/wiki/Netherite_Monstrosity",
+      "drops": [
+        {
+          "item": "Monstrous Horn",
+          "chance": "100%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Netherite Ingot",
+          "chance": "100%",
+          "amount": "2-5"
+        }
+      ],
+      "notes": "Kite with ranged attacks and stay clear of his ground smash radius."
+    },
+    {
+      "id": "the_harbinger",
+      "name": "The Harbinger",
+      "type": "boss",
+      "health": 300,
+      "biomes": [
+        "Ancient Factory"
+      ],
+      "behavior": "A mechanical wither-tech construct equipped with laser cannons, homing missiles, and EMP blasts.",
+      "image": "https://static.wikia.nocookie.net/lenders-cataclysm/images/0/09/The_Harbinger.png",
+      "wikiUrl": "https://lenders-cataclysm.fandom.com/wiki/The_Harbinger",
+      "drops": [
+        {
+          "item": "Witherite Ingot",
+          "chance": "100%",
+          "amount": "2-4"
+        },
+        {
+          "item": "Laser Gatling",
+          "chance": "50%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Take shelter behind factory pillars during laser ray charges."
+    },
+    {
+      "id": "the_leviathan",
+      "name": "The Leviathan",
+      "type": "boss",
+      "health": 400,
+      "biomes": [
+        "Sunken City"
+      ],
+      "behavior": "An abyssal sea monster guarding the deepest ocean trenches. Summons tidal waves, whirlpools, and abyssal lasers.",
+      "image": "https://static.wikia.nocookie.net/lenders-cataclysm/images/8/87/The_Leviathan.png",
+      "wikiUrl": "https://lenders-cataclysm.fandom.com/wiki/The_Leviathan",
+      "drops": [
+        {
+          "item": "Abyssal Sac",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Tidal Claws",
+          "chance": "50%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Equip Depth Strider III and Water Breathing potions before entering his sunken domain."
+    },
+    {
+      "id": "maledictus",
+      "name": "Maledictus",
+      "type": "boss",
+      "health": 350,
+      "biomes": [
+        "Curses Citadel"
+      ],
+      "behavior": "An ancient dark phantom ruler casting curse bolts, illusions, and shadow waves.",
+      "image": "https://static.wikia.nocookie.net/lenders-cataclysm/images/2/23/Maledictus.png",
+      "wikiUrl": "https://lenders-cataclysm.fandom.com/wiki/Maledictus",
+      "drops": [
+        {
+          "item": "Cursed Blade",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Shadow Gem",
+          "chance": "100%",
+          "amount": "2-3"
+        }
+      ],
+      "notes": "Watch out for his shadow clones; only the true boss takes full damage."
+    },
+    {
+      "id": "the_prowler",
+      "name": "The Prowler",
+      "type": "hostile",
+      "health": 70,
+      "biomes": [
+        "Ancient Factory"
+      ],
+      "behavior": "A stealthy mechanical quad-legged security unit firing energy bursts and leaping onto targets.",
+      "image": "https://static.wikia.nocookie.net/lenders-cataclysm/images/6/69/The_Prowler.png",
+      "wikiUrl": "https://lenders-cataclysm.fandom.com/wiki/The_Prowler",
+      "drops": [
+        {
+          "item": "Machine Scrap",
+          "chance": "80%",
+          "amount": "1-3"
+        }
+      ],
+      "notes": "Listen for mechanical footsteps to detect its ambush."
+    },
+    {
+      "id": "deepling_brute",
+      "name": "Deepling Brute",
+      "type": "hostile",
+      "health": 60,
+      "biomes": [
+        "Sunken City"
+      ],
+      "behavior": "A heavy deep-sea aquatic warrior wielding a coral hammer to crush intruders.",
+      "image": "https://static.wikia.nocookie.net/lenders-cataclysm/images/7/74/Deepling_Brute.png",
+      "wikiUrl": "https://lenders-cataclysm.fandom.com/wiki/Deepling_Brute",
+      "drops": [
+        {
+          "item": "Coral Chunk",
+          "chance": "50%",
+          "amount": "1-2"
+        }
+      ],
+      "notes": "High knockback resistance; stay out of melee range."
+    },
+    {
+      "id": "amethyst_crab",
+      "name": "Amethyst Crab",
+      "type": "neutral",
+      "health": 40,
+      "biomes": [
+        "Geode Caves"
+      ],
+      "behavior": "A subterranean crab with a crystal shell that reflects magical projectiles.",
+      "image": "https://static.wikia.nocookie.net/lenders-cataclysm/images/a/a2/Amethyst_Crab.png",
+      "wikiUrl": "https://lenders-cataclysm.fandom.com/wiki/Amethyst_Crab",
+      "drops": [
+        {
+          "item": "Amethyst Shard",
+          "chance": "100%",
+          "amount": "2-6"
+        }
+      ],
+      "notes": "Use physical melee weapons rather than magic spells to bypass its reflective shell."
+    }
+  ]
+}
