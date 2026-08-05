@@ -159,6 +159,7 @@ let modsList = [];
 let mobsDatabase = [];
 let includedModsList = [];
 let magicSchoolsList = [];
+let dimensionsList = [];
 let dataLoaded = false;
 let currentModFilter = 'all';
 let currentTypeFilter = 'all';
@@ -175,6 +176,9 @@ async function loadAllDatabase() {
 
     const magicData = await fetchJSON('data/magic-schools.json') || await fetchJSON('./data/magic-schools.json') || [];
     magicSchoolsList = magicData;
+
+    const dimsData = await fetchJSON('data/dimensions.json') || await fetchJSON('./data/dimensions.json') || [];
+    dimensionsList = dimsData;
 
     mobsDatabase = [];
 
@@ -218,22 +222,26 @@ function handleRouting() {
   const viewMobs = $('#view-mobs');
   const viewIncluded = $('#view-included-mods');
   const viewMagic = $('#view-magic-schools');
+  const viewDimensions = $('#view-dimensions');
 
   const navHome = $('#nav-home');
   const navMobs = $('#nav-mobs');
   const navIncluded = $('#nav-included-mods');
   const navMagic = $('#nav-magic-schools');
+  const navDimensions = $('#nav-dimensions');
 
   if (hash.startsWith('#mobs')) {
     if (viewHome) viewHome.style.display = 'none';
     if (viewMobs) viewMobs.style.display = 'block';
     if (viewIncluded) viewIncluded.style.display = 'none';
     if (viewMagic) viewMagic.style.display = 'none';
+    if (viewDimensions) viewDimensions.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.add('active');
     if (navIncluded) navIncluded.classList.remove('active');
     if (navMagic) navMagic.classList.remove('active');
+    if (navDimensions) navDimensions.classList.remove('active');
 
     renderMobsGrid();
   } else if (hash.startsWith('#included-mods')) {
@@ -241,11 +249,13 @@ function handleRouting() {
     if (viewMobs) viewMobs.style.display = 'none';
     if (viewIncluded) viewIncluded.style.display = 'block';
     if (viewMagic) viewMagic.style.display = 'none';
+    if (viewDimensions) viewDimensions.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.remove('active');
     if (navIncluded) navIncluded.classList.add('active');
     if (navMagic) navMagic.classList.remove('active');
+    if (navDimensions) navDimensions.classList.remove('active');
 
     renderIncludedModsGrid();
   } else if (hash.startsWith('#magic-schools')) {
@@ -253,24 +263,42 @@ function handleRouting() {
     if (viewMobs) viewMobs.style.display = 'none';
     if (viewIncluded) viewIncluded.style.display = 'none';
     if (viewMagic) viewMagic.style.display = 'block';
+    if (viewDimensions) viewDimensions.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.remove('active');
     if (navIncluded) navIncluded.classList.remove('active');
     if (navMagic) navMagic.classList.add('active');
+    if (navDimensions) navDimensions.classList.remove('active');
 
     renderMagicSchoolsGrid();
+  } else if (hash.startsWith('#dimensions')) {
+    if (viewHome) viewHome.style.display = 'none';
+    if (viewMobs) viewMobs.style.display = 'none';
+    if (viewIncluded) viewIncluded.style.display = 'none';
+    if (viewMagic) viewMagic.style.display = 'none';
+    if (viewDimensions) viewDimensions.style.display = 'block';
+
+    if (navHome) navHome.classList.remove('active');
+    if (navMobs) navMobs.classList.remove('active');
+    if (navIncluded) navIncluded.classList.remove('active');
+    if (navMagic) navMagic.classList.remove('active');
+    if (navDimensions) navDimensions.classList.add('active');
+
+    renderDimensionsGrid();
   } else {
     // Default to Home Dashboard
     if (viewHome) viewHome.style.display = 'block';
     if (viewMobs) viewMobs.style.display = 'none';
     if (viewIncluded) viewIncluded.style.display = 'none';
     if (viewMagic) viewMagic.style.display = 'none';
+    if (viewDimensions) viewDimensions.style.display = 'none';
 
     if (navHome) navHome.classList.add('active');
     if (navMobs) navMobs.classList.remove('active');
     if (navIncluded) navIncluded.classList.remove('active');
     if (navMagic) navMagic.classList.remove('active');
+    if (navDimensions) navDimensions.classList.remove('active');
   }
 }
 
@@ -318,6 +346,7 @@ function updateUIElements() {
   if ($('#badge-total-mobs')) $('#badge-total-mobs').textContent = mobsDatabase.length || '155';
   if ($('#badge-included-mods')) $('#badge-included-mods').textContent = includedModsList.length || '20';
   if ($('#badge-magic-schools')) $('#badge-magic-schools').textContent = magicSchoolsList.length || '8';
+  if ($('#badge-dimensions')) $('#badge-dimensions').textContent = dimensionsList.length || '8';
 
   // Update tile counters
   const bossCount = mobsDatabase.filter(m => m.type === 'boss').length;
@@ -525,6 +554,35 @@ function renderMagicSchoolsGrid() {
       <div class="mod-card__footer">
         <span style="color: var(--accent-purple); font-weight: 600;">${school.element || 'Arcane'} Magic</span>
         <span style="color: var(--text-dim); font-size: 0.78rem;">${school.spellsCount || 0} Spells</span>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderDimensionsGrid() {
+  const container = $('#dimensions-page-grid');
+  if (!container) return;
+
+  if (!dimensionsList || dimensionsList.length === 0) {
+    container.innerHTML = `
+      <div style="grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--text-muted); background: var(--bg-panel); border-radius: 8px; border: 1px dashed var(--border-dim);">
+        <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 4px;">No dimensions documented yet</p>
+        <p style="font-size: 0.85rem;">Populate data/dimensions.json to list world realms.</p>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = dimensionsList.map(dim => `
+    <div class="mod-card">
+      <div class="mod-card__header">
+        <div class="mod-card__icon">${dim.emoji || '🌌'}</div>
+        <h3 class="mod-card__title">${dim.name}</h3>
+      </div>
+      <p class="mod-card__desc">${dim.description || 'World dimension realm.'}</p>
+      <div class="mod-card__footer">
+        <span style="color: var(--accent-gold); font-weight: 600;">${dim.mod || 'Modded Realm'}</span>
+        <span style="color: var(--text-dim); font-size: 0.78rem;">Dimension</span>
       </div>
     </div>
   `).join('');

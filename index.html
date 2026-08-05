@@ -61,12 +61,12 @@
           <span>Items & Gear</span>
           <span class="sidebar-badge">0</span>
         </a>
-        <a href="javascript:void(0)" class="sidebar-link disabled" id="nav-dimensions" onclick="return false;">
+        <a href="#dimensions" class="sidebar-link" id="nav-dimensions">
           <span class="sidebar-link__icon">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle></svg>
           </span>
-          <span>Dimensions & Biomes</span>
-          <span class="sidebar-badge">0</span>
+          <span>Dimensions</span>
+          <span class="sidebar-badge" id="badge-dimensions">8</span>
         </a>
       </div>
 
@@ -231,6 +231,21 @@
           </div>
           <div class="mods-grid" id="magic-schools-grid">
             <!-- Populated dynamically via app.js from data/magic-schools.json -->
+          </div>
+        </section>
+      </div>
+
+      <!-- VIEW 5: DIMENSIONS -->
+      <div id="view-dimensions" class="wiki-view" style="display: none;">
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle></svg>
+              Dimensions Directory
+            </h2>
+          </div>
+          <div class="mods-grid" id="dimensions-page-grid">
+            <!-- Populated dynamically via app.js from data/dimensions.json -->
           </div>
         </section>
       </div>

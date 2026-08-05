@@ -1,0 +1,66 @@
+[
+  {
+    "id": "overworld",
+    "name": "The Overworld",
+    "slug": "overworld",
+    "emoji": "🌍",
+    "mod": "Vanilla",
+    "description": "The starting main dimension filled with diverse biomes, animals, villages, and underground caves."
+  },
+  {
+    "id": "nether",
+    "name": "The Nether",
+    "slug": "nether",
+    "emoji": "🔥",
+    "mod": "Vanilla / Eternal Nether",
+    "description": "A hellish underground dimension filled with lava, fortresses, piglins, and dangerous Nether biomes."
+  },
+  {
+    "id": "the-end",
+    "name": "The End",
+    "slug": "the-end",
+    "emoji": "🌌",
+    "mod": "Vanilla",
+    "description": "A dark void dimension of floating end stone islands, home to the Ender Dragon and End Cities."
+  },
+  {
+    "id": "deeperdarker",
+    "name": "Otherside (Deeper and Darker)",
+    "slug": "deeperdarker",
+    "emoji": "👁️",
+    "mod": "Deeper and Darker",
+    "description": "A spooky dimension reached beyond the Ancient City portal, filled with sculk creatures and echo ruins."
+  },
+  {
+    "id": "the-aether",
+    "name": "The Aether",
+    "slug": "the-aether",
+    "emoji": "🪐",
+    "mod": "The Aether / Deep Aether",
+    "description": "A legendary celestial sky realm of floating islands, golden oak trees, dungeons, and flying aerwhales."
+  },
+  {
+    "id": "bumblezone",
+    "name": "The Bumblezone",
+    "slug": "bumblezone",
+    "emoji": "🐝",
+    "mod": "The Bumblezone",
+    "description": "A honeycomb dimension entered by throwing Ender Pearls into beehives, guarded by furious bee swarms."
+  },
+  {
+    "id": "undergarden",
+    "name": "The Undergarden",
+    "slug": "undergarden",
+    "emoji": "🌿",
+    "mod": "The Undergarden",
+    "description": "A subterranean world located beneath bedrock filled with strange flora, rotspawn, and ancient ruins."
+  },
+  {
+    "id": "twilight-forest",
+    "name": "The Twilight Forest",
+    "slug": "twilight-forest",
+    "emoji": "🌲",
+    "mod": "The Twilight Forest",
+    "description": "An enchanted realm in perpetual twilight, covered in giant canopy trees, mazes, and legendary boss castles."
+  }
+]
