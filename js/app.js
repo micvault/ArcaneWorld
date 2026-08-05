@@ -160,6 +160,7 @@ let mobsDatabase = [];
 let includedModsList = [];
 let magicSchoolsList = [];
 let dimensionsList = [];
+let itemsList = [];
 let dataLoaded = false;
 let currentModFilter = 'all';
 let currentTypeFilter = 'all';
@@ -179,6 +180,9 @@ async function loadAllDatabase() {
 
     const dimsData = await fetchJSON('data/dimensions.json') || await fetchJSON('./data/dimensions.json') || [];
     dimensionsList = dimsData;
+
+    const itemsData = await fetchJSON('data/items.json') || await fetchJSON('./data/items.json') || [];
+    itemsList = itemsData;
 
     mobsDatabase = [];
 
@@ -223,12 +227,14 @@ function handleRouting() {
   const viewIncluded = $('#view-included-mods');
   const viewMagic = $('#view-magic-schools');
   const viewDimensions = $('#view-dimensions');
+  const viewItems = $('#view-items');
 
   const navHome = $('#nav-home');
   const navMobs = $('#nav-mobs');
   const navIncluded = $('#nav-included-mods');
   const navMagic = $('#nav-magic-schools');
   const navDimensions = $('#nav-dimensions');
+  const navItems = $('#nav-items');
 
   if (hash.startsWith('#mobs')) {
     if (viewHome) viewHome.style.display = 'none';
@@ -236,12 +242,14 @@ function handleRouting() {
     if (viewIncluded) viewIncluded.style.display = 'none';
     if (viewMagic) viewMagic.style.display = 'none';
     if (viewDimensions) viewDimensions.style.display = 'none';
+    if (viewItems) viewItems.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.add('active');
     if (navIncluded) navIncluded.classList.remove('active');
     if (navMagic) navMagic.classList.remove('active');
     if (navDimensions) navDimensions.classList.remove('active');
+    if (navItems) navItems.classList.remove('active');
 
     renderMobsGrid();
   } else if (hash.startsWith('#included-mods')) {
@@ -250,12 +258,14 @@ function handleRouting() {
     if (viewIncluded) viewIncluded.style.display = 'block';
     if (viewMagic) viewMagic.style.display = 'none';
     if (viewDimensions) viewDimensions.style.display = 'none';
+    if (viewItems) viewItems.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.remove('active');
     if (navIncluded) navIncluded.classList.add('active');
     if (navMagic) navMagic.classList.remove('active');
     if (navDimensions) navDimensions.classList.remove('active');
+    if (navItems) navItems.classList.remove('active');
 
     renderIncludedModsGrid();
   } else if (hash.startsWith('#magic-schools')) {
@@ -264,12 +274,14 @@ function handleRouting() {
     if (viewIncluded) viewIncluded.style.display = 'none';
     if (viewMagic) viewMagic.style.display = 'block';
     if (viewDimensions) viewDimensions.style.display = 'none';
+    if (viewItems) viewItems.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.remove('active');
     if (navIncluded) navIncluded.classList.remove('active');
     if (navMagic) navMagic.classList.add('active');
     if (navDimensions) navDimensions.classList.remove('active');
+    if (navItems) navItems.classList.remove('active');
 
     renderMagicSchoolsGrid();
   } else if (hash.startsWith('#dimensions')) {
@@ -278,14 +290,32 @@ function handleRouting() {
     if (viewIncluded) viewIncluded.style.display = 'none';
     if (viewMagic) viewMagic.style.display = 'none';
     if (viewDimensions) viewDimensions.style.display = 'block';
+    if (viewItems) viewItems.style.display = 'none';
 
     if (navHome) navHome.classList.remove('active');
     if (navMobs) navMobs.classList.remove('active');
     if (navIncluded) navIncluded.classList.remove('active');
     if (navMagic) navMagic.classList.remove('active');
     if (navDimensions) navDimensions.classList.add('active');
+    if (navItems) navItems.classList.remove('active');
 
     renderDimensionsGrid();
+  } else if (hash.startsWith('#items')) {
+    if (viewHome) viewHome.style.display = 'none';
+    if (viewMobs) viewMobs.style.display = 'none';
+    if (viewIncluded) viewIncluded.style.display = 'none';
+    if (viewMagic) viewMagic.style.display = 'none';
+    if (viewDimensions) viewDimensions.style.display = 'none';
+    if (viewItems) viewItems.style.display = 'block';
+
+    if (navHome) navHome.classList.remove('active');
+    if (navMobs) navMobs.classList.remove('active');
+    if (navIncluded) navIncluded.classList.remove('active');
+    if (navMagic) navMagic.classList.remove('active');
+    if (navDimensions) navDimensions.classList.remove('active');
+    if (navItems) navItems.classList.add('active');
+
+    renderItemsGrid();
   } else {
     // Default to Home Dashboard
     if (viewHome) viewHome.style.display = 'block';
@@ -293,12 +323,14 @@ function handleRouting() {
     if (viewIncluded) viewIncluded.style.display = 'none';
     if (viewMagic) viewMagic.style.display = 'none';
     if (viewDimensions) viewDimensions.style.display = 'none';
+    if (viewItems) viewItems.style.display = 'none';
 
     if (navHome) navHome.classList.add('active');
     if (navMobs) navMobs.classList.remove('active');
     if (navIncluded) navIncluded.classList.remove('active');
     if (navMagic) navMagic.classList.remove('active');
     if (navDimensions) navDimensions.classList.remove('active');
+    if (navItems) navItems.classList.remove('active');
   }
 }
 
@@ -347,6 +379,7 @@ function updateUIElements() {
   if ($('#badge-included-mods')) $('#badge-included-mods').textContent = includedModsList.length || '20';
   if ($('#badge-magic-schools')) $('#badge-magic-schools').textContent = magicSchoolsList.length || '8';
   if ($('#badge-dimensions')) $('#badge-dimensions').textContent = dimensionsList.length || '8';
+  if ($('#badge-items')) $('#badge-items').textContent = itemsList.length || '3';
 
   // Update tile counters
   const bossCount = mobsDatabase.filter(m => m.type === 'boss').length;
@@ -583,6 +616,35 @@ function renderDimensionsGrid() {
       <div class="mod-card__footer">
         <span style="color: var(--accent-gold); font-weight: 600;">${dim.mod || 'Modded Realm'}</span>
         <span style="color: var(--text-dim); font-size: 0.78rem;">Dimension</span>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderItemsGrid() {
+  const container = $('#items-page-grid');
+  if (!container) return;
+
+  if (!itemsList || itemsList.length === 0) {
+    container.innerHTML = `
+      <div style="grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--text-muted); background: var(--bg-panel); border-radius: 8px; border: 1px dashed var(--border-dim);">
+        <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 4px;">No items documented yet</p>
+        <p style="font-size: 0.85rem;">Populate data/items.json to list gear mods.</p>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = itemsList.map(item => `
+    <div class="mod-card">
+      <div class="mod-card__header">
+        <div class="mod-card__icon">${item.emoji || '📦'}</div>
+        <h3 class="mod-card__title">${item.name}</h3>
+      </div>
+      <p class="mod-card__desc">${item.description || 'Equipment & weapons mod.'}</p>
+      <div class="mod-card__footer">
+        <span style="color: var(--accent-blue); font-weight: 600;">${item.type || 'Equipment'}</span>
+        <span style="color: var(--text-dim); font-size: 0.78rem;">${item.slug}</span>
       </div>
     </div>
   `).join('');

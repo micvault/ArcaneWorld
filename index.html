@@ -54,12 +54,12 @@
           <span>Magic Schools</span>
           <span class="sidebar-badge" id="badge-magic-schools">8</span>
         </a>
-        <a href="javascript:void(0)" class="sidebar-link disabled" id="nav-items" onclick="return false;">
+        <a href="#items" class="sidebar-link" id="nav-items">
           <span class="sidebar-link__icon">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
           </span>
           <span>Items & Gear</span>
-          <span class="sidebar-badge">0</span>
+          <span class="sidebar-badge" id="badge-items">3</span>
         </a>
         <a href="#dimensions" class="sidebar-link" id="nav-dimensions">
           <span class="sidebar-link__icon">
@@ -246,6 +246,21 @@
           </div>
           <div class="mods-grid" id="dimensions-page-grid">
             <!-- Populated dynamically via app.js from data/dimensions.json -->
+          </div>
+        </section>
+      </div>
+
+      <!-- VIEW 6: ITEMS & GEAR -->
+      <div id="view-items" class="wiki-view" style="display: none;">
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+              Items & Gear Mod Directory
+            </h2>
+          </div>
+          <div class="mods-grid" id="items-page-grid">
+            <!-- Populated dynamically via app.js from data/items.json -->
           </div>
         </section>
       </div>

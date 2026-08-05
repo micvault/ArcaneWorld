@@ -1,0 +1,26 @@
+[
+  {
+    "id": "simply-swords",
+    "name": "Simply Swords",
+    "slug": "simply-swords",
+    "emoji": "⚔️",
+    "type": "Weapon Mod",
+    "description": "Adds a vast collection of unique swords, spears, scythes, and glaives with special elemental effects and abilities."
+  },
+  {
+    "id": "simply-more",
+    "name": "Simply More",
+    "slug": "simply-more",
+    "emoji": "🛡️",
+    "type": "Gear & Equipment Mod",
+    "description": "Expands gear, shields, trinkets, and armor sets complementing the Simply weapons ecosystem."
+  },
+  {
+    "id": "simply-bows",
+    "name": "Simply Bows",
+    "slug": "simply-bows",
+    "emoji": "🏹",
+    "type": "Ranged Weapon Mod",
+    "description": "Adds tier-based longbows, crossbows, and elemental arrows with custom particle effects and trajectory physics."
+  }
+]
