@@ -49,6 +49,11 @@
           <span>Mobs & Bosses</span>
           <span class="sidebar-badge" id="badge-total-mobs">155</span>
         </a>
+        <a href="#magic-schools" class="sidebar-link" id="nav-magic-schools">
+          <span class="sidebar-link__icon">✨</span>
+          <span>Magic Schools</span>
+          <span class="sidebar-badge" id="badge-magic-schools">8</span>
+        </a>
         <a href="javascript:void(0)" class="sidebar-link disabled" id="nav-items" onclick="return false;">
           <span class="sidebar-link__icon">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
@@ -211,6 +216,21 @@
           </div>
           <div class="mods-grid" id="included-mods-page-grid">
             <!-- Populated dynamically via app.js from data/included-mods.json -->
+          </div>
+        </section>
+      </div>
+
+      <!-- VIEW 4: MAGIC SCHOOLS -->
+      <div id="view-magic-schools" class="wiki-view" style="display: none;">
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <span style="font-size: 1.2rem;">✨</span>
+              Schools of Magic & Spellcraft
+            </h2>
+          </div>
+          <div class="mods-grid" id="magic-schools-grid">
+            <!-- Populated dynamically via app.js from data/magic-schools.json -->
           </div>
         </section>
       </div>

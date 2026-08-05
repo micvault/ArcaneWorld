@@ -1,0 +1,74 @@
+[
+  {
+    "id": "fire",
+    "name": "Fire Magic",
+    "slug": "fire",
+    "emoji": "🔥",
+    "element": "Fire",
+    "description": "High offensive damage spells dealing burn over time, fireballs, and pyromancy explosions.",
+    "spellsCount": 0
+  },
+  {
+    "id": "ice",
+    "name": "Ice Magic",
+    "slug": "ice",
+    "emoji": "❄️",
+    "element": "Ice",
+    "description": "Crowd-control spells that freeze enemies, create ice barriers, and slow movement.",
+    "spellsCount": 0
+  },
+  {
+    "id": "lightning",
+    "name": "Lightning Magic",
+    "slug": "lightning",
+    "emoji": "⚡",
+    "element": "Lightning",
+    "description": "Rapid chain lighting, shock damage, and mobility spells.",
+    "spellsCount": 0
+  },
+  {
+    "id": "holy",
+    "name": "Holy Magic",
+    "slug": "holy",
+    "emoji": "✨",
+    "element": "Holy",
+    "description": "Healing, smiting undead creatures, and protective divine shields.",
+    "spellsCount": 0
+  },
+  {
+    "id": "blood",
+    "name": "Blood Magic",
+    "slug": "blood",
+    "emoji": "🩸",
+    "element": "Blood",
+    "description": "Sacrifice HP for immense lifesteal damage, blood needles, and dark curses.",
+    "spellsCount": 0
+  },
+  {
+    "id": "ender",
+    "name": "Ender Magic",
+    "slug": "ender",
+    "emoji": "🌀",
+    "element": "Ender",
+    "description": "Teleportation, rift creation, void blasts, and spatial manipulation.",
+    "spellsCount": 0
+  },
+  {
+    "id": "evocation",
+    "name": "Evocation Magic",
+    "slug": "evocation",
+    "emoji": "🪄",
+    "element": "Evocation",
+    "description": "Summoning fang attacks, magic missiles, spectral claws, and arcane force.",
+    "spellsCount": 0
+  },
+  {
+    "id": "eldritch",
+    "name": "Eldritch Magic",
+    "slug": "eldritch",
+    "emoji": "👁️",
+    "element": "Eldritch",
+    "description": "Forbidden ancient magic, sonic booms, black holes, and madness spells.",
+    "spellsCount": 0
+  }
+]
