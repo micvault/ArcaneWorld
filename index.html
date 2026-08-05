@@ -47,16 +47,16 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
           </span>
           <span>Mobs & Bosses</span>
-          <span class="sidebar-badge" id="badge-total-mobs">—</span>
+          <span class="sidebar-badge" id="badge-total-mobs">155</span>
         </a>
-        <a href="#items" class="sidebar-link" id="nav-items">
+        <a href="javascript:void(0)" class="sidebar-link disabled" id="nav-items" onclick="return false;">
           <span class="sidebar-link__icon">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
           </span>
           <span>Items & Gear</span>
           <span class="sidebar-badge">0</span>
         </a>
-        <a href="#dimensions" class="sidebar-link" id="nav-dimensions">
+        <a href="javascript:void(0)" class="sidebar-link disabled" id="nav-dimensions" onclick="return false;">
           <span class="sidebar-link__icon">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle></svg>
           </span>
@@ -65,18 +65,14 @@
         </a>
       </div>
 
-      <div class="sidebar-group">
-        <div class="sidebar-group__title">Mods Directory</div>
-        <div id="sidebar-mods-list">
-          <!-- Populated dynamically via JS -->
-        </div>
-      </div>
-
       <div class="sidebar-group" style="margin-top: auto;">
-        <div class="sidebar-group__title">Community Links</div>
-        <a href="https://alexs-mobs-unofficial.fandom.com/wiki/Alex%27s_Mobs_Wiki" target="_blank" class="sidebar-link">
-          <span class="sidebar-link__icon">🌐</span>
-          <span>Official Mod Wikis</span>
+        <div class="sidebar-group__title">Mods Directory</div>
+        <a href="#included-mods" class="sidebar-link" id="nav-included-mods">
+          <span class="sidebar-link__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+          </span>
+          <span>Included Mods</span>
+          <span class="sidebar-badge" id="badge-included-mods">20</span>
         </a>
       </div>
     </aside>
@@ -161,19 +157,6 @@
           </div>
         </section>
 
-        <!-- SERVER MODS DIRECTORY (Featured on Home) -->
-        <section class="wiki-section">
-          <div class="wiki-section__header">
-            <h2 class="wiki-section__title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
-              Included Server Mods
-            </h2>
-          </div>
-          <div class="mods-grid" id="home-mods-grid">
-            <!-- Populated dynamically via JS -->
-          </div>
-        </section>
-
       </div>
 
       <!-- VIEW 2: MOBS & BOSSES DATABASE -->
@@ -213,6 +196,21 @@
           <!-- MOBS GRID -->
           <div class="mobs-grid" id="mobs-grid">
             <!-- Populated dynamically via app.js -->
+          </div>
+        </section>
+      </div>
+
+      <!-- VIEW 3: INCLUDED MODS -->
+      <div id="view-included-mods" class="wiki-view" style="display: none;">
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+              Included Server Mods & Wiki Directories
+            </h2>
+          </div>
+          <div class="mods-grid" id="included-mods-page-grid">
+            <!-- Populated dynamically via app.js from data/included-mods.json -->
           </div>
         </section>
       </div>

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "alexs-mobs",
+    "name": "Alex's Mobs",
+    "slug": "alexs-mobs",
+    "icon": "https://cdn.modrinth.com/data/2cMuAZAp/fbe04602fb0fb336be05e7c40378156b49d50156_96.webp",
+    "emoji": "🦎",
+    "wikiUrl": "https://alexs-mobs-unofficial.fandom.com/wiki/Alex%27s_Mobs_Wiki",
+    "description": "Adds a wide variety of unique mobs with complex behaviors, drops, and interactions."
+  },
+  {
+    "id": "ice-and-fire",
+    "name": "Ice and Fire: Dragons",
+    "slug": "ice-and-fire",
+    "icon": "https://cdn.modrinth.com/data/VpmCsizY/be6e93e98c3676ffc9216a7eb18fa70d48098502_96.webp",
+    "emoji": "🐉",
+    "wikiUrl": "https://ice-and-fire-mod.fandom.com/wiki/Ice_and_Fire_Mod_Wiki",
+    "description": "Adds mythical creatures like dragons, sea serpents, hippogryphs, and more."
+  },
+  {
+    "id": "the-aether",
+    "name": "The Aether",
+    "slug": "the-aether",
+    "icon": "https://aether.wiki.gg/images/Logo_The_Aether.png?3ced56",
+    "emoji": "🪐",
+    "wikiUrl": "https://aether.wiki.gg/wiki/The_Aether",
+    "description": "A classic sky dimension mod with floating islands, dungeons, flying wildlife, hostile cloud creatures, and iconic boss encounters."
+  },
+  {
+    "id": "bossesrise",
+    "name": "Bosses'Rise",
+    "slug": "bossesrise",
+    "icon": "https://cdn.modrinth.com/data/q2bV1Tm1/41d0f94487ef4a65de01026a13cc0932a7daf56f_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "Bring Souls-like Bosses into your world."
+  },
+  {
+    "id": "the-bumblezone",
+    "name": "The Bumblezone",
+    "slug": "the-bumblezone",
+    "icon": "https://cdn.modrinth.com/data/38tpSycf/df51606c81b979611259890f4a9bb68e4c45aeb9.png",
+    "emoji": "🐝",
+    "wikiUrl": "",
+    "description": "An unBEElievable dimension full of bees that becomes REALLY angry if you take their honey!"
+  },
+  {
+    "id": "deep-aether",
+    "name": "Deep Aether",
+    "slug": "deep-aether",
+    "icon": "https://cdn.modrinth.com/data/gcHIih5B/4c6fe24090f1f247b0ae0fcbcd3f532329d4e9ea_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "Deep Aether is an addon for the original version of The Aether mod, adding features to venture deeper into the Aether dimension."
+  },
+  {
+    "id": "deeperdarker",
+    "name": "Deeper and Darker",
+    "slug": "deeperdarker",
+    "icon": "https://cdn.modrinth.com/data/fnAffV0n/be8023f374038c6bd8a52a0e5b2cbc4eb1a37746_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "Features more blocks, items, armors, and hidden mysteries to complement the Deep Dark biome."
+  },
+  {
+    "id": "eternal-nether",
+    "name": "Eternal Nether",
+    "slug": "eternal-nether",
+    "icon": "https://cdn.modrinth.com/data/W77Tj5wX/550269389bebe2feecf7e1b9b561c296d93e1ea0_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "New structures, mobs, and many Nether adventures await! A continuation of Bygone Nether."
+  },
+  {
+    "id": "friends-and-foes-forge",
+    "name": "Friends&Foes (Forge/NeoForge)",
+    "slug": "friends-and-foes-forge",
+    "icon": "https://cdn.modrinth.com/data/4I1yH043/7c7f3e587ff7e8609559c5d0eb1c8bf3e7bce8b7_96.webp",
+    "emoji": "👥",
+    "wikiUrl": "https://github.com/Faboslav/friends-and-foes/wiki/",
+    "description": "Adds outvoted and forgotten mobs from the mob vote, expanding on their original concepts."
+  },
+  {
+    "id": "goblin-traders",
+    "name": "Goblin Traders",
+    "slug": "goblin-traders",
+    "icon": "https://cdn.modrinth.com/data/tOERzKIn/c2bfd38c61eefefd6ed8aaebef02d45a90d8ed1a_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "Adds unique goblin traders that spawn underground or in the nether, offering rare trades."
+  },
+  {
+    "id": "illager-invasion",
+    "name": "Illager Invasion",
+    "slug": "illager-invasion",
+    "icon": "https://cdn.modrinth.com/data/vR5H6GgU/a30c5e7b399cf1639d67b7e5be26e107df6874eb_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "Expands the illager faction with new mobs, structures, and raids."
+  },
+  {
+    "id": "it-takes-a-pillage-continuation",
+    "name": "It Takes a Pillage Continuation",
+    "slug": "it-takes-a-pillage-continuation",
+    "icon": "https://cdn.modrinth.com/data/1W5gQ7d3/23cfd52a2ffed9f0f9c2d1b820a6a4d70df8ec54_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "Enhances pillager raids and outposts with new enemies and tactical encounters."
+  },
+  {
+    "id": "cataclysm",
+    "name": "L_Ender's Cataclysm",
+    "slug": "cataclysm",
+    "icon": "https://cdn.modrinth.com/data/V2n7bB3Z/74ec9c0e4cdd6c12ae69fa3aa97f0fb52cefb97f_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "Adds challenging endgame bosses, dungeons, and mythical weapons."
+  },
+  {
+    "id": "mowzies-mobs",
+    "name": "Mowzie's Mobs",
+    "slug": "mowzies-mobs",
+    "icon": "https://cdn.modrinth.com/data/fV94K8Wc/7d7a188ce0fbb2f808605ff83bf87687ec1fdf12_96.webp",
+    "emoji": "🦁",
+    "wikiUrl": "https://mowziesmobs.fandom.com/wiki/Mowzie%27s_Mobs_Wiki",
+    "description": "Adds powerful fantasy creatures with custom animations, unique AI, and boss fights."
+  },
+  {
+    "id": "mutantmonsters",
+    "name": "Mutant Monsters",
+    "slug": "mutantmonsters",
+    "icon": "https://cdn.modrinth.com/data/aCj6Wn78/6df4ea71bbfddddaa48fcf86c12bd84d284a1e94_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "Remakes iconic mutant mobs with formidable abilities and boss stats."
+  },
+  {
+    "id": "piglin-proliferation",
+    "name": "Piglin Proliferation",
+    "slug": "piglin-proliferation",
+    "icon": "https://cdn.modrinth.com/data/X5RerW5P/d7eb723ab9163273e8fa9fbbec16b5efbc40c0aa_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "Expands Piglin variants, structures, and Nether alchemy."
+  },
+  {
+    "id": "the-twilight-forest",
+    "name": "The Twilight Forest",
+    "slug": "the-twilight-forest",
+    "icon": "https://cdn.modrinth.com/data/u55a4Peb/4bbd996ea05cf2bfcd1bfad2f91df0ea18cbdd36_96.webp",
+    "emoji": "🌲",
+    "wikiUrl": "",
+    "description": "An enchanted realm full of majestic trees, dungeons, bosses, and unique treasures."
+  },
+  {
+    "id": "the-undergarden",
+    "name": "The Undergarden",
+    "slug": "the-undergarden",
+    "icon": "https://cdn.modrinth.com/data/y40kPzC0/d24ea2cf9b71e1ef6b2fa9f471dfc8eeed7e466b_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "A dark subterranean dimension located deep below bedrock."
+  },
+  {
+    "id": "variantsandventures",
+    "name": "Variants&Ventures",
+    "slug": "variantsandventures",
+    "icon": "https://cdn.modrinth.com/data/a712kG9z/ed2e5d90ee48bfa9a69ef7e69f06a096c4297ed1_96.webp",
+    "emoji": "🔮",
+    "wikiUrl": "",
+    "description": "Adds subtle biome-dependent mob variants and ambient wildlife."
+  },
+  {
+    "id": "irons-spells-n-spellbooks",
+    "name": "Iron's Spells 'n Spellbooks",
+    "slug": "irons-spells-n-spellbooks",
+    "icon": "https://cdn.modrinth.com/data/aKdw1e8r/3ddc7ec17c91e138a427fbf9d4ea8bc58b29c9ef_96.webp",
+    "emoji": "🪄",
+    "wikiUrl": "",
+    "description": "A classic RPG spellcasting mod with spell scrolls, weapons, armor, and boss encounters."
+  }
+]

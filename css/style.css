@@ -284,6 +284,13 @@ input, select {
   border-left: 3px solid var(--accent-purple);
 }
 
+.sidebar-link.disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  pointer-events: none;
+  user-select: none;
+}
+
 .sidebar-link__icon {
   display: flex;
   align-items: center;
@@ -426,7 +433,7 @@ input, select {
 
 .wiki-tile-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: var(--sp-md);
 }
 
