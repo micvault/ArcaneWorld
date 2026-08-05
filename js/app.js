@@ -1,5 +1,5 @@
 /**
- * Arcane World Wiki — Core JavaScript (Unified SPA & Gaming Wiki Engine)
+ * Arcane Universe 4.0 Wiki — Core JavaScript (Unified SPA & Gaming Wiki Engine)
  * Features: Bulletproof Promise.all parallel data loading, view router, Terraria-style sidebar navigation, live filtering, and modal popups.
  */
 
@@ -630,7 +630,7 @@ function renderIncludedModsGrid() {
           <div class="mod-card__icon">${mod.emoji || '📦'}</div>
           <h3 class="mod-card__title">${mod.name}</h3>
         </div>
-        <p class="mod-card__desc">${mod.description || 'Custom mod added to Arcane World.'}</p>
+        <p class="mod-card__desc">${mod.description || 'Custom mod added to Arcane Universe 4.0.'}</p>
         <div class="mod-card__footer">
           <div>${browseBtnHTML}</div>
           <div>${wikiBtnHTML}</div>
@@ -749,7 +749,7 @@ function renderGuidesGrid() {
       </div>
       <p class="mod-card__desc">${guide.description || 'Server guide and walkthrough.'}</p>
       <div class="mod-card__footer">
-        <span style="color: var(--accent-gold); font-weight: 600;">${guide.mod || 'Arcane World'}</span>
+        <span style="color: var(--accent-gold); font-weight: 600;">${guide.mod || 'Arcane Universe 4.0'}</span>
         <span class="btn-browse-mod">Read Guide →</span>
       </div>
     </div>
