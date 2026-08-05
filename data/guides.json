@@ -70,5 +70,13 @@
     "emoji": "⛏️",
     "mod": "FTB Ultimine",
     "description": "Mine entire veins of ores, chop down whole trees at once, and clear large stone areas efficiently."
+  },
+  {
+    "id": "skin-changer",
+    "name": "Skin Changer",
+    "slug": "skin-changer",
+    "emoji": "🎭",
+    "mod": "Custom Skins",
+    "description": "Change your character skin and custom capes in-game instantly using skin commands or skin selector."
   }
 ]
