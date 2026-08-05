@@ -177,7 +177,7 @@ async function loadAllDatabase() {
     const incData = await fetchJSON('data/included-mods.json') || await fetchJSON('./data/included-mods.json') || [];
     includedModsList = incData;
 
-    const magicData = await fetchJSON('data/magic-schools.json') || await fetchJSON('./data/magic-schools.json') || [];
+    const magicData = await fetchJSON('data/spellbooks.json') || await fetchJSON('./data/spellbooks.json') || await fetchJSON('data/magic-schools.json') || [];
     magicSchoolsList = magicData;
 
     const dimsData = await fetchJSON('data/dimensions.json') || await fetchJSON('./data/dimensions.json') || [];
@@ -216,10 +216,31 @@ async function loadAllDatabase() {
     });
 
     dataLoaded = true;
+
+    // Dynamic badge updaters
+    const badgeMobs = $('#badge-total-mobs');
+    if (badgeMobs) badgeMobs.textContent = mobsDatabase.length || 195;
+
+    const badgeMagic = $('#badge-magic-schools');
+    if (badgeMagic) badgeMagic.textContent = magicSchoolsList.length || 13;
+
+    const badgeDims = $('#badge-dimensions');
+    if (badgeDims) badgeDims.textContent = dimensionsList.length || 8;
+
+    const badgeItems = $('#badge-items');
+    if (badgeItems) badgeItems.textContent = itemsList.length || 3;
+
+    const badgeMods = $('#badge-included-mods');
+    if (badgeMods) badgeMods.textContent = includedModsList.length || 20;
+
+    const heroMobCount = $('#hero-mob-count');
+    if (heroMobCount) heroMobCount.textContent = mobsDatabase.length || 195;
+
+    const heroModCount = $('#hero-mod-count');
+    if (heroModCount) heroModCount.textContent = modsList.length || 20;
   } catch (err) {
     console.error("Failed to load databases:", err);
   } finally {
-    updateUIElements();
     handleRouting();
   }
 }
@@ -238,6 +259,7 @@ function handleRouting() {
   const viewItems = $('#view-items');
   const viewGuides = $('#view-guides');
   const viewFaqs = $('#view-faqs');
+  const viewDetail = $('#view-guide-detail');
 
   const navHome = $('#nav-home');
   const navMobs = $('#nav-mobs');
@@ -257,15 +279,10 @@ function handleRouting() {
     if (viewItems) viewItems.style.display = 'none';
     if (viewGuides) viewGuides.style.display = 'none';
     if (viewFaqs) viewFaqs.style.display = 'none';
+    if (viewDetail) viewDetail.style.display = 'none';
 
-    if (navHome) navHome.classList.remove('active');
+    document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
     if (navMobs) navMobs.classList.add('active');
-    if (navIncluded) navIncluded.classList.remove('active');
-    if (navMagic) navMagic.classList.remove('active');
-    if (navDimensions) navDimensions.classList.remove('active');
-    if (navItems) navItems.classList.remove('active');
-    if (navGuides) navGuides.classList.remove('active');
-    if (navFaqs) navFaqs.classList.remove('active');
 
     renderMobsGrid();
   } else if (hash.startsWith('#included-mods')) {
@@ -277,15 +294,10 @@ function handleRouting() {
     if (viewItems) viewItems.style.display = 'none';
     if (viewGuides) viewGuides.style.display = 'none';
     if (viewFaqs) viewFaqs.style.display = 'none';
+    if (viewDetail) viewDetail.style.display = 'none';
 
-    if (navHome) navHome.classList.remove('active');
-    if (navMobs) navMobs.classList.remove('active');
+    document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
     if (navIncluded) navIncluded.classList.add('active');
-    if (navMagic) navMagic.classList.remove('active');
-    if (navDimensions) navDimensions.classList.remove('active');
-    if (navItems) navItems.classList.remove('active');
-    if (navGuides) navGuides.classList.remove('active');
-    if (navFaqs) navFaqs.classList.remove('active');
 
     renderIncludedModsGrid();
   } else if (hash.startsWith('#magic-schools')) {
@@ -297,15 +309,10 @@ function handleRouting() {
     if (viewItems) viewItems.style.display = 'none';
     if (viewGuides) viewGuides.style.display = 'none';
     if (viewFaqs) viewFaqs.style.display = 'none';
+    if (viewDetail) viewDetail.style.display = 'none';
 
-    if (navHome) navHome.classList.remove('active');
-    if (navMobs) navMobs.classList.remove('active');
-    if (navIncluded) navIncluded.classList.remove('active');
+    document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
     if (navMagic) navMagic.classList.add('active');
-    if (navDimensions) navDimensions.classList.remove('active');
-    if (navItems) navItems.classList.remove('active');
-    if (navGuides) navGuides.classList.remove('active');
-    if (navFaqs) navFaqs.classList.remove('active');
 
     renderMagicSchoolsGrid();
   } else if (hash.startsWith('#dimensions')) {
@@ -317,15 +324,10 @@ function handleRouting() {
     if (viewItems) viewItems.style.display = 'none';
     if (viewGuides) viewGuides.style.display = 'none';
     if (viewFaqs) viewFaqs.style.display = 'none';
+    if (viewDetail) viewDetail.style.display = 'none';
 
-    if (navHome) navHome.classList.remove('active');
-    if (navMobs) navMobs.classList.remove('active');
-    if (navIncluded) navIncluded.classList.remove('active');
-    if (navMagic) navMagic.classList.remove('active');
+    document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
     if (navDimensions) navDimensions.classList.add('active');
-    if (navItems) navItems.classList.remove('active');
-    if (navGuides) navGuides.classList.remove('active');
-    if (navFaqs) navFaqs.classList.remove('active');
 
     renderDimensionsGrid();
   } else if (hash.startsWith('#items')) {
@@ -337,17 +339,48 @@ function handleRouting() {
     if (viewItems) viewItems.style.display = 'block';
     if (viewGuides) viewGuides.style.display = 'none';
     if (viewFaqs) viewFaqs.style.display = 'none';
+    if (viewDetail) viewDetail.style.display = 'none';
 
-    if (navHome) navHome.classList.remove('active');
-    if (navMobs) navMobs.classList.remove('active');
-    if (navIncluded) navIncluded.classList.remove('active');
-    if (navMagic) navMagic.classList.remove('active');
-    if (navDimensions) navDimensions.classList.remove('active');
+    document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
     if (navItems) navItems.classList.add('active');
-    if (navGuides) navGuides.classList.remove('active');
-    if (navFaqs) navFaqs.classList.remove('active');
 
     renderItemsGrid();
+  } else if (hash.startsWith('#guide-')) {
+    const slug = hash.replace('#guide-', '');
+    if (viewHome) viewHome.style.display = 'none';
+    if (viewMobs) viewMobs.style.display = 'none';
+    if (viewIncluded) viewIncluded.style.display = 'none';
+    if (viewMagic) viewMagic.style.display = 'none';
+    if (viewDimensions) viewDimensions.style.display = 'none';
+    if (viewItems) viewItems.style.display = 'none';
+    if (viewGuides) viewGuides.style.display = 'none';
+    if (viewFaqs) viewFaqs.style.display = 'none';
+    if (viewDetail) viewDetail.style.display = 'block';
+
+    document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
+    const guideNavLink = $('#nav-guide-' + slug);
+    if (guideNavLink) guideNavLink.classList.add('active');
+    else if (navGuides) navGuides.classList.add('active');
+
+    renderGuideDetailPage(slug);
+  } else if (hash.startsWith('#faq-')) {
+    const slug = hash.replace('#faq-', '');
+    if (viewHome) viewHome.style.display = 'none';
+    if (viewMobs) viewMobs.style.display = 'none';
+    if (viewIncluded) viewIncluded.style.display = 'none';
+    if (viewMagic) viewMagic.style.display = 'none';
+    if (viewDimensions) viewDimensions.style.display = 'none';
+    if (viewItems) viewItems.style.display = 'none';
+    if (viewGuides) viewGuides.style.display = 'none';
+    if (viewFaqs) viewFaqs.style.display = 'none';
+    if (viewDetail) viewDetail.style.display = 'block';
+
+    document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
+    const faqNavLink = $('#nav-faq-' + slug);
+    if (faqNavLink) faqNavLink.classList.add('active');
+    else if (navFaqs) navFaqs.classList.add('active');
+
+    renderFaqDetailPage(slug);
   } else if (hash.startsWith('#guides')) {
     if (viewHome) viewHome.style.display = 'none';
     if (viewMobs) viewMobs.style.display = 'none';
@@ -357,15 +390,10 @@ function handleRouting() {
     if (viewItems) viewItems.style.display = 'none';
     if (viewGuides) viewGuides.style.display = 'block';
     if (viewFaqs) viewFaqs.style.display = 'none';
+    if (viewDetail) viewDetail.style.display = 'none';
 
-    if (navHome) navHome.classList.remove('active');
-    if (navMobs) navMobs.classList.remove('active');
-    if (navIncluded) navIncluded.classList.remove('active');
-    if (navMagic) navMagic.classList.remove('active');
-    if (navDimensions) navDimensions.classList.remove('active');
-    if (navItems) navItems.classList.remove('active');
+    document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
     if (navGuides) navGuides.classList.add('active');
-    if (navFaqs) navFaqs.classList.remove('active');
 
     renderGuidesGrid();
   } else if (hash.startsWith('#faqs')) {
@@ -377,14 +405,9 @@ function handleRouting() {
     if (viewItems) viewItems.style.display = 'none';
     if (viewGuides) viewGuides.style.display = 'none';
     if (viewFaqs) viewFaqs.style.display = 'block';
+    if (viewDetail) viewDetail.style.display = 'none';
 
-    if (navHome) navHome.classList.remove('active');
-    if (navMobs) navMobs.classList.remove('active');
-    if (navIncluded) navIncluded.classList.remove('active');
-    if (navMagic) navMagic.classList.remove('active');
-    if (navDimensions) navDimensions.classList.remove('active');
-    if (navItems) navItems.classList.remove('active');
-    if (navGuides) navGuides.classList.remove('active');
+    document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
     if (navFaqs) navFaqs.classList.add('active');
 
     renderFaqsGrid();
@@ -398,15 +421,10 @@ function handleRouting() {
     if (viewItems) viewItems.style.display = 'none';
     if (viewGuides) viewGuides.style.display = 'none';
     if (viewFaqs) viewFaqs.style.display = 'none';
+    if (viewDetail) viewDetail.style.display = 'none';
 
+    document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
     if (navHome) navHome.classList.add('active');
-    if (navMobs) navMobs.classList.remove('active');
-    if (navIncluded) navIncluded.classList.remove('active');
-    if (navMagic) navMagic.classList.remove('active');
-    if (navDimensions) navDimensions.classList.remove('active');
-    if (navItems) navItems.classList.remove('active');
-    if (navGuides) navGuides.classList.remove('active');
-    if (navFaqs) navFaqs.classList.remove('active');
   }
 }
 
@@ -640,6 +658,95 @@ function renderIncludedModsGrid() {
   }).join('');
 }
 
+function getSchoolIconHTML(schoolName, emojiFallback = '📖') {
+  if (!schoolName) return emojiFallback;
+  const name = schoolName.toLowerCase();
+  
+  const iconMap = {
+    'blood': { icon: 'assets/schools/schools/blood_icon.png', emoji: '🩸' },
+    'eldritch': { icon: 'assets/schools/schools/eldritch_icon.png', emoji: '👁️' },
+    'ender': { icon: 'assets/schools/schools/ender_icon.png', emoji: '🔮' },
+    'evocation': { icon: 'assets/schools/schools/evocation_icon.png', emoji: '🎭' },
+    'fire': { icon: 'assets/schools/schools/fire_icon.png', emoji: '🔥' },
+    'holy': { icon: 'assets/schools/schools/holy_icon.png', emoji: '✨' },
+    'ice': { icon: 'assets/schools/schools/ice_icon.png', emoji: '❄️' },
+    'lightning': { icon: 'assets/schools/schools/lightning_icon.png', emoji: '⚡' },
+    'nature': { icon: 'assets/schools/schools/nature_icon.png', emoji: '🌿' },
+    'arcane': { emoji: '🪄' },
+    'abyssal': { emoji: '🌌' },
+    'technomancy': { emoji: '⚙️' }
+  };
+
+  const key = Object.keys(iconMap).find(k => name.includes(k));
+  const entry = key ? iconMap[key] : null;
+
+  if (entry && entry.icon) {
+    return `<img src="${entry.icon}" alt="${schoolName}" style="width: 16px; height: 16px; object-fit: contain; vertical-align: middle; image-rendering: pixelated;" />`;
+  }
+  
+  return entry ? entry.emoji : emojiFallback;
+}
+
+function openSchoolDetailModal(book) {
+  if (!book) return;
+  
+  const rawStats = book.whenEquipped || book.bonuses || [];
+  const bonusesList = Array.isArray(rawStats) && rawStats.length > 0
+    ? rawStats.map(stat => `<li style="font-size: 0.88rem; color: var(--text-main); font-weight: 600; margin-bottom: 2px;">• ${stat}</li>`).join('')
+    : (typeof rawStats === 'string' && rawStats ? `<li style="font-size: 0.88rem; color: var(--text-main); font-weight: 600;">• ${rawStats}</li>` : '');
+
+  const iconHTML = book.image 
+    ? `<img src="${book.image}" alt="${book.name}" style="width: 32px; height: 32px; object-fit: contain;" />`
+    : `<span style="font-size: 1.5rem;">${book.emoji || '📖'}</span>`;
+
+  const schoolIconHTML = getSchoolIconHTML(book.school, book.emoji);
+
+  const schoolSubheaderHTML = (book.school && book.school !== 'Arcane')
+    ? `<span style="display: inline-flex; align-items: center; gap: 4px; color: var(--text-main);">${schoolIconHTML} ${book.school}</span> | `
+    : '';
+
+  const contentHTML = `
+    <div class="modal__header">
+      <div class="modal__icon-frame">
+        ${iconHTML}
+      </div>
+      <div>
+        <h2 class="modal__title">${book.name}</h2>
+        <div style="display: flex; align-items: center; gap: 6px; font-size: 0.85rem; color: var(--accent-gold); margin-top: 4px; font-weight: 600;">
+          ${schoolSubheaderHTML}Source: <span style="color: var(--accent-purple);">${book.mod || 'Iron\'s Spells \'n Spellbooks'}</span>
+        </div>
+      </div>
+    </div>
+    <div class="modal__body">
+      ${bonusesList ? `
+        <div style="margin-bottom: 16px;">
+          <div class="modal__stat-label" style="margin-bottom: 6px; color: var(--accent-gold);">⚡ When Equipped</div>
+          <ul style="list-style: none; padding: 0; margin: 0; background: var(--bg-input); padding: 10px 14px; border-radius: 6px; border: 1px solid var(--border-dim);">
+            ${bonusesList}
+          </ul>
+        </div>
+      ` : ''}
+
+      ${book.obtain ? `
+        <div style="margin-bottom: 16px;">
+          <div class="modal__stat-label" style="margin-bottom: 6px;">🗝️ How to Obtain</div>
+          <p style="font-size: 0.88rem; color: var(--text-muted); background: var(--bg-input); padding: 12px 14px; border-radius: 6px; border: 1px solid var(--border-dim); margin: 0; line-height: 1.5;">
+            ${book.obtain}
+          </p>
+        </div>
+      ` : ''}
+
+      <div>
+        <div class="modal__stat-label" style="margin-bottom: 6px;">📜 Inscribed Spells</div>
+        <div style="background: rgba(59, 130, 246, 0.08); border: 1px solid rgba(59, 130, 246, 0.25); border-radius: 6px; padding: 10px 14px; display: inline-flex; align-items: center; gap: 8px; font-size: 0.88rem; color: var(--accent-blue); font-weight: 600;">
+          🔍 View in REI
+        </div>
+      </div>
+    </div>
+  `;
+  openModal(contentHTML);
+}
+
 function renderMagicSchoolsGrid() {
   const container = $('#magic-schools-grid');
   if (!container) return;
@@ -647,26 +754,52 @@ function renderMagicSchoolsGrid() {
   if (!magicSchoolsList || magicSchoolsList.length === 0) {
     container.innerHTML = `
       <div style="grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--text-muted); background: var(--bg-panel); border-radius: 8px; border: 1px dashed var(--border-dim);">
-        <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 4px;">No magic schools documented yet</p>
-        <p style="font-size: 0.85rem;">Populate data/magic-schools.json to list spell schools.</p>
+        <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 4px;">No spellbooks documented yet</p>
+        <p style="font-size: 0.85rem;">Populate data/spellbooks.json to list spellbook tomes.</p>
       </div>
     `;
     return;
   }
 
-  container.innerHTML = magicSchoolsList.map(school => `
-    <div class="mod-card">
-      <div class="mod-card__header">
-        <div class="mod-card__icon">${school.emoji || '✨'}</div>
-        <h3 class="mod-card__title">${school.name}</h3>
+  container.innerHTML = magicSchoolsList.map(book => {
+    const iconHTML = book.image 
+      ? `<img src="${book.image}" alt="${book.name}" style="width: 32px; height: 32px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));" />`
+      : `<span style="font-size: 1.5rem;">${book.emoji || '📖'}</span>`;
+
+    const schoolIconHTML = getSchoolIconHTML(book.school, book.emoji);
+    const cardSchoolSubheaderHTML = (book.school && book.school !== 'Arcane')
+      ? `<div style="display: inline-flex; align-items: center; gap: 5px; font-size: 0.78rem; color: var(--accent-purple); font-weight: 600; margin-top: 2px;">${schoolIconHTML} <span>${book.school}</span></div>`
+      : '';
+
+    const rawStats = book.whenEquipped || book.bonuses || [];
+    const statsPills = Array.isArray(rawStats) && rawStats.length > 0
+      ? rawStats.map(stat => `<span style="font-size: 0.74rem; font-weight: 600; color: var(--accent-gold); background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.25); padding: 2px 7px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;">⚡ ${stat}</span>`).join('')
+      : '';
+
+    const obtainText = (book.obtain && book.obtain !== 'Unknown') ? book.obtain : '';
+
+    return `
+      <div class="mod-card" style="cursor: pointer;" onclick="openSchoolDetailModal(magicSchoolsList.find(b => b.id === '${book.id}'));">
+        <div class="mod-card__header">
+          <div class="mod-card__icon">${iconHTML}</div>
+          <div>
+            <h3 class="mod-card__title">${book.name}</h3>
+            ${cardSchoolSubheaderHTML}
+          </div>
+        </div>
+        ${obtainText ? `<p class="mod-card__desc" style="margin-bottom: 10px;">${obtainText}</p>` : ''}
+        ${statsPills ? `
+          <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px;">
+            ${statsPills}
+          </div>
+        ` : ''}
+        <div class="mod-card__footer" style="margin-top: 12px;">
+          <span style="color: var(--accent-gold); font-weight: 600;">${book.mod || 'Iron\'s Spells \'n Spellbooks'}</span>
+          <span class="btn-browse-mod">View Details →</span>
+        </div>
       </div>
-      <p class="mod-card__desc">${school.description || 'School of magical arts.'}</p>
-      <div class="mod-card__footer">
-        <span style="color: var(--accent-purple); font-weight: 600;">${school.element || 'Arcane'} Magic</span>
-        <span style="color: var(--text-dim); font-size: 0.78rem;">${school.spellsCount || 0} Spells</span>
-      </div>
-    </div>
-  `).join('');
+    `;
+  }).join('');
 }
 
 function renderDimensionsGrid() {
@@ -727,6 +860,82 @@ function renderItemsGrid() {
   `).join('');
 }
 
+function openGuideModal(guide) {
+  if (!guide) return;
+  const contentHTML = `
+    <div class="modal__header">
+      <div class="modal__icon-frame">${guide.emoji || '📖'}</div>
+      <div>
+        <h2 class="modal__title">${guide.name}</h2>
+        <div style="font-size: 0.85rem; color: var(--accent-gold); margin-top: 4px; font-weight: 600;">
+          Mod / Topic: ${guide.mod || 'Arcane Universe 4.0'}
+        </div>
+      </div>
+    </div>
+    <div class="modal__body">
+      <div style="background: rgba(147, 83, 211, 0.12); border: 1px solid rgba(147, 83, 211, 0.35); border-radius: 6px; padding: 12px 14px; margin-bottom: 16px;">
+        <span style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--accent-purple); letter-spacing: 0.05em; display: block; margin-bottom: 4px;">📌 Dedicated Guide Summary</span>
+        <p style="font-size: 0.85rem; color: var(--text-main); margin: 0; line-height: 1.5;">
+          ${guide.description}
+        </p>
+      </div>
+
+      <div style="margin-top: 16px;">
+        <div class="modal__stat-label">📖 Overview & Walkthrough</div>
+        <p style="font-size: 0.9rem; color: var(--text-muted); background: var(--bg-input); padding: 14px; border-radius: 6px; border: 1px solid var(--border-dim); line-height: 1.6;">
+          ${guide.content || 'Detailed step-by-step documentation for ' + guide.name + ' is currently being documented. Interactive crafting recipes, maps, and progression tips will be added in upcoming updates.'}
+        </p>
+      </div>
+
+      <div style="background: rgba(234, 179, 8, 0.08); border: 1px solid rgba(234, 179, 8, 0.25); border-radius: 6px; padding: 12px; margin-top: 16px; display: flex; align-items: center; gap: 10px;">
+        <span style="font-size: 1.2rem;">ℹ️</span>
+        <div style="font-size: 0.82rem; color: var(--accent-gold); line-height: 1.4;">
+          <strong>Placeholder Notice:</strong> Dedicated topic guide for <strong>${guide.name}</strong> is under active development for Arcane Universe 4.0.
+        </div>
+      </div>
+    </div>
+  `;
+  openModal(contentHTML);
+}
+
+function openFaqModal(faq) {
+  if (!faq) return;
+  const contentHTML = `
+    <div class="modal__header">
+      <div class="modal__icon-frame">${faq.emoji || '❓'}</div>
+      <div>
+        <h2 class="modal__title">${faq.name}</h2>
+        <div style="font-size: 0.85rem; color: var(--accent-purple); margin-top: 4px; font-weight: 600;">
+          Category: ${faq.category || 'FAQ'}
+        </div>
+      </div>
+    </div>
+    <div class="modal__body">
+      <div style="background: rgba(147, 83, 211, 0.12); border: 1px solid rgba(147, 83, 211, 0.35); border-radius: 6px; padding: 12px 14px; margin-bottom: 16px;">
+        <span style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--accent-purple); letter-spacing: 0.05em; display: block; margin-bottom: 4px;">❓ Question Overview</span>
+        <p style="font-size: 0.85rem; color: var(--text-main); margin: 0; line-height: 1.5;">
+          ${faq.description}
+        </p>
+      </div>
+
+      <div style="margin-top: 16px;">
+        <div class="modal__stat-label">📥 Answer & Steps</div>
+        <p style="font-size: 0.9rem; color: var(--text-muted); background: var(--bg-input); padding: 14px; border-radius: 6px; border: 1px solid var(--border-dim); line-height: 1.6;">
+          ${faq.answer || 'To install or update Arcane Universe 4.0, download the official modpack .zip file. Open your launcher (Prism Launcher, Modrinth App, or CurseForge), click "Import Instance", select the file, and launch using Java 21.'}
+        </p>
+      </div>
+
+      <div style="background: rgba(59, 130, 246, 0.08); border: 1px solid rgba(59, 130, 246, 0.25); border-radius: 6px; padding: 12px; margin-top: 16px; display: flex; align-items: center; gap: 10px;">
+        <span style="font-size: 1.2rem;">💡</span>
+        <div style="font-size: 0.82rem; color: var(--accent-cyan); line-height: 1.4;">
+          <strong>FAQ Notice:</strong> Dedicated answer page for <strong>${faq.name}</strong>.
+        </div>
+      </div>
+    </div>
+  `;
+  openModal(contentHTML);
+}
+
 function renderGuidesGrid() {
   const container = $('#guides-page-grid');
   if (!container) return;
@@ -742,7 +951,7 @@ function renderGuidesGrid() {
   }
 
   container.innerHTML = guidesList.map(guide => `
-    <div class="mod-card">
+    <div class="mod-card" style="cursor: pointer;" onclick="location.hash='#guide-${guide.slug}';">
       <div class="mod-card__header">
         <div class="mod-card__icon">${guide.emoji || '📖'}</div>
         <h3 class="mod-card__title">${guide.name}</h3>
@@ -771,7 +980,7 @@ function renderFaqsGrid() {
   }
 
   container.innerHTML = faqsList.map(faq => `
-    <div class="mod-card">
+    <div class="mod-card" style="cursor: pointer;" onclick="location.hash='#faq-${faq.slug}';">
       <div class="mod-card__header">
         <div class="mod-card__icon">${faq.emoji || '❓'}</div>
         <h3 class="mod-card__title">${faq.name}</h3>

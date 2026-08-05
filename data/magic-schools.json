@@ -1,74 +1,287 @@
 [
   {
-    "id": "fire",
-    "name": "Fire Magic",
-    "slug": "fire",
+    "id": "flimsy-journal",
+    "name": "Flimsy Journal",
+    "slug": "flimsy-journal",
+    "emoji": "📘",
+    "image": "assets/schools/sb_irons/copper_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "5 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "ironbound-tome",
+    "name": "Ironbound Tome",
+    "slug": "ironbound-tome",
+    "emoji": "📘",
+    "image": "assets/schools/sb_irons/iron_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "6 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "apprentices-spell-book",
+    "name": "Apprentice's Spell Book",
+    "slug": "apprentices-spell-book",
+    "emoji": "📘",
+    "image": "assets/schools/sb_irons/gold_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+50 Max Mana",
+      "+15% Cast Time Reduction",
+      "8 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "enchanted-spell-book",
+    "name": "Enchanted Spell Book",
+    "slug": "enchanted-spell-book",
+    "emoji": "📘",
+    "image": "assets/schools/sb_irons/diamond_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+100 Max Mana",
+      "10 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "ancient-codex",
+    "name": "Ancient Codex",
+    "slug": "ancient-codex",
+    "school": "Ender",
+    "emoji": "🟣",
+    "image": "assets/schools/sb_irons/netherite_spell_book_2.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+20% Cooldown Reduction",
+      "12 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "dragonskin-spell-book",
+    "name": "Dragonskin Spell Book",
+    "slug": "dragonskin-spell-book",
+    "emoji": "🐉",
+    "image": "assets/schools/sb_irons/dragonskin_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+10% Ender Spell Power",
+      "12 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "blaze-instruction-manual",
+    "name": "Blaze Instruction Manual",
+    "slug": "blaze-instruction-manual",
+    "school": "Fire",
     "emoji": "🔥",
-    "element": "Fire",
-    "description": "High offensive damage spells dealing burn over time, fireballs, and pyromancy explosions.",
-    "spellsCount": 0
+    "image": "assets/schools/sb_irons/blaze_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+10% Fire Spell Power",
+      "10 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
   },
   {
-    "id": "ice",
-    "name": "Ice Magic",
-    "slug": "ice",
+    "id": "frostbranded-book",
+    "name": "Frostbranded Book",
+    "slug": "frostbranded-book",
+    "school": "Ice",
     "emoji": "❄️",
-    "element": "Ice",
-    "description": "Crowd-control spells that freeze enemies, create ice barriers, and slow movement.",
-    "spellsCount": 0
+    "image": "assets/schools/sb_irons/ice_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+10% Ice Spell Power",
+      "12 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
   },
   {
-    "id": "lightning",
-    "name": "Lightning Magic",
-    "slug": "lightning",
-    "emoji": "⚡",
-    "element": "Lightning",
-    "description": "Rapid chain lighting, shock damage, and mobility spells.",
-    "spellsCount": 0
-  },
-  {
-    "id": "holy",
-    "name": "Holy Magic",
-    "slug": "holy",
+    "id": "villager-bible",
+    "name": "Villager Bible",
+    "slug": "villager-bible",
+    "school": "Holy",
     "emoji": "✨",
-    "element": "Holy",
-    "description": "Healing, smiting undead creatures, and protective divine shields.",
-    "spellsCount": 0
+    "image": "assets/schools/sb_irons/villager_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+10% Cast Time Reduction",
+      "+10% Holy Spell Power",
+      "10 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
   },
   {
-    "id": "blood",
-    "name": "Blood Magic",
-    "slug": "blood",
-    "emoji": "🩸",
-    "element": "Blood",
-    "description": "Sacrifice HP for immense lifesteal damage, blood needles, and dark curses.",
-    "spellsCount": 0
+    "id": "druidic-tome",
+    "name": "Druidic Tome",
+    "slug": "druidic-tome",
+    "school": "Nature",
+    "emoji": "🌿",
+    "image": "assets/schools/sb_irons/druidic_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+10% Nature Spell Power",
+      "+200 Max Mana",
+      "10 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
   },
   {
-    "id": "ender",
-    "name": "Ender Magic",
-    "slug": "ender",
-    "emoji": "🌀",
-    "element": "Ender",
-    "description": "Teleportation, rift creation, void blasts, and spatial manipulation.",
-    "spellsCount": 0
+    "id": "grimoire-of-evokation",
+    "name": "Grimoire of Evokation",
+    "slug": "grimoire-of-evokation",
+    "school": "Evocation",
+    "emoji": "🎭",
+    "image": "assets/schools/sb_irons/evoker_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+10% Evocation Spell Power",
+      "Unique Spell Book",
+      "10 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
   },
   {
-    "id": "evocation",
-    "name": "Evocation Magic",
-    "slug": "evocation",
-    "emoji": "🪄",
-    "element": "Evocation",
-    "description": "Summoning fang attacks, magic missiles, spectral claws, and arcane force.",
-    "spellsCount": 0
-  },
-  {
-    "id": "eldritch",
-    "name": "Eldritch Magic",
-    "slug": "eldritch",
+    "id": "rotten-spell-book",
+    "name": "Rotten Spell Book",
+    "slug": "rotten-spell-book",
+    "school": "Eldritch",
     "emoji": "👁️",
-    "element": "Eldritch",
-    "description": "Forbidden ancient magic, sonic booms, black holes, and madness spells.",
-    "spellsCount": 0
+    "image": "assets/schools/sb_irons/rotten_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+10% Eldritch Spell Power",
+      "10 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "vampiric-spell-book",
+    "name": "Vampiric Spell Book",
+    "slug": "vampiric-spell-book",
+    "school": "Blood",
+    "emoji": "🩸",
+    "image": "assets/schools/sb_irons/cursed_doll_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+10% Blood Spell Power",
+      "+10% Spell Resistance",
+      "10 Spell Slots",
+      "+1 Level to Blood Slash, Blood Step"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "necronomicon",
+    "name": "Necronomicon",
+    "slug": "necronomicon",
+    "school": "Blood",
+    "emoji": "☠️",
+    "image": "assets/schools/sb_irons/necronomicon_spell_book.png",
+    "mod": "Iron's Spells 'n Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "Unique Spell Book",
+      "10 Spell Slots",
+      "+2 Levels to Raise Dead"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "book-o-rlyeh",
+    "name": "Book o' R'lyeh",
+    "slug": "book-o-rlyeh",
+    "school": "Abyssal",
+    "emoji": "🌌",
+    "image": "assets/schools/sb_catalysm/abyss_spell_book.png",
+    "mod": "Cataclysm: Spellbooks",
+    "whenEquipped": [
+      "+400 Max Mana",
+      "+15% Abyssal Spell Power",
+      "-5% Cast Time",
+      "14 Spell Slots"
+    ],
+    "obtain": "Transform an Iron's Spellbooks: Ruined Book using the Cataclysm Amethyst Bless recipe.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "codex-of-malice",
+    "name": "Codex of Malice",
+    "slug": "codex-of-malice",
+    "school": "Ice",
+    "emoji": "❄️",
+    "image": "assets/schools/sb_catalysm/ignis_spell_book.png",
+    "mod": "Cataclysm: Spellbooks",
+    "whenEquipped": [
+      "+300 Max Mana",
+      "+20% Ice Spell Power",
+      "12 Spell Slots"
+    ],
+    "obtain": "Acquired from Cataclysm boss encounters.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "disco-driver",
+    "name": "Disco Driver",
+    "slug": "disco-driver",
+    "school": "Technomancy",
+    "emoji": "⚙️",
+    "image": "assets/schools/sb_catalysm/disc_driver_gui.png",
+    "mod": "Cataclysm: Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+10% Technomancy Spell Power",
+      "10 Spell Slots"
+    ],
+    "obtain": "Discovered in Ancient Factory technological constructs and Harbinger loot.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "desert-spellbook",
+    "name": "Desert Spellbook",
+    "slug": "desert-spellbook",
+    "school": "Nature / Holy",
+    "emoji": "🏜️",
+    "image": "assets/schools/sb_catalysm/desert_spell_book.png",
+    "mod": "Cataclysm: Spellbooks",
+    "whenEquipped": [
+      "+300 Max Mana",
+      "+30% Nature Spell Power",
+      "+20% Holy Spell Power",
+      "12 Spell Slots"
+    ],
+    "obtain": "Discovered in Ancient Pyramid tombs and desert shrines.",
+    "inscribedSpells": "View in REI"
   }
 ]

@@ -49,10 +49,10 @@
         </a>
         <a href="#magic-schools" class="sidebar-link" id="nav-magic-schools">
           <span class="sidebar-link__icon">
-            <img src="assets/icons-nav/magic.png" alt="Magic" class="nav-icon-img" />
+            <img src="assets/icons-nav/magic.png" alt="Spellbooks" class="nav-icon-img" />
           </span>
-          <span>Magic Schools</span>
-          <span class="sidebar-badge" id="badge-magic-schools">8</span>
+          <span>Spellbooks</span>
+          <span class="sidebar-badge" id="badge-magic-schools">18</span>
         </a>
         <a href="#items" class="sidebar-link" id="nav-items">
           <span class="sidebar-link__icon">
@@ -72,61 +72,61 @@
 
       <div class="sidebar-group">
         <div class="sidebar-group__title">Guides</div>
-        <a href="#guides" class="sidebar-link" id="nav-guides">
+        <a href="#guide-spellbook-guide" class="sidebar-link" id="nav-guide-spellbook-guide">
           <span class="sidebar-link__icon">
             <img src="assets/icons-nav/spellbook.png" alt="Spellbook" class="nav-icon-img" />
           </span>
           <span>Spellbook Guide</span>
         </a>
-        <a href="#guides" class="sidebar-link">
+        <a href="#guide-taming-dragon" class="sidebar-link" id="nav-guide-taming-dragon">
           <span class="sidebar-link__icon">
             <img src="assets/icons-nav/tame-dragon.webp" alt="Dragon Taming" class="nav-icon-img" />
           </span>
           <span>Taming a Dragon</span>
         </a>
-        <a href="#guides" class="sidebar-link">
+        <a href="#guide-collecting-hats" class="sidebar-link" id="nav-guide-collecting-hats">
           <span class="sidebar-link__icon">
             <img src="assets/icons-nav/collect-hats.png" alt="Hats" class="nav-icon-img" />
           </span>
           <span>Collecting Hats</span>
         </a>
-        <a href="#guides" class="sidebar-link">
+        <a href="#guide-trading-mechanics" class="sidebar-link" id="nav-guide-trading-mechanics">
           <span class="sidebar-link__icon">
-            <img src="assets/icons-nav/goblin-traders.webp" alt="Goblin Traders" class="nav-icon-img" />
+            <img src="assets/icons-nav/goblin-traders.webp" alt="Trading Mechanics" class="nav-icon-img" />
           </span>
-          <span>Goblin Traders</span>
+          <span>Trading Mechanics</span>
         </a>
-        <a href="#guides" class="sidebar-link">
+        <a href="#guide-claiming-chunks" class="sidebar-link" id="nav-guide-claiming-chunks">
           <span class="sidebar-link__icon">
             <img src="assets/icons-nav/claim-chunk.webp" alt="Claim Chunks" class="nav-icon-img" />
           </span>
           <span>Claiming Chunks</span>
         </a>
-        <a href="#guides" class="sidebar-link">
+        <a href="#guide-storage-mechanics" class="sidebar-link" id="nav-guide-storage-mechanics">
           <span class="sidebar-link__icon">
-            <img src="assets/icons-nav/backpacks.png" alt="Backpacks" class="nav-icon-img" />
+            <img src="assets/icons-nav/backpacks.png" alt="Storage Mechanics" class="nav-icon-img" />
           </span>
-          <span>Upgraded Backpacks</span>
+          <span>Storage Mechanics</span>
         </a>
-        <a href="#guides" class="sidebar-link">
+        <a href="#guide-finding-structures" class="sidebar-link" id="nav-guide-finding-structures">
           <span class="sidebar-link__icon">
-            <img src="assets/icons-nav/compass-loc.webp" alt="Compass" class="nav-icon-img" />
+            <img src="assets/icons-nav/compass-loc.webp" alt="Finding Structures" class="nav-icon-img" />
           </span>
-          <span>Compass (Locations)</span>
+          <span>Finding Structures</span>
         </a>
-        <a href="#guides" class="sidebar-link">
+        <a href="#guide-xp-tome" class="sidebar-link" id="nav-guide-xp-tome">
           <span class="sidebar-link__icon">
             <img src="assets/icons-nav/xp-saved.webp" alt="XP Tome" class="nav-icon-img" />
           </span>
           <span>XP Tome</span>
         </a>
-        <a href="#guides" class="sidebar-link">
+        <a href="#guide-vein-mining" class="sidebar-link" id="nav-guide-vein-mining">
           <span class="sidebar-link__icon">
             <img src="assets/icons-nav/veinminingenchant.webp" alt="Vein Mining" class="nav-icon-img" />
           </span>
           <span>Vein Mining</span>
         </a>
-        <a href="#guides" class="sidebar-link">
+        <a href="#guide-skin-changer" class="sidebar-link" id="nav-guide-skin-changer">
           <span class="sidebar-link__icon">
             <img src="assets/icons-nav/skinchanger.png" alt="Skin Changer" class="nav-icon-img" />
           </span>
@@ -136,11 +136,11 @@
 
       <div class="sidebar-group">
         <div class="sidebar-group__title">FAQs</div>
-        <a href="#faqs" class="sidebar-link" id="nav-faqs">
+        <a href="#faq-install-modpack" class="sidebar-link" id="nav-faq-install-modpack">
           <span class="sidebar-link__icon">📥</span>
           <span>How to install modpack</span>
         </a>
-        <a href="#faqs" class="sidebar-link">
+        <a href="#faq-update-modpack" class="sidebar-link" id="nav-faq-update-modpack">
           <span class="sidebar-link__icon">🔄</span>
           <span>How to update modpack</span>
         </a>
@@ -300,10 +300,13 @@
       <div id="view-magic-schools" class="wiki-view" style="display: none;">
         <section class="wiki-section">
           <div class="wiki-section__header">
-            <h2 class="wiki-section__title">
-              <span style="font-size: 1.2rem;">✨</span>
-              Schools of Magic & Spellcraft
+            <h2 class="wiki-section__title" style="display: flex; align-items: center; gap: 8px;">
+              <img src="assets/schools/sb_irons/unchained_book.png" alt="Spellbooks" style="width: 24px; height: 24px; object-fit: contain; image-rendering: pixelated;" />
+              Spellbooks & Tome Directory
             </h2>
+            <div style="font-size: 0.82rem; font-weight: 600; color: var(--accent-blue); background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.25); padding: 4px 12px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px;">
+              🔍 Check REI in-game to check how to obtain spellbooks
+            </div>
           </div>
           <div class="mods-grid" id="magic-schools-grid">
             <!-- Populated dynamically via app.js from data/magic-schools.json -->
@@ -369,6 +372,13 @@
             <!-- Populated dynamically via app.js from data/faqs.json -->
           </div>
         </section>
+      </div>
+
+      <!-- VIEW 9: DEDICATED GUIDE / FAQ PAGE -->
+      <div id="view-guide-detail" class="wiki-view" style="display: none;">
+        <div id="guide-detail-container">
+          <!-- Populated dynamically via app.js -->
+        </div>
       </div>
 
     </main>

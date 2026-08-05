@@ -5,7 +5,8 @@
     "slug": "spellbook-guide",
     "emoji": "📖",
     "mod": "Iron's Spells 'n Spellbooks",
-    "description": "Learn how to obtain, craft, upgrade, and socket spell scrolls into your Spellbooks."
+    "description": "Learn how to obtain, craft, upgrade, and socket spell scrolls into your Spellbooks.",
+    "content": "Learn the fundamentals of spellcasting in Arcane Universe 4.0. Craft your first Spellbook at an Inscription Table, collect Spell Scrolls from ancient dungeons, and bind powerful elemental spells to your hotbar."
   },
   {
     "id": "taming-dragon",
@@ -13,7 +14,8 @@
     "slug": "taming-dragon",
     "emoji": "🐉",
     "mod": "Ice and Fire",
-    "description": "How to find dragon nests, hatch dragon eggs, feed baby dragons, and fly with adult Fire, Ice, or Lightning Dragons."
+    "description": "How to find dragon nests, hatch dragon eggs, feed baby dragons, and fly with adult Fire, Ice, or Lightning Dragons.",
+    "content": "Discover Underground Dragon Lairs (Tier 4 & 5). Defeat female dragons to claim Dragon Eggs, hatch them on fire/ice blocks, feed baby dragons with Dragon Meal, and equip a Dragon Horn and Saddle to conquer the skies."
   },
   {
     "id": "collecting-hats",
@@ -21,47 +23,53 @@
     "slug": "collecting-hats",
     "emoji": "🎩",
     "mod": "Simple Hats",
-    "description": "Discover cosmetic hats, hat bags, lucky drops, and how to wear your favorite headwear."
+    "description": "Discover cosmetic hats, hat bags, lucky drops, and how to wear your favorite headwear.",
+    "content": "Collect over 200+ unique cosmetic hats scattered throughout chest loot and mob drops. Craft Hat Bags, place hats on display stands, or equip them in your cosmetic hat accessory slot."
   },
   {
-    "id": "goblin-traders",
-    "name": "Goblin Traders (Unique Items)",
-    "slug": "goblin-traders",
+    "id": "trading-mechanics",
+    "name": "Trading Mechanics",
+    "slug": "trading-mechanics",
     "emoji": "👺",
-    "mod": "Goblin Traders",
-    "description": "Find underground Goblin & Vein Traders selling over-enchanted weapons, rare potions, and exclusive materials."
+    "mod": "Goblin Traders & Custom Villagers",
+    "description": "Find underground Goblin & Vein Traders selling over-enchanted weapons, rare potions, and exclusive materials.",
+    "content": "Explore deep caves and the Nether to locate Goblin Traders. Feed them Apples or Gold Ingots to unlock over-enchanted gear (Sharpness VI+, Fortune IV+), rare books, and unique alchemical reagents."
   },
   {
     "id": "claiming-chunks",
-    "name": "Claiming Chunks (Territories)",
+    "name": "Claiming Chunks",
     "slug": "claiming-chunks",
     "emoji": "🚩",
     "mod": "FTB Chunks / OpenParties",
-    "description": "Protect your build, claim territories on the map, prevent griefing, and grant party permissions to allies."
+    "description": "Protect your build, claim territories on the map, prevent griefing, and grant party permissions to allies.",
+    "content": "Open your World Map (default key 'M' or top left icon) to claim chunks for your team. Claimed chunks prevent creeper explosions, block griefing, and protect your chests from unauthorized players."
   },
   {
-    "id": "upgraded-backpacks",
-    "name": "Upgraded Backpacks and Storages",
-    "slug": "upgraded-backpacks",
+    "id": "storage-mechanics",
+    "name": "Storage Mechanics",
+    "slug": "storage-mechanics",
     "emoji": "🎒",
-    "mod": "Sophisticated Backpacks",
-    "description": "Craft wearable backpacks, auto-sorting upgrades, feeding modules, crafting tanks, and compact chests."
+    "mod": "Sophisticated Backpacks & Storage",
+    "description": "Craft wearable backpacks, auto-sorting storage networks, feeding modules, and upgraded chests.",
+    "content": "Upgrade your inventory with Sophisticated Backpacks. Add Auto-Pickup, Inception Upgrades, Deposit Upgrades, and Crafting Tables directly into your wearable backpack."
   },
   {
-    "id": "compass-locations",
-    "name": "Compass (Locations)",
-    "slug": "compass-locations",
+    "id": "finding-structures",
+    "name": "Finding Structures",
+    "slug": "finding-structures",
     "emoji": "🧭",
-    "mod": "Nature's Compass & Explorer's Compass",
-    "description": "Locate rare biomes, ancient structures, Dungeons, and bosses anywhere in the world using specialized compasses."
+    "mod": "Explorer's & Nature's Compass",
+    "description": "Locate dungeons, structures, biomes, and boss arenas across dimensions using specialized compasses.",
+    "content": "Craft an Explorer's Compass to search for Dungeons, Nether Fortresses, Catacombs, and Aether Palaces. Use Nature's Compass to track down any biome across all dimensions."
   },
   {
     "id": "xp-tome",
-    "name": "XP Tome (Store your XPs)",
+    "name": "XP Tome",
     "slug": "xp-tome",
     "emoji": "📗",
     "mod": "XP Tome",
-    "description": "Store and retrieve experience points safely before heading into dangerous boss battles."
+    "description": "Store and retrieve experience points safely before heading into dangerous boss battles.",
+    "content": "Craft an XP Tome to store up to 1,395 experience points (level 30+). Right-click to store levels and Sneak + Right-click to retrieve your experience safely before challenging dangerous bosses."
   },
   {
     "id": "vein-mining",
@@ -69,14 +77,16 @@
     "slug": "vein-mining",
     "emoji": "⛏️",
     "mod": "FTB Ultimine",
-    "description": "Mine entire veins of ores, chop down whole trees at once, and clear large stone areas efficiently."
+    "description": "Mine entire veins of ores, chop down whole trees at once, and clear large stone areas efficiently.",
+    "content": "Hold the Ultimine key (default '~' tilde key) while mining to break up to 64 connected blocks of ore, logs, or stone instantly at the cost of hunger."
   },
   {
     "id": "skin-changer",
     "name": "Skin Changer",
     "slug": "skin-changer",
     "emoji": "🎭",
-    "mod": "Custom Skins",
-    "description": "Change your character skin and custom capes in-game instantly using skin commands or skin selector."
+    "mod": "Custom Skins & SkinRestorer",
+    "description": "Change your character skin and custom capes in-game instantly using skin commands or skin selector.",
+    "content": "Customize your player avatar directly in-game! Use `/skin set <username>` or `/skin url <image_link>` to switch your skin on the fly without restarting your game."
   }
 ]
