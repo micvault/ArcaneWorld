@@ -674,7 +674,9 @@ function getSchoolIconHTML(schoolName, emojiFallback = '📖') {
     'nature': { icon: 'assets/schools/schools/nature_icon.png', emoji: '🌿' },
     'arcane': { emoji: '🪄' },
     'abyssal': { emoji: '🌌' },
-    'technomancy': { icon: 'assets/schools/schools/technomancy_icon.png', emoji: '⚙️' }
+    'technomancy': { icon: 'assets/schools/schools/technomancy_icon.png', emoji: '⚙️' },
+    'geomancy': { icon: 'assets/schools/schools/geomancy_icon.png', emoji: '🪨' },
+    'universal': { emoji: '📚' }
   };
 
   const key = Object.keys(iconMap).find(k => name.includes(k));

@@ -283,5 +283,58 @@
     ],
     "obtain": "Discovered in Ancient Pyramid tombs and desert shrines.",
     "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "bluff-instruction-manual",
+    "name": "Bluff Instruction Manual",
+    "slug": "bluff-instruction-manual",
+    "school": "Geomancy",
+    "emoji": "🪨",
+    "image": "assets/schools/sb_gtb/bluff_instruction_manual.png",
+    "mod": "GTBC's Geomancy Plus",
+    "whenEquipped": [
+      "+10% Geo Spell Power",
+      "+200 Max Mana",
+      "10 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "codex-of-shattered-horizons",
+    "name": "Codex Of Shattered Horizons",
+    "slug": "codex-of-shattered-horizons",
+    "school": "Geomancy",
+    "emoji": "🪨",
+    "image": "assets/schools/sb_gtb/codex_of_shattered_horizons.png",
+    "mod": "GTBC's Geomancy Plus",
+    "whenEquipped": [
+      "+10% Cooldown Reduction",
+      "+20% Geo Spell Power",
+      "+300 Max Mana",
+      "Unique Spell Book",
+      "12 Spell Slots",
+      "+1 Level to Pillar Of The Resounding Earth"
+    ],
+    "obtain": "Crafted using a Ruined Book, Magic Cloth, Geo Rune, Earthrend Gauntlet, and Sand.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "gtbcs-magical-repository",
+    "name": "GTBC's Magical Repository",
+    "slug": "gtbcs-magical-repository",
+    "school": "Universal",
+    "emoji": "📚",
+    "image": "assets/schools/sb_gtmaddon/gtbcs_magical_repository.png",
+    "mod": "GameTechBC's Spellbooks",
+    "whenEquipped": [
+      "+10% Cooldown Reduction",
+      "+15% Spell Power",
+      "+200 Max Mana",
+      "Unique Spell Book",
+      "10 Spell Slots"
+    ],
+    "obtain": "Crafted.",
+    "inscribedSpells": "View in REI"
   }
 ]
