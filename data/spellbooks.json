@@ -336,5 +336,140 @@
     ],
     "obtain": "Crafted.",
     "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "nagas-grimoire",
+    "name": "Naga's Grimoire",
+    "slug": "nagas-grimoire",
+    "school": "Nature / Holy",
+    "emoji": "🐍",
+    "image": "assets/schools/sb_twilight/nagas_grimoire.png",
+    "mod": "Twilight Spellbooks",
+    "whenEquipped": [
+      "+10% Holy Spell Power",
+      "+15% Nature Spell Power",
+      "+150 Max Mana",
+      "10 Spell Slots"
+    ],
+    "obtain": "75% chance to drop from the Naga.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "lichs-secret",
+    "name": "Lich's Secret",
+    "slug": "lichs-secret",
+    "school": "Ender / Evocation",
+    "emoji": "👑",
+    "image": "assets/schools/sb_twilight/lichs_secret.png",
+    "mod": "Twilight Spellbooks",
+    "whenEquipped": [
+      "+150 Max Mana",
+      "+15% Evocation Spell Power",
+      "+20% Ender Spell Power",
+      "10 Spell Slots"
+    ],
+    "obtain": "75% chance to drop from the Twilight Lich.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "minoshroom-fury",
+    "name": "Minoshroom Fury",
+    "slug": "minoshroom-fury",
+    "school": "Eldritch / Lightning",
+    "emoji": "🐂",
+    "image": "assets/schools/sb_twilight/minoshroom_fury.png",
+    "mod": "Twilight Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+35% Lightning Spell Power",
+      "+20% Eldritch Spell Power",
+      "10 Spell Slots"
+    ],
+    "obtain": "75% chance to drop from the Minoshroom.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "hydra-codex",
+    "name": "Hydra Codex",
+    "slug": "hydra-codex",
+    "school": "Fire",
+    "emoji": "🐉",
+    "image": "assets/schools/sb_twilight/hydra_codex.png",
+    "mod": "Twilight Spellbooks",
+    "whenEquipped": [
+      "+25% Fire Spell Power",
+      "+250 Max Mana",
+      "+40% Fire Magic Resistance",
+      "12 Spell Slots"
+    ],
+    "obtain": "75% chance to drop from the Hydra.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "knights-memories",
+    "name": "Knight's Memories",
+    "slug": "knights-memories",
+    "school": "Eldritch",
+    "emoji": "🛡️",
+    "image": "assets/schools/sb_twilight/knights_memories.png",
+    "mod": "Twilight Spellbooks",
+    "whenEquipped": [
+      "+200 Max Mana",
+      "+35% Eldritch Spell Power",
+      "+20% Nature Magic Resistance",
+      "12 Spell Slots"
+    ],
+    "obtain": "75% chance to drop from the Knight Phantom.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "urghast-chronicle",
+    "name": "Urghast Chronicle",
+    "slug": "urghast-chronicle",
+    "school": "Blood",
+    "emoji": "👹",
+    "image": "assets/schools/sb_twilight/urghast_chronicle.png",
+    "mod": "Twilight Spellbooks",
+    "whenEquipped": [
+      "+250 Max Mana",
+      "+20% Blood Magic Resistance",
+      "+35% Blood Spell Power",
+      "12 Spell Slots"
+    ],
+    "obtain": "75% chance to drop from the Ur-Ghast.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "yetis-scream",
+    "name": "Yeti's Scream",
+    "slug": "yetis-scream",
+    "school": "Ice",
+    "emoji": "❄️",
+    "image": "assets/schools/sb_twilight/yetis_scream.png",
+    "mod": "Twilight Spellbooks",
+    "whenEquipped": [
+      "+250 Max Mana",
+      "+30% Ice Spell Power",
+      "+35% Ice Magic Resistance",
+      "12 Spell Slots"
+    ],
+    "obtain": "75% chance to drop from the Alpha Yeti.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "queens-diary",
+    "name": "Queen's Diary",
+    "slug": "queens-diary",
+    "school": "Ice",
+    "emoji": "👑",
+    "image": "assets/schools/sb_twilight/queens_diary.png",
+    "mod": "Twilight Spellbooks",
+    "whenEquipped": [
+      "+300 Max Mana",
+      "+50% Ice Spell Power",
+      "15 Spell Slots"
+    ],
+    "obtain": "75% chance to drop from the Snow Queen.",
+    "inscribedSpells": "View in REI"
   }
 ]
