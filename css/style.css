@@ -1270,8 +1270,8 @@ input, select {
 
 .schools-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(88px, 1fr));
+  gap: 10px;
   margin-bottom: var(--sp-xl);
 }
 
@@ -1279,12 +1279,12 @@ input, select {
   background: var(--bg-panel);
   border: 1px solid var(--border-frame);
   border-radius: var(--radius-md);
-  padding: 14px 10px;
+  padding: 12px 6px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 6px;
   text-align: center;
   transition: var(--transition);
   cursor: pointer;
