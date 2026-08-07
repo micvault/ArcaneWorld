@@ -1090,3 +1090,390 @@ input, select {
     width: 160px;
   }
 }
+
+/* =============================================
+   HOMEPAGE ENHANCED SECTIONS & STYLES
+   ============================================= */
+
+/* Section Link Button */
+.section-link-btn {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-purple);
+  background: rgba(147, 83, 211, 0.1);
+  border: 1px solid rgba(147, 83, 211, 0.25);
+  padding: 5px 12px;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.section-link-btn:hover {
+  background: var(--accent-purple);
+  color: #fff;
+  transform: translateX(2px);
+}
+
+/* Wiki Scope Notice Banner */
+.wiki-notice-banner {
+  background: linear-gradient(135deg, rgba(27, 34, 50, 0.9), rgba(16, 20, 30, 0.95));
+  border: 1px solid var(--border-frame);
+  border-left: 4px solid var(--accent-gold);
+  border-radius: var(--radius-md);
+  padding: var(--sp-md) var(--sp-lg);
+  margin-bottom: var(--sp-xl);
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.wiki-notice-banner__icon {
+  font-size: 1.6rem;
+  line-height: 1;
+  padding: 8px;
+  background: rgba(245, 158, 11, 0.1);
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.wiki-notice-banner__content {
+  flex: 1;
+}
+
+.wiki-notice-banner__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  margin-bottom: 4px;
+}
+
+.wiki-notice-banner__text {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+/* Progression Section */
+.progression-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-frame);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-lg);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  margin-bottom: var(--sp-xl);
+  position: relative;
+  overflow: hidden;
+}
+
+.progression-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent-purple), var(--accent-blue), var(--accent-emerald));
+}
+
+.progression-card__header {
+  margin-bottom: 12px;
+}
+
+.progression-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-emerald);
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  padding: 3px 10px;
+  border-radius: 99px;
+  margin-bottom: 6px;
+}
+
+.progression-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.progression-desc {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+.progression-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.progression-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  transition: var(--transition);
+}
+
+.progression-item:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--accent-purple);
+  transform: translateY(-2px);
+}
+
+.progression-item__icon {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.progression-item__title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.progression-item__desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Magic Schools Section */
+.schools-notice {
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: var(--radius-md);
+  padding: 10px 16px;
+  margin-bottom: 16px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.schools-notice__badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-blue);
+  background: rgba(59, 130, 246, 0.2);
+  padding: 2px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.schools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 12px;
+  margin-bottom: var(--sp-xl);
+}
+
+.school-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-frame);
+  border-radius: var(--radius-md);
+  padding: 14px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.school-card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--accent-gold);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(245, 158, 11, 0.15);
+}
+
+.school-card__icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.4));
+  transition: var(--transition);
+}
+
+.school-card:hover .school-card__icon {
+  transform: scale(1.15);
+}
+
+.school-card__name {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.school-card:hover .school-card__name {
+  color: var(--accent-gold);
+}
+
+/* Boss Mechanics & Showcase Section */
+.boss-mechanics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.boss-mech-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-frame);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.boss-mech-card__icon {
+  font-size: 1.6rem;
+  line-height: 1;
+  background: var(--bg-card);
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-dim);
+}
+
+.boss-mech-card__content {
+  flex: 1;
+}
+
+.boss-mech-card__title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.boss-mech-card__desc {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.home-bosses-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-dim);
+}
+
+.home-bosses-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--accent-purple);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.home-bosses-hint {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+.home-bosses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  margin-bottom: var(--sp-xl);
+}
+
+.home-boss-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-frame);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.home-boss-card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--tag-boss);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.2);
+}
+
+.home-boss-card__img-wrapper {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-dim);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.home-boss-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.home-boss-card__fallback-icon {
+  font-size: 1.5rem;
+}
+
+.home-boss-card__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.home-boss-card__name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-main);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 2px;
+}
+
+.home-boss-card:hover .home-boss-card__name {
+  color: var(--tag-boss);
+}
+
+.home-boss-card__mod {
+  font-size: 0.73rem;
+  color: var(--text-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 4px;
+}
+
+.home-boss-card__hp {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--tag-boss);
+  background: rgba(239, 68, 68, 0.12);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+

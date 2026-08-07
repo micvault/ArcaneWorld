@@ -459,7 +459,7 @@
     {
       "id": "gorgon",
       "name": "Gorgon",
-      "type": "boss",
+      "type": "miniboss",
       "biomes": [
         "Beach"
       ],
@@ -475,19 +475,20 @@
       "notes": "Close your eyes (or wear a blindfold) during the fight to avoid instant petrification.",
       "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/0/03/Gorgon.png",
       "tags": [
-        "boss"
+        "boss",
+        "miniboss"
       ]
     },
     {
       "id": "cyclops",
       "name": "Cyclops",
-      "type": "boss",
+      "type": "miniboss",
       "biomes": [
         "Plains",
         "Beach"
       ],
       "health": 150,
-      "behavior": "Hostile giant. Bludgeons players, kicks, and can eat sheep to heal.",
+      "behavior": "Hostile miniboss giant. Bludgeons players, kicks, and can eat sheep to heal.",
       "drops": [
         {
           "item": "Cyclops Eye",
@@ -498,7 +499,8 @@
       "notes": "Blind them with a well-aimed arrow or run under their legs to escape.",
       "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/9/9a/Cyclops_V2.png",
       "tags": [
-        "boss"
+        "boss",
+        "miniboss"
       ]
     },
     {
@@ -532,7 +534,7 @@
     {
       "id": "hydra",
       "name": "Hydra",
-      "type": "boss",
+      "type": "miniboss",
       "biomes": [
         "Swamp"
       ],

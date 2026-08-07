@@ -174,19 +174,166 @@
           <p class="wiki-hero__desc">
             Your definitive guide to creatures, bosses, items, biomes, and dimensions in the Arcane Universe 4.0 modpack. Select a mod or category below to explore statistics, drops, and survival strategies.
           </p>
-          <div class="wiki-hero__stats">
-            <div class="stat-pill">
-              <span class="stat-pill__val" id="hero-mod-count">5</span>
-              <span class="stat-pill__lbl">Listed Mods</span>
+        </section>
+
+        <!-- WIKI SCOPE DISCLAIMER BANNER -->
+        <section class="wiki-notice-banner">
+          <div class="wiki-notice-banner__icon">💡</div>
+          <div class="wiki-notice-banner__content">
+            <h3 class="wiki-notice-banner__title">Wiki Overview & Scope Notice</h3>
+            <p class="wiki-notice-banner__text">
+              Do note that this wiki is an overview of what the universe contains. Some information might be missing such as specific items, mobs, and other secondary contents. The goal is to provide a complete overview of what exists and what you can do. Wiki of the mods will also be included if available as much as possible. Contents will be updated everytime the universe is updated. Do note that we are not documenting every single mod rather those who handle the content only.
+            </p>
+          </div>
+        </section>
+
+        <!-- PROGRESSION OVERVIEW SECTION -->
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+              World Progression & Gameplay
+            </h2>
+          </div>
+          <div class="progression-card">
+            <div class="progression-card__header">
+              <span class="progression-badge">Non-Linear Design</span>
+              <h3 class="progression-title">Choose Your Own Journey</h3>
             </div>
-            <div class="stat-pill">
-              <span class="stat-pill__val" id="hero-mob-count">108</span>
-              <span class="stat-pill__lbl">Entity Entries</span>
+            <p class="progression-desc">
+              There is no straight progression; you should use what the universe offers—starting from magic schools and using Lootr, exploring the world looting dungeons, structures, etc. Multiple ways to progress exist: pick your own!
+            </p>
+            <div class="progression-grid">
+              <div class="progression-item">
+                <div class="progression-item__icon">✨</div>
+                <div class="progression-item__title">Magic Schools</div>
+                <div class="progression-item__desc">Harness spellbooks and ancient scrolls to tailor your combat style across 11+ magic schools.</div>
+              </div>
+              <div class="progression-item">
+                <div class="progression-item__icon">📦</div>
+                <div class="progression-item__title">Lootr Instanced Chests</div>
+                <div class="progression-item__desc">Structure & dungeon loot is per-player. Every adventurer receives their own independent loot container!</div>
+              </div>
+              <div class="progression-item">
+                <div class="progression-item__icon">🏰</div>
+                <div class="progression-item__title">Dungeons & Structures</div>
+                <div class="progression-item__desc">Explore dangerous strongholds, subterranean catacombs, floating islands, and Nether arenas.</div>
+              </div>
+              <div class="progression-item">
+                <div class="progression-item__icon">🚀</div>
+                <div class="progression-item__title">Flexible Paths</div>
+                <div class="progression-item__desc">No forced linear questing. Combine spellcraft, weapons, gear, and tech in whatever order you choose.</div>
+              </div>
             </div>
-            <div class="stat-pill">
-              <span class="stat-pill__val" style="color: var(--accent-emerald);">100%</span>
-              <span class="stat-pill__lbl">Database Accuracy</span>
+          </div>
+        </section>
+
+        <!-- MAGIC SCHOOLS SHOWCASE -->
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+              Core Magic Schools
+            </h2>
+            <button class="section-link-btn" onclick="switchView('magic-schools')">View All Spellbooks ➔</button>
+          </div>
+
+          <div class="schools-notice">
+            <span class="schools-notice__badge">Versatile Spellbooks</span>
+            <span>Note: While primary spellbooks focus on specific elements, there are some books that are not restricted to one or two types and can be versatile!</span>
+          </div>
+
+          <div class="schools-grid">
+            <div class="school-card">
+              <img src="assets/schools/schools/blood_icon.png" alt="Blood Magic" class="school-card__icon" />
+              <span class="school-card__name">Blood</span>
             </div>
+            <div class="school-card">
+              <img src="assets/schools/schools/eldritch_icon.png" alt="Eldritch Magic" class="school-card__icon" />
+              <span class="school-card__name">Eldritch</span>
+            </div>
+            <div class="school-card">
+              <img src="assets/schools/schools/ender_icon.png" alt="Ender Magic" class="school-card__icon" />
+              <span class="school-card__name">Ender</span>
+            </div>
+            <div class="school-card">
+              <img src="assets/schools/schools/evocation_icon.png" alt="Evocation Magic" class="school-card__icon" />
+              <span class="school-card__name">Evocation</span>
+            </div>
+            <div class="school-card">
+              <img src="assets/schools/schools/fire_icon.png" alt="Fire Magic" class="school-card__icon" />
+              <span class="school-card__name">Fire</span>
+            </div>
+            <div class="school-card">
+              <img src="assets/schools/schools/geomancy_icon.png" alt="Geomancy Magic" class="school-card__icon" />
+              <span class="school-card__name">Geomancy</span>
+            </div>
+            <div class="school-card">
+              <img src="assets/schools/schools/holy_icon.png" alt="Holy Magic" class="school-card__icon" />
+              <span class="school-card__name">Holy</span>
+            </div>
+            <div class="school-card">
+              <img src="assets/schools/schools/ice_icon.png" alt="Ice Magic" class="school-card__icon" />
+              <span class="school-card__name">Ice</span>
+            </div>
+            <div class="school-card">
+              <img src="assets/schools/schools/lightning_icon.png" alt="Lightning Magic" class="school-card__icon" />
+              <span class="school-card__name">Lightning</span>
+            </div>
+            <div class="school-card">
+              <img src="assets/schools/schools/nature_icon.png" alt="Nature Magic" class="school-card__icon" />
+              <span class="school-card__name">Nature</span>
+            </div>
+            <div class="school-card">
+              <img src="assets/schools/schools/technomancy_icon.png" alt="Technomancy Magic" class="school-card__icon" />
+              <span class="school-card__name">Technomancy</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- BOSS MECHANICS & SHOWCASE SECTION -->
+        <section class="wiki-section">
+          <div class="wiki-section__header">
+            <h2 class="wiki-section__title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+              Bosses & Mini-Bosses Battle Mechanics
+            </h2>
+            <button class="section-link-btn" onclick="openMobsPageWithType('boss')">View All Bosses & Mini-Bosses ➔</button>
+          </div>
+
+          <!-- BOSS MECHANICS CARDS -->
+          <div class="boss-mechanics-grid">
+            <div class="boss-mech-card">
+              <div class="boss-mech-card__icon" style="color: var(--tag-boss);">🛡️</div>
+              <div class="boss-mech-card__content">
+                <h4 class="boss-mech-card__title">Solo Scaling</h4>
+                <p class="boss-mech-card__desc">Bosses and mini-bosses have <strong>Double HP (2.0x)</strong> when fighting solo. Prepare adequate gear and potions before initiating!</p>
+              </div>
+            </div>
+            <div class="boss-mech-card">
+              <div class="boss-mech-card__icon" style="color: var(--accent-gold);">👥</div>
+              <div class="boss-mech-card__content">
+                <h4 class="boss-mech-card__title">Team Scaling Multiplier</h4>
+                <p class="boss-mech-card__desc">Fighting as a team multiplies boss & mini-boss health by <strong>1.7x per player</strong> to ensure balanced co-op combat.</p>
+              </div>
+            </div>
+            <div class="boss-mech-card">
+              <div class="boss-mech-card__icon" style="color: var(--accent-emerald);">🎁</div>
+              <div class="boss-mech-card__content">
+                <h4 class="boss-mech-card__title">Loot Distribution</h4>
+                <p class="boss-mech-card__desc">Most boss & mini-boss loots are <strong>player-based</strong> at this point, but select bosses only have one shared drop.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- HOMEPAGE BOSS SHOWCASE GRID -->
+          <div class="home-bosses-header">
+            <span class="home-bosses-title">Boss & Mini-Boss Roster</span>
+            <span class="home-bosses-hint">Click any entity card to open full statistics & drop rates</span>
+          </div>
+
+          <div class="home-bosses-grid" id="home-bosses-grid">
+            <!-- Dynamically populated via JS -->
           </div>
         </section>
 
@@ -203,8 +350,8 @@
             <div class="wiki-tile" onclick="openMobsPageWithType('boss')">
               <div class="wiki-tile__icon-box" style="color: var(--tag-boss);">👹</div>
               <div class="wiki-tile__content">
-                <span class="wiki-tile__name">Boss Encounter Mobs</span>
-                <span class="wiki-tile__desc">High-HP legendary bosses & rewards</span>
+                <span class="wiki-tile__name">Bosses & Mini-Bosses</span>
+                <span class="wiki-tile__desc">High-HP legendary bosses, mini-bosses & rewards</span>
                 <span class="wiki-tile__badge" id="tile-boss-count">— entries</span>
               </div>
             </div>
@@ -246,7 +393,7 @@
           <div class="wiki-section__header">
             <h2 class="wiki-section__title">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
-              Mobs & Bosses Database
+              Mobs, Bosses & Mini-Bosses
             </h2>
           </div>
 
@@ -260,7 +407,7 @@
 
               <div class="filter-pills" id="type-filter-pills">
                 <button class="filter-pill active" data-type="all">All Types</button>
-                <button class="filter-pill" data-type="boss">Bosses</button>
+                <button class="filter-pill" data-type="boss">Bosses & Mini-Bosses</button>
                 <button class="filter-pill" data-type="hostile">Hostile</button>
                 <button class="filter-pill" data-type="neutral">Neutral</button>
                 <button class="filter-pill" data-type="passive">Passive</button>

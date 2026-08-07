@@ -233,16 +233,57 @@ async function loadAllDatabase() {
     const badgeMods = $('#badge-included-mods');
     if (badgeMods) badgeMods.textContent = includedModsList.length || 20;
 
-    const heroMobCount = $('#hero-mob-count');
-    if (heroMobCount) heroMobCount.textContent = mobsDatabase.length || 195;
-
-    const heroModCount = $('#hero-mod-count');
-    if (heroModCount) heroModCount.textContent = modsList.length || 20;
+    renderHomeBossesGrid();
   } catch (err) {
     console.error("Failed to load databases:", err);
   } finally {
     handleRouting();
   }
+}
+
+// =============================================
+// HOMEPAGE BOSS SHOWCASE RENDERER
+// =============================================
+function renderHomeBossesGrid() {
+  const container = $('#home-bosses-grid');
+  if (!container) return;
+
+  const bosses = mobsDatabase.filter(m => 
+    m.type === 'boss' || 
+    m.type === 'miniboss' || 
+    (m.behavior && m.behavior.toLowerCase().includes('miniboss'))
+  );
+
+  if (!bosses || bosses.length === 0) {
+    container.innerHTML = `<div style="grid-column: 1/-1; color: var(--text-dim); font-size: 0.85rem;">Loading boss & mini-boss roster...</div>`;
+    return;
+  }
+
+  container.innerHTML = bosses.map(boss => {
+    const isMiniboss = boss.type === 'miniboss' || (boss.behavior && boss.behavior.toLowerCase().includes('miniboss'));
+    const typeLabel = isMiniboss ? 'Mini-Boss' : 'Boss';
+    const badgeColor = isMiniboss ? 'var(--tag-hostile)' : 'var(--tag-boss)';
+
+    const imageHTML = boss.image
+      ? `<img src="${boss.image}" alt="${boss.name}" class="home-boss-card__img" onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='block';" /><span class="home-boss-card__fallback-icon" style="display:none;">👹</span>`
+      : `<span class="home-boss-card__fallback-icon">👹</span>`;
+
+    return `
+      <div class="home-boss-card" onclick="showMobDetail('${boss.id}')" title="Click to view details for ${boss.name}">
+        <div class="home-boss-card__img-wrapper">
+          ${imageHTML}
+        </div>
+        <div class="home-boss-card__info">
+          <div class="home-boss-card__name">${boss.name}</div>
+          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 4px;">
+            <span class="home-boss-card__mod" style="margin-bottom:0;">${boss.modName || 'Mod Entity'}</span>
+            <span style="font-size: 0.65rem; font-weight: 700; color: ${badgeColor}; background: rgba(255,255,255,0.06); padding: 1px 5px; border-radius: 3px;">${typeLabel}</span>
+          </div>
+          <div class="home-boss-card__hp">❤️ ${boss.health} HP</div>
+        </div>
+      </div>
+    `;
+  }).join('');
 }
 
 // =============================================
@@ -425,6 +466,8 @@ function handleRouting() {
 
     document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
     if (navHome) navHome.classList.add('active');
+
+    renderHomeBossesGrid();
   }
 }
 
@@ -467,8 +510,6 @@ function openMobsPageWithMod(modSlug) {
 // =============================================
 function updateUIElements() {
   // Update counts
-  if ($('#hero-mod-count')) $('#hero-mod-count').textContent = modsList.length || '20';
-  if ($('#hero-mob-count')) $('#hero-mob-count').textContent = mobsDatabase.length || '155';
   if ($('#badge-total-mobs')) $('#badge-total-mobs').textContent = mobsDatabase.length || '155';
   if ($('#badge-included-mods')) $('#badge-included-mods').textContent = includedModsList.length || '20';
   if ($('#badge-magic-schools')) $('#badge-magic-schools').textContent = magicSchoolsList.length || '8';
@@ -512,6 +553,9 @@ function renderMobsGrid() {
       if (currentTypeFilter === 'tameable') {
         const isTameable = mob.tameable || (mob.tags && mob.tags.includes('tameable'));
         if (!isTameable) return false;
+      } else if (currentTypeFilter === 'boss') {
+        const isBossOrMiniboss = mob.type === 'boss' || mob.type === 'miniboss' || (mob.behavior && mob.behavior.toLowerCase().includes('miniboss'));
+        if (!isBossOrMiniboss) return false;
       } else if (mob.type !== currentTypeFilter) {
         return false;
       }
@@ -540,14 +584,16 @@ function renderMobsGrid() {
   }
 
   container.innerHTML = filtered.map(mob => {
-    const typeClass = `tag--${mob.type || 'passive'}`;
+    const isMiniboss = mob.type === 'miniboss' || (mob.behavior && mob.behavior.toLowerCase().includes('miniboss'));
+    const displayType = isMiniboss ? 'Mini-Boss' : (mob.type ? mob.type.charAt(0).toUpperCase() + mob.type.slice(1) : 'Mob');
+    const typeClass = isMiniboss ? 'tag--hostile' : `tag--${mob.type || 'passive'}`;
     const imgHTML = mob.image ? `<img src="${mob.image}" alt="${mob.name}" class="mob-card__img" loading="lazy" />` : `<span style="font-size:2.5rem;">🐾</span>`;
 
     return `
       <div class="mob-card" onclick="showMobDetail('${mob.id}')">
         <div class="mob-card__header">
           <span class="mob-card__mod-tag">${mob.modName}</span>
-          <span class="mob-card__type-badge ${typeClass}">${mob.type}</span>
+          <span class="mob-card__type-badge ${typeClass}">${displayType}</span>
         </div>
         <div class="mob-card__image-container">
           ${imgHTML}
