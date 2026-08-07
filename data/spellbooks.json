@@ -489,22 +489,6 @@
     "inscribedSpells": "View in REI"
   },
   {
-    "id": "dragonmancers-oathbook",
-    "name": "Dragonmancer's Oathbook",
-    "slug": "dragonmancers-oathbook",
-    "school": "Dragon",
-    "emoji": "🐉",
-    "image": "assets/schools/sb_icefire/dragonmancers_oathbook.png",
-    "mod": "Ice and Fire: Spellbooks",
-    "whenEquipped": [
-      "+20% Spell Power",
-      "+300 Max Mana",
-      "12 Spell Slots"
-    ],
-    "obtain": "Crafted using the Dragonmancer's Oathbook recipe. Can also be found in Ancient Cities, End Cities, and Fire, Ice, and Lightning Dragon Cave loot.",
-    "inscribedSpells": "View in REI"
-  },
-  {
     "id": "volume-of-the-deep",
     "name": "Volume of the Deep",
     "slug": "volume-of-the-deep",
