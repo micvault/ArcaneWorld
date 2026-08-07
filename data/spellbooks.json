@@ -471,5 +471,54 @@
     ],
     "obtain": "75% chance to drop from the Snow Queen.",
     "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "book-of-tempests",
+    "name": "Book of Tempests",
+    "slug": "book-of-tempests",
+    "school": "Wind",
+    "emoji": "🌪️",
+    "image": "assets/schools/sb_wind/wind_spell_book.png",
+    "mod": "Wind Spellbooks",
+    "whenEquipped": [
+      "+10% Wind Spell Power",
+      "+200 Max Mana",
+      "11 Spell Slots"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "dragonmancers-oathbook",
+    "name": "Dragonmancer's Oathbook",
+    "slug": "dragonmancers-oathbook",
+    "school": "Dragon",
+    "emoji": "🐉",
+    "image": "assets/schools/sb_icefire/dragonmancers_oathbook.png",
+    "mod": "Ice and Fire: Spellbooks",
+    "whenEquipped": [
+      "+20% Spell Power",
+      "+300 Max Mana",
+      "12 Spell Slots"
+    ],
+    "obtain": "Crafted using the Dragonmancer's Oathbook recipe. Can also be found in Ancient Cities, End Cities, and Fire, Ice, and Lightning Dragon Cave loot.",
+    "inscribedSpells": "View in REI"
+  },
+  {
+    "id": "volume-of-the-deep",
+    "name": "Volume of the Deep",
+    "slug": "volume-of-the-deep",
+    "school": "Eldritch",
+    "emoji": "🫧",
+    "image": "assets/schools/sb_deeper/volume_of_the_deep.png",
+    "mod": "Deeper and Darker: Spellbooks",
+    "whenEquipped": [
+      "+15% Eldritch Spell Power",
+      "+20% Cooldown Reduction",
+      "+250 Max Mana",
+      "Unique Spell Book"
+    ],
+    "obtain": "Unknown",
+    "inscribedSpells": "View in REI"
   }
 ]
