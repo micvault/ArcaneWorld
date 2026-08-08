@@ -722,6 +722,7 @@ function getSchoolIconHTML(schoolName, emojiFallback = '📖') {
     'abyssal': { emoji: '🌌' },
     'technomancy': { icon: 'assets/schools/schools/technomancy_icon.png', emoji: '⚙️' },
     'geomancy': { icon: 'assets/schools/schools/geomancy_icon.png', emoji: '🪨' },
+    'wind': { icon: 'assets/schools/schools/wind_icon.png', emoji: '🌪️' },
     'universal': { emoji: '📚' }
   };
 
