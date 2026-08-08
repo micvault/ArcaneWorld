@@ -272,6 +272,21 @@ input, select {
   user-select: none;
 }
 
+.sidebar-link.unfinished {
+  opacity: 0.42;
+  filter: grayscale(80%);
+  transition: var(--transition);
+}
+
+.sidebar-link.unfinished:hover {
+  opacity: 0.8;
+  filter: grayscale(20%);
+}
+
+.sidebar-link.unfinished .nav-icon-img {
+  opacity: 0.55;
+}
+
 .sidebar-link__icon {
   display: flex;
   align-items: center;
