@@ -1,0 +1,1240 @@
+{
+  "modId": "alexscaves",
+  "modName": "Alex's Caves",
+  "icon": "🦖",
+  "description": "Alex's Caves adds six rare underground cave biomes to the Overworld, each with unique mobs, resources, structures, mechanics and dangerous encounters.",
+  "mobs": [
+    {
+      "id": "atlatitan",
+      "name": "Atlatitan",
+      "type": "neutral",
+      "biomes": [
+        "Primordial Caves"
+      ],
+      "health": 400,
+      "behavior": "A gigantic neutral sauropod that appears after Luxtructosaurus has been defeated. It grazes on leaves and vines, retaliates when attacked, can be temporarily ridden with Serene Salad, and can perform a powerful terrain-crushing stomp while ridden.",
+      "drops": [
+        {
+          "item": "Dinosaur Chop",
+          "chance": "100%",
+          "amount": "7-9"
+        },
+        {
+          "item": "Heavy Bone",
+          "chance": "100%",
+          "amount": "5-9"
+        }
+      ],
+      "notes": "Atlatitans spawn from Amber Monoliths for a limited period after Luxtructosaurus has been defeated. Tree Stars can lure and breed them; Serene Salad temporarily enables riding.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Atlatitanbox.png/800px-Atlatitanbox.png",
+      "tags": [
+        "dinosaur",
+        "neutral",
+        "mount",
+        "terraforming",
+        "large"
+      ]
+    },
+    {
+      "id": "boundroid",
+      "name": "Boundroid",
+      "type": "hostile",
+      "biomes": [
+        "Magnetic Caves"
+      ],
+      "health": 20,
+      "behavior": "A ceiling-crawling mechanical mob whose winch positions its dangling head above targets before slamming down. Damaging the winch knocks it from the ceiling and temporarily makes it panic.",
+      "drops": [
+        {
+          "item": "Heavyweight",
+          "chance": "100%",
+          "amount": "0-1"
+        },
+        {
+          "item": "Chain",
+          "chance": "100%",
+          "amount": "2-3"
+        }
+      ],
+      "notes": "Watch the ceiling. Shooting the winch is an effective way to force a Boundroid onto the ground.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_boundroid_1.png/800px-Mob_boundroid_1.png",
+      "tags": [
+        "mechanical",
+        "hostile",
+        "ceiling",
+        "ambush"
+      ]
+    },
+    {
+      "id": "brainiac",
+      "name": "Brainiac",
+      "type": "hostile",
+      "biomes": [
+        "Toxic Caves"
+      ],
+      "health": 40,
+      "behavior": "An aggressive undead mutant that attacks players, villagers and wandering traders. It can smash or bite targets, spread Irradiated, and drink from its Waste Drum at low health to heal and gain Strength and Resistance.",
+      "drops": [
+        {
+          "item": "Green Soylent",
+          "chance": "100%",
+          "amount": "0-1"
+        },
+        {
+          "item": "Charred Remnant",
+          "chance": "100%",
+          "amount": "0-1"
+        },
+        {
+          "item": "Rotten Flesh",
+          "chance": "100%",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "A Brainiac carrying a Waste Drum can drop the drum when killed. It is immune to Irradiated and acid.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_brainiac_1.png/800px-Mob_brainiac_1.png",
+      "tags": [
+        "undead",
+        "hostile",
+        "irradiated",
+        "healing",
+        "ranged"
+      ]
+    },
+    {
+      "id": "candicorn",
+      "name": "Candicorn",
+      "type": "neutral",
+      "biomes": [
+        "Candy Cavity"
+      ],
+      "health": 30,
+      "behavior": "A neutral candy horse-like creature that can be tamed with Caramel Apples. Once saddled, it can build a high-speed charge that damages creatures in its path.",
+      "drops": [
+        {
+          "item": "Sweet Puff",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Candicorns spawn in herds and can be bred with Candy Canes. Their charge is useful for both travel and combat.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_candicorn_1.png/800px-Mob_candicorn_1.png",
+      "tags": [
+        "candy",
+        "neutral",
+        "tameable",
+        "mount",
+        "charge"
+      ]
+    },
+    {
+      "id": "caniac",
+      "name": "Caniac",
+      "type": "hostile",
+      "biomes": [
+        "Candy Cavity"
+      ],
+      "health": 38,
+      "behavior": "A fast peppermint skeleton that aggressively chases targets. It can leap toward distant targets and continuously swings its candy arms while charging.",
+      "drops": [
+        {
+          "item": "Candy Cane",
+          "chance": "100%",
+          "amount": "0-2"
+        },
+        {
+          "item": "Sharpened Candy Cane",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Caniacs can damage other hostile mobs while charging, potentially causing them to retaliate against the Caniac.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_caniac_1.png/800px-Mob_caniac_1.png",
+      "tags": [
+        "candy",
+        "hostile",
+        "charger",
+        "skeleton"
+      ]
+    },
+    {
+      "id": "caramel-cube",
+      "name": "Caramel Cube",
+      "type": "hostile",
+      "biomes": [
+        "Candy Cavity"
+      ],
+      "health": 16,
+      "behavior": "A slime-like hostile mob that comes in three sizes. Larger cubes are stronger and split into smaller cubes when killed. Taking damage causes them to leave temporary caramel puddles that slow creatures standing on them.",
+      "drops": [
+        {
+          "item": "Caramel",
+          "chance": "100%",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Only small Caramel Cubes can drop Caramel. The puddles are especially dangerous when several cubes are fighting together.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_caramel_cube_1.png/800px-Mob_caramel_cube_1.png",
+      "tags": [
+        "candy",
+        "hostile",
+        "slime",
+        "slow",
+        "splitting"
+      ]
+    },
+    {
+      "id": "corrodent",
+      "name": "Corrodent",
+      "type": "hostile",
+      "biomes": [
+        "Forlorn Hollows"
+      ],
+      "health": 16,
+      "behavior": "A burrowing rodent that attacks nearby players and can tunnel through most blocks. It fears bright light and will retreat when exposed to strong light sources.",
+      "drops": [
+        {
+          "item": "Coarse Dirt",
+          "chance": "100%",
+          "amount": "0-2"
+        },
+        {
+          "item": "Corrodent Teeth",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Torches and other bright light are an effective way to scare Corrodents away. They can burrow through many blocks.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_corrodent_1.png/800px-Mob_corrodent_1.png",
+      "tags": [
+        "burrowing",
+        "hostile",
+        "light-sensitive",
+        "ambush"
+      ]
+    },
+    {
+      "id": "deep-one",
+      "name": "Deep One",
+      "type": "neutral",
+      "biomes": [
+        "Abyssal Chasm"
+      ],
+      "health": 30,
+      "behavior": "A cautious aquatic humanoid that initially stalks outsiders from a distance. It can flee when threatened, use an Ink Bomb when cornered, and participate in Pearl bartering at an Abyssal Altar.",
+      "drops": [],
+      "notes": "Deep Ones are part of a shared society with Deep One Knights and Mages. Their attitude can change depending on how the player treats them.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_deep_one_1.png/800px-Mob_deep_one_1.png",
+      "tags": [
+        "aquatic",
+        "neutral",
+        "bartering",
+        "deep-one"
+      ]
+    },
+    {
+      "id": "deep-one-knight",
+      "name": "Deep One Knight",
+      "type": "neutral",
+      "biomes": [
+        "Abyssal Chasm"
+      ],
+      "health": 60,
+      "behavior": "An armored aquatic Deep One that uses a trident or Ortholance in combat. Provoking one can cause nearby Deep Ones, Knights and Mages to retaliate together.",
+      "drops": [],
+      "notes": "Deep One Knights can barter for combat-focused items including tridents, Ortholances and other equipment.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_deep_one_knight_1.png/800px-Mob_deep_one_knight_1.png",
+      "tags": [
+        "aquatic",
+        "neutral",
+        "bartering",
+        "warrior"
+      ]
+    },
+    {
+      "id": "deep-one-mage",
+      "name": "Deep One Mage",
+      "type": "neutral",
+      "biomes": [
+        "Abyssal Chasm"
+      ],
+      "health": 80,
+      "behavior": "A neutral aquatic spellcaster that attacks enemies with ranged water magic. When outside water it can create a bubble-like effect to help it float.",
+      "drops": [],
+      "notes": "Deep One Mages can barter for magical and valuable items at Abyssal Altars.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_deep_one_mage_1.png/800px-Mob_deep_one_mage_1.png",
+      "tags": [
+        "aquatic",
+        "neutral",
+        "magic",
+        "ranged",
+        "bartering"
+      ]
+    },
+    {
+      "id": "ferrouslime",
+      "name": "Ferrouslime",
+      "type": "hostile",
+      "biomes": [
+        "Magnetic Caves"
+      ],
+      "health": 10,
+      "behavior": "A floating ferrofluid slime that moves along the cardinal axes. Ferrouslimes can merge with nearby Ferrouslimes to become larger and stronger, then split into smaller forms when killed.",
+      "drops": [
+        {
+          "item": "Ferrouslimeball",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Each additional head increases the merged Ferrouslime's health and damage. They are immune to Magnetizing.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_ferrouslime_1.png/800px-Mob_ferrouslime_1.png",
+      "tags": [
+        "slime",
+        "hostile",
+        "magnetic",
+        "merging",
+        "flying"
+      ]
+    },
+    {
+      "id": "forsaken",
+      "name": "Forsaken",
+      "type": "hostile",
+      "biomes": [
+        "Forlorn Hollows"
+      ],
+      "health": 250,
+      "behavior": "A powerful ritual-born monster created when Underzealots sacrifice a Vesper. It uses heavy melee attacks, long- and short-range sonic blasts, and powerful leaps. At low health it can enter a dark state that rapidly heals it when away from direct light.",
+      "drops": [
+        {
+          "item": "Pure Darkness",
+          "chance": "100%",
+          "amount": "7-12"
+        }
+      ],
+      "notes": "Forsaken are created by Underzealot rituals rather than normal spawning. Their sonic attacks are especially dangerous to sound-based creatures.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_forsaken_1.png/800px-Mob_forsaken_1.png",
+      "tags": [
+        "miniboss",
+        "hostile",
+        "sonic",
+        "ritual",
+        "darkness"
+      ]
+    },
+    {
+      "id": "gammaroach",
+      "name": "Gammaroach",
+      "type": "neutral",
+      "biomes": [
+        "Toxic Caves"
+      ],
+      "health": 14,
+      "behavior": "A neutral radioactive cockroach that attacks irradiated creatures. When hurt it can spray a radioactive gas cloud, and it can flee to find stronger monsters and carry them toward its target.",
+      "drops": [
+        {
+          "item": "Toxic Paste",
+          "chance": "100%",
+          "amount": "0-3"
+        }
+      ],
+      "notes": "The gas cloud applies Irradiated and lasts for a significant time, so avoid attacking Gammaroaches at close range without a plan.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gammaroach_1.png/800px-Mob_gammaroach_1.png",
+      "tags": [
+        "radioactive",
+        "neutral",
+        "irradiated",
+        "gas"
+      ]
+    },
+    {
+      "id": "gingerbread-man",
+      "name": "Gingerbread Man",
+      "type": "neutral",
+      "biomes": [
+        "Candy Cavity"
+      ],
+      "health": 10,
+      "behavior": "A mischievous candy creature that steals candy from players, the ground and chests, then deposits it into Gingerbarrels. It normally flees after landing a hit but can swarm targets.",
+      "drops": [
+        {
+          "item": "Gingerbread Crumbs",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Rare candies deposited by Gingerbread Men can contribute toward creating Gingerbread Armor in a Gingerbarrel. They can also lose limbs when damaged.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gingerbread_man_1.png/800px-Mob_gingerbread_man_1.png",
+      "tags": [
+        "candy",
+        "neutral",
+        "thief",
+        "village",
+        "special"
+      ]
+    },
+    {
+      "id": "gloomoth",
+      "name": "Gloomoth",
+      "type": "passive",
+      "biomes": [
+        "Forlorn Hollows"
+      ],
+      "health": 4,
+      "behavior": "A passive flying moth that seeks nearby light sources. Its attraction to light can accidentally draw dangerous Underzealots and Vespers toward the same area.",
+      "drops": [
+        {
+          "item": "Moth Dust",
+          "chance": "100%",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Avoid placing bright lights carelessly in the Forlorn Hollows if you do not want to attract predators to Gloomoths.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gloomoth_1.png/800px-Mob_gloomoth_1.png",
+      "tags": [
+        "passive",
+        "flying",
+        "light",
+        "prey"
+      ]
+    },
+    {
+      "id": "golden-frog",
+      "name": "Golden Frog",
+      "type": "passive",
+      "biomes": [
+        "Primordial Caves"
+      ],
+      "health": 10,
+      "behavior": "A golden-orange frog variant with the same basic behavior as vanilla frogs. Tadpoles that grow up in the Primordial Caves become Golden Frogs.",
+      "drops": [],
+      "notes": "Golden Frogs can eat small magma cubes and produce Carmine Froglights.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_golden_frog_1.png/800px-Mob_golden_frog_1.png",
+      "tags": [
+        "passive",
+        "frog",
+        "variant"
+      ]
+    },
+    {
+      "id": "gossamer-worm",
+      "name": "Gossamer Worm",
+      "type": "passive",
+      "biomes": [
+        "Abyssal Chasm"
+      ],
+      "health": 10,
+      "behavior": "A glowing passive aquatic worm that slowly swims through the Abyssal Chasm. It flees briefly when attacked and can be captured with a Water Bucket.",
+      "drops": [
+        {
+          "item": "Bioluminessence",
+          "chance": "100%",
+          "amount": "0-3"
+        }
+      ],
+      "notes": "Gossamer Worms cannot survive indefinitely outside water. Bucketed worms do not naturally despawn.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gossamer_worm_1.png/800px-Mob_gossamer_worm_1.png",
+      "tags": [
+        "aquatic",
+        "passive",
+        "bucketable",
+        "glowing"
+      ]
+    },
+    {
+      "id": "grottoceratops",
+      "name": "Grottoceratops",
+      "type": "neutral",
+      "biomes": [
+        "Primordial Caves"
+      ],
+      "health": 50,
+      "behavior": "A large herbivorous dinosaur that eats vegetation and can create Fiddleheads by grazing Curly Ferns. When attacked, nearby Grottoceratops can retaliate together using horn and tail attacks.",
+      "drops": [
+        {
+          "item": "Dinosaur Chop",
+          "chance": "100%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Tough Hide",
+          "chance": "100%",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Can be bred with Tree Stars. Trampling its eggs provokes nearby Grottoceratops.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_grottoceratops_1.png/800px-Mob_grottoceratops_1.png",
+      "tags": [
+        "dinosaur",
+        "neutral",
+        "herbivore",
+        "breeding"
+      ]
+    },
+    {
+      "id": "gum-worm",
+      "name": "Gum Worm",
+      "type": "neutral",
+      "biomes": [
+        "Candy Cavity"
+      ],
+      "health": 150,
+      "behavior": "A huge burrowing candy serpent that normally remains neutral but aggressively defends itself. It can consume Gobthumpers, leap from the ground, and be ridden using Candy Cane Hooks.",
+      "drops": [
+        {
+          "item": "Sweet Tooth",
+          "chance": "100%",
+          "amount": "2-4"
+        }
+      ],
+      "notes": "Two Candy Cane Hooks allow a player to control a ridden Gum Worm. It can burrow through much of the terrain.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gum_worm_1.png/800px-Mob_gum_worm_1.png",
+      "tags": [
+        "candy",
+        "neutral",
+        "burrowing",
+        "mount",
+        "large"
+      ]
+    },
+    {
+      "id": "gumbeeper",
+      "name": "Gumbeeper",
+      "type": "hostile",
+      "biomes": [
+        "Candy Cavity"
+      ],
+      "health": 14,
+      "behavior": "A mechanical Creeper-like mob that fires bouncing gumballs, strafes around targets and eventually rushes toward them for a final burst. Cats scare it away and lightning can turn it into a charged variant.",
+      "drops": [
+        {
+          "item": "Gumball Pile",
+          "chance": "100%",
+          "amount": "0-2"
+        },
+        {
+          "item": "Gunpowder",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "A Tasty Disc Fragment is dropped when a Gumbeeper is killed by a Caniac. Charged Gumbeepers have stronger gumballs and a larger arsenal.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gumbeeper_1.png/800px-Mob_gumbeeper_1.png",
+      "tags": [
+        "candy",
+        "hostile",
+        "projectile",
+        "creeper",
+        "charged"
+      ]
+    },
+    {
+      "id": "gummy-bear",
+      "name": "Gummy Bear",
+      "type": "neutral",
+      "biomes": [
+        "Candy Cavity"
+      ],
+      "health": 36,
+      "behavior": "A neutral candy bear that hunts Sweetish Fish matching its own color. Feeding it a potion starts a long hibernation cycle that can later produce potion-effect Jelly Beans.",
+      "drops": [
+        {
+          "item": "Gelatin",
+          "chance": "100%",
+          "amount": "0-3"
+        },
+        {
+          "item": "Sweetish Fish",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "The Sweetish Fish drop is color-dependent; the wiki notes a bug that can also cause red fish to drop from other colors.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gummy_bear_1.png/800px-Mob_gummy_bear_1.png",
+      "tags": [
+        "candy",
+        "neutral",
+        "predator",
+        "hibernation",
+        "potion"
+      ]
+    },
+    {
+      "id": "hullbreaker",
+      "name": "Hullbreaker",
+      "type": "neutral",
+      "biomes": [
+        "Abyssal Chasm"
+      ],
+      "health": 400,
+      "behavior": "A gigantic aquatic predator that investigates glowing targets before attacking. It slowly builds interest in a target, then bites or tackles it; players in submarines can attract it by leaving floodlights on.",
+      "drops": [
+        {
+          "item": "Enigmatic Engine",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Immortal Embryo",
+          "chance": "100%",
+          "amount": "1"
+        },
+        {
+          "item": "Sea Glass Shards",
+          "chance": "100%",
+          "amount": "2-5"
+        },
+        {
+          "item": "Copper Ingot",
+          "chance": "100%",
+          "amount": "2-8"
+        },
+        {
+          "item": "Scrap Metal",
+          "chance": "100%",
+          "amount": "2-4"
+        }
+      ],
+      "notes": "Turn off submarine floodlights to avoid attracting Hullbreakers. They are neutral and persist on Peaceful, but can become dangerous when investigating bright targets.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_hullbreaker_1.png/800px-Mob_hullbreaker_1.png",
+      "tags": [
+        "aquatic",
+        "neutral",
+        "predator",
+        "submarine",
+        "large"
+      ]
+    },
+    {
+      "id": "lanternfish",
+      "name": "Lanternfish",
+      "type": "passive",
+      "biomes": [
+        "Abyssal Chasm"
+      ],
+      "health": 2,
+      "behavior": "A tiny passive fish that swims in large schools. It stays near the seafloor during the day and moves closer to the ocean surface at night.",
+      "drops": [
+        {
+          "item": "Lanternfish",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Lanternfish can be captured with a Water Bucket and cooked for food.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_lanternfish_1.png/800px-Mob_lanternfish_1.png",
+      "tags": [
+        "aquatic",
+        "passive",
+        "school",
+        "bucketable"
+      ]
+    },
+    {
+      "id": "licowitch",
+      "name": "Licowitch",
+      "type": "hostile",
+      "biomes": [
+        "Candy Cavity"
+      ],
+      "health": 40,
+      "behavior": "A hostile candy sorcerer found in Licowitch Towers. It casts ground hexes, launches magic projectiles, throws Hunger potions, summons possessed candy creatures, teleports around combat, and performs rituals with Conversion Crucibles.",
+      "drops": [
+        {
+          "item": "Radiant Essence",
+          "chance": "100%",
+          "amount": "0-1"
+        },
+        {
+          "item": "Sugar Staff",
+          "chance": "2.5%",
+          "amount": "1"
+        },
+        {
+          "item": "Vanilla Ice Cream Scoop",
+          "chance": "100%",
+          "amount": "0-1"
+        },
+        {
+          "item": "Chocolate Ice Cream Scoop",
+          "chance": "100%",
+          "amount": "0-1"
+        },
+        {
+          "item": "Sweetberry Ice Cream Scoop",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Only three Licowitches can occupy a Licowitch Tower at once. The Sugar Staff is a rare drop.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_licowitch_1.png/800px-Mob_licowitch_1.png",
+      "tags": [
+        "candy",
+        "hostile",
+        "magic",
+        "summoner",
+        "teleport",
+        "tower"
+      ]
+    },
+    {
+      "id": "luxtructosaurus",
+      "name": "Luxtructosaurus",
+      "type": "boss",
+      "biomes": [
+        "Primordial Caves"
+      ],
+      "health": 600,
+      "behavior": "A gigantic undead dinosaur boss summoned from an active Volcanic Core using an Ominous Catalyst. It causes volcanic activity, uses powerful stomps and enters an enraged state with devastating fire and ground attacks.",
+      "drops": [
+        {
+          "item": "Tectonic Shard",
+          "chance": "100%",
+          "amount": "7-11"
+        }
+      ],
+      "notes": "The boss battle changes the surrounding volcanic environment. Its defeat also enables the appearance of living Atlatitans.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_luxtructosaurus_1.png/800px-Mob_luxtructosaurus_1.png",
+      "tags": [
+        "boss",
+        "dinosaur",
+        "volcano",
+        "fire",
+        "large"
+      ]
+    },
+    {
+      "id": "magnetron",
+      "name": "Magnetron",
+      "type": "hostile",
+      "biomes": [
+        "Magnetic Caves"
+      ],
+      "health": 30,
+      "behavior": "A mechanical monster that begins as a rolling Heart of Iron and constructs a large body from nearby blocks when threatened. It uses its assembled body and nearby weapon-like blocks to attack.",
+      "drops": [
+        {
+          "item": "Heart of Iron",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Body blocks are also left behind when it dies, provided mobGriefing allows it. Anvils, stonecutters and magnets can alter its attack damage.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_magnetron_1.png/800px-Mob_magnetron_1.png",
+      "tags": [
+        "mechanical",
+        "hostile",
+        "magnetic",
+        "construct",
+        "large"
+      ]
+    },
+    {
+      "id": "mine-guardian",
+      "name": "Mine Guardian",
+      "type": "hostile",
+      "biomes": [
+        "Abyssal Chasm"
+      ],
+      "health": 20,
+      "behavior": "An anchor-bound aquatic mine that scans for moving players. Once it reaches a target, it primes and detonates in a huge underwater explosion capable of destroying terrain.",
+      "drops": [
+        {
+          "item": "Depth Charge",
+          "chance": "100%",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "The chain limits its movement range. If it is killed before detonating, its Depth Charge can be used as an underwater-capable explosive.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_mine_guardian_1.png/800px-Mob_mine_guardian_1.png",
+      "tags": [
+        "aquatic",
+        "hostile",
+        "explosive",
+        "trap",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "notor",
+      "name": "Notor",
+      "type": "passive",
+      "biomes": [
+        "Magnetic Caves"
+      ],
+      "health": 6,
+      "behavior": "A small flying drone that eventually approaches nearby creatures and scans them. Its holographic scan can reveal targets to nearby hostile mobs.",
+      "drops": [
+        {
+          "item": "Notor Gizmo",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Notors normally do not attack. Avoid letting one scan you if you are trying to stay hidden from Magnetic Cave monsters.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_notor_1.png/800px-Mob_notor_1.png",
+      "tags": [
+        "passive",
+        "flying",
+        "scanner",
+        "hologram",
+        "mechanical"
+      ]
+    },
+    {
+      "id": "nucleeper",
+      "name": "Nucleeper",
+      "type": "hostile",
+      "biomes": [
+        "Toxic Caves"
+      ],
+      "health": 40,
+      "behavior": "A slow nuclear Creeper variant. It takes much longer to prime, but once the core closes its detonation becomes extremely destructive and normally cannot be interrupted.",
+      "drops": [
+        {
+          "item": "Fissile Core",
+          "chance": "100%",
+          "amount": "0-1"
+        },
+        {
+          "item": "Gunpowder",
+          "chance": "100%",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "A Fusion Disc Fragment can drop when a Nucleeper is killed by Tremorzilla's energy beam. Lightning creates a charged variant with a larger explosion.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_nucleeper_1.png/800px-Mob_nucleeper_1.png",
+      "tags": [
+        "hostile",
+        "explosive",
+        "nuclear",
+        "radioactive"
+      ]
+    },
+    {
+      "id": "radgill",
+      "name": "Radgill",
+      "type": "passive",
+      "biomes": [
+        "Toxic Caves"
+      ],
+      "health": 8,
+      "behavior": "A passive mutant fish that swims through Acid and can also survive in water. It occasionally leaps from the acid and can be captured with a Bucket of Acid.",
+      "drops": [
+        {
+          "item": "Radgill",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Radgill is useful for taming Raycats. It is immune to Acid and Irradiated.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_radgill_1.png/800px-Mob_radgill_1.png",
+      "tags": [
+        "aquatic",
+        "passive",
+        "acid",
+        "bucketable",
+        "radioactive"
+      ]
+    },
+    {
+      "id": "raycat",
+      "name": "Raycat",
+      "type": "passive",
+      "biomes": [
+        "Toxic Caves"
+      ],
+      "health": 24,
+      "behavior": "An undead radioactive cat that can be tamed with Radgill. Tamed Raycats can follow, stay or wander, repel Nucleepers, and absorb Irradiated from their owner.",
+      "drops": [
+        {
+          "item": "Bone",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Raycats are excellent companions for Toxic Caves exploration because nearby Nucleepers avoid them.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_raycat_1.png/800px-Mob_raycat_1.png",
+      "tags": [
+        "passive",
+        "tameable",
+        "undead",
+        "radioactive",
+        "anti-nucleeper"
+      ]
+    },
+    {
+      "id": "relicheirus",
+      "name": "Relicheirus",
+      "type": "neutral",
+      "biomes": [
+        "Primordial Caves"
+      ],
+      "health": 120,
+      "behavior": "A large neutral omnivorous dinosaur that eats leaves and Trilocaris. Feeding it Primordial Soup energizes it to topple nearby trees.",
+      "drops": [
+        {
+          "item": "Dinosaur Chop",
+          "chance": "100%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Heavy Bone",
+          "chance": "100%",
+          "amount": "1-3"
+        },
+        {
+          "item": "Feather",
+          "chance": "100%",
+          "amount": "1-4"
+        }
+      ],
+      "notes": "Relicheirus can be bred with Tree Stars and produces a large egg.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_relicheirus_1.png/800px-Mob_relicheirus_1.png",
+      "tags": [
+        "dinosaur",
+        "neutral",
+        "omnivore",
+        "trees",
+        "breeding"
+      ]
+    },
+    {
+      "id": "sea-pig",
+      "name": "Sea Pig",
+      "type": "passive",
+      "biomes": [
+        "Abyssal Chasm"
+      ],
+      "health": 8,
+      "behavior": "A passive seafloor creature that crawls over Muck and can digest Clay Balls, Mud or Muck. Feeding it produces various materials, including Marine Snow and occasionally Pearls.",
+      "drops": [
+        {
+          "item": "Sea Pig",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Digesting food produces Muck (11.1%), Pearl (5.56%) or Marine Snow (83.3%) according to the wiki's rounded values.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_sea_pig_1.png/800px-Mob_sea_pig_1.png",
+      "tags": [
+        "aquatic",
+        "passive",
+        "bucketable",
+        "resource",
+        "digesting"
+      ]
+    },
+    {
+      "id": "subterranodon",
+      "name": "Subterranodon",
+      "type": "neutral",
+      "biomes": [
+        "Primordial Caves"
+      ],
+      "health": 20,
+      "behavior": "A flying neutral pterosaur that travels in flocks and can be tamed with Trilocaris Tails. Tamed Subterranodons can be ridden as airborne mounts, though their flight stamina requires periodic landings.",
+      "drops": [],
+      "notes": "They can be bred with cod and hatch from eggs. A player nearby when eggs hatch can automatically become the hatchling's owner.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_subterranodon_1.png/800px-Mob_subterranodon_1.png",
+      "tags": [
+        "dinosaur",
+        "neutral",
+        "flying",
+        "tameable",
+        "mount"
+      ]
+    },
+    {
+      "id": "sweetish-fish",
+      "name": "Sweetish Fish",
+      "type": "passive",
+      "biomes": [
+        "Candy Cavity"
+      ],
+      "health": 4,
+      "behavior": "A small candy fish that swims through Purple Soda. It makes abrupt swimming dashes and slowly sinks when not moving.",
+      "drops": [
+        {
+          "item": "Sweetish Fish",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "There are five color variants. When killed while on fire, the fish drops Gelatin instead. They can be captured with Purple Soda buckets.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_sweetish_fish_1.png/800px-Mob_sweetish_fish_1.png",
+      "tags": [
+        "candy",
+        "aquatic",
+        "passive",
+        "bucketable",
+        "food"
+      ]
+    },
+    {
+      "id": "teletor",
+      "name": "Teletor",
+      "type": "hostile",
+      "biomes": [
+        "Magnetic Caves"
+      ],
+      "health": 18,
+      "behavior": "A flying magnetic construct that attacks players with an iron tool hovering above its head. It can strafe through the air while the floating tool deals continuous ranged damage.",
+      "drops": [
+        {
+          "item": "Raw Azure Neodymium",
+          "chance": "100%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Raw Scarlet Neodymium",
+          "chance": "100%",
+          "amount": "1-2"
+        },
+        {
+          "item": "Telecore",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "The floating weapon is a separate entity and can sometimes get caught on blocks while pursuing a target.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_teletor_1.png/800px-Mob_teletor_1.png",
+      "tags": [
+        "mechanical",
+        "hostile",
+        "flying",
+        "ranged",
+        "magnetic"
+      ]
+    },
+    {
+      "id": "tremorsaurus",
+      "name": "Tremorsaurus",
+      "type": "hostile",
+      "biomes": [
+        "Primordial Caves"
+      ],
+      "health": 150,
+      "behavior": "A large predatory dinosaur that hunts other dinosaurs and nearby players. Its roar shakes nearby creatures and can scare many mobs away while it uses powerful melee attacks.",
+      "drops": [
+        {
+          "item": "Dinosaur Chop",
+          "chance": "100%",
+          "amount": "0-2"
+        },
+        {
+          "item": "Heavy Bone",
+          "chance": "100%",
+          "amount": "2-3"
+        }
+      ],
+      "notes": "Its footsteps can shake the screen and disturb nearby water. It targets Subterranodons, Grottoceratops and Relicheirus.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_tremorsaurus_1.png/800px-Mob_tremorsaurus_1.png",
+      "tags": [
+        "dinosaur",
+        "hostile",
+        "predator",
+        "roar",
+        "large"
+      ]
+    },
+    {
+      "id": "tremorzilla",
+      "name": "Tremorzilla",
+      "type": "neutral",
+      "biomes": [
+        "Toxic Caves",
+        "Can be hatched in other biomes"
+      ],
+      "health": 500,
+      "behavior": "A gigantic player-created dinosaur that can be tamed and ridden. It can destroy terrain simply by moving and has a devastating energy beam capable of killing many mobs and blasting through the environment.",
+      "drops": [
+        {
+          "item": "Uranium",
+          "chance": "100%",
+          "amount": "20-40"
+        },
+        {
+          "item": "Uranium Shard",
+          "chance": "100%",
+          "amount": "10-20"
+        }
+      ],
+      "notes": "It is hatched by exposing a Tremorzilla Egg to a Nuclear Bomb or Nucleeper explosion. Waste Drums can be used to tame it.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_tremorzilla_1.png/800px-Mob_tremorzilla_1.png",
+      "tags": [
+        "giant",
+        "neutral",
+        "tameable",
+        "mount",
+        "beam",
+        "destructive"
+      ]
+    },
+    {
+      "id": "trilocaris",
+      "name": "Trilocaris",
+      "type": "neutral",
+      "biomes": [
+        "Primordial Caves"
+      ],
+      "health": 10,
+      "behavior": "A small aquatic arthropod that swims in pools, occasionally crawls along the bottom and can survive on land. It retaliates when attacked but will not chase a target across land.",
+      "drops": [
+        {
+          "item": "Raw Trilocaris Tail",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Trilocaris can be bucketed. They are useful as food and as a taming item source for Subterranodons.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_trilocaris_1.png/800px-Mob_trilocaris_1.png",
+      "tags": [
+        "aquatic",
+        "neutral",
+        "arthropod",
+        "bucketable",
+        "food"
+      ]
+    },
+    {
+      "id": "tripodfish",
+      "name": "Tripodfish",
+      "type": "passive",
+      "biomes": [
+        "Abyssal Chasm"
+      ],
+      "health": 8,
+      "behavior": "A passive deep-sea fish that swims freely before periodically settling onto its three fin-like legs on the seafloor. It flees briefly when attacked.",
+      "drops": [
+        {
+          "item": "Tripodfish",
+          "chance": "100%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Tripodfish can be captured with a Water Bucket and cooked for food.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_tripodfish_1.png/800px-Mob_tripodfish_1.png",
+      "tags": [
+        "aquatic",
+        "passive",
+        "bucketable",
+        "deep-sea"
+      ]
+    },
+    {
+      "id": "underzealot",
+      "name": "Underzealot",
+      "type": "hostile",
+      "biomes": [
+        "Forlorn Hollows"
+      ],
+      "health": 20,
+      "behavior": "A mole-like cultist with poor vision that burrows around and attacks nearby players. Underzealots hunt Gloomoths and Vespers for sacrificial rituals that create Watchers and Forsaken.",
+      "drops": [
+        {
+          "item": "Dark Tatters",
+          "chance": "100%",
+          "amount": "0-2"
+        },
+        {
+          "item": "Desolate Dagger",
+          "chance": "2.5%",
+          "amount": "1"
+        }
+      ],
+      "notes": "Three or more additional Underzealots must participate in a sacrifice ritual. Underzealots also fear and destroy many light sources.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_underzealot_1.png/800px-Mob_underzealot_1.png",
+      "tags": [
+        "cultist",
+        "hostile",
+        "burrowing",
+        "ritual",
+        "summoner"
+      ]
+    },
+    {
+      "id": "vallumraptor",
+      "name": "Vallumraptor",
+      "type": "hostile",
+      "biomes": [
+        "Primordial Caves"
+      ],
+      "health": 24,
+      "behavior": "A pack-hunting dinosaur that targets passive animals and nearby players. It can leap at targets, open wooden doors and raid chests for meat and eggs. Elder Vallumraptors lead packs and coordinate attacks.",
+      "drops": [],
+      "notes": "A wild Vallumraptor can be tamed by letting it steal and eat a Dinosaur Nugget from a chest, then feeding it a Serene Salad while it naps. Tamed ones can enter a stealth-healing state at low health.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_vallumraptor_1.png/800px-Mob_vallumraptor_1.png",
+      "tags": [
+        "dinosaur",
+        "hostile",
+        "pack",
+        "tameable",
+        "thief"
+      ]
+    },
+    {
+      "id": "vesper",
+      "name": "Vesper",
+      "type": "hostile",
+      "biomes": [
+        "Forlorn Hollows"
+      ],
+      "health": 16,
+      "behavior": "A giant hostile bat that roosts on ceilings and swoops down to bite players or Gloomoths. After attacking it circles above its target before making another pass. Blocking it with a shield can temporarily ground it.",
+      "drops": [
+        {
+          "item": "Guano",
+          "chance": "100%",
+          "amount": "0-2"
+        },
+        {
+          "item": "Vesper Wing",
+          "chance": "100%",
+          "amount": "0-1"
+        }
+      ],
+      "notes": "Underzealots can capture Vespers for rituals that create Forsaken.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_vesper_1.png/800px-Mob_vesper_1.png",
+      "tags": [
+        "flying",
+        "hostile",
+        "ambush",
+        "ceiling",
+        "ritual"
+      ]
+    },
+    {
+      "id": "watcher",
+      "name": "Watcher",
+      "type": "hostile",
+      "biomes": [
+        "Forlorn Hollows"
+      ],
+      "health": 30,
+      "behavior": "A ritual-born monster created when Underzealots sacrifice a Gloomoth. It can stalk players from enormous distances, possess them and force their view into the Watcher's perspective before attacking in an ethereal flying form.",
+      "drops": [
+        {
+          "item": "Occult Gem",
+          "chance": "100%",
+          "amount": "0-1"
+        },
+        {
+          "item": "Dark Tatters",
+          "chance": "100%",
+          "amount": "0-2"
+        }
+      ],
+      "notes": "Watchers are created by rituals rather than normal spawning. Their detection range can reach 256 blocks.",
+      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_watcher_1.png/800px-Mob_watcher_1.png",
+      "tags": [
+        "ritual",
+        "hostile",
+        "possession",
+        "flying",
+        "darkness"
+      ]
+    }
+  ]
+}

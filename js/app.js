@@ -30,6 +30,8 @@ function formatBiomes(arr) {
 // =============================================
 const wikiBases = {
   'alexs-mobs': 'https://alexs-mobs-unofficial.fandom.com/wiki/',
+  'alexscaves': 'https://alexscaves.wiki.gg/wiki/',
+  'alexs-caves': 'https://alexscaves.wiki.gg/wiki/',
   'ice-and-fire': 'https://ice-and-fire-mod.fandom.com/wiki/',
   'mowzies-mobs': 'https://mowziesmobs.fandom.com/wiki/',
   'the-aether': 'https://aether.wiki.gg/wiki/The_Aether/',
@@ -217,22 +219,7 @@ async function loadAllDatabase() {
 
     dataLoaded = true;
 
-    // Dynamic badge updaters
-    const badgeMobs = $('#badge-total-mobs');
-    if (badgeMobs) badgeMobs.textContent = mobsDatabase.length || 195;
-
-    const badgeMagic = $('#badge-magic-schools');
-    if (badgeMagic) badgeMagic.textContent = magicSchoolsList.length || 13;
-
-    const badgeDims = $('#badge-dimensions');
-    if (badgeDims) badgeDims.textContent = dimensionsList.length || 8;
-
-    const badgeItems = $('#badge-items');
-    if (badgeItems) badgeItems.textContent = itemsList.length || 3;
-
-    const badgeMods = $('#badge-included-mods');
-    if (badgeMods) badgeMods.textContent = includedModsList.length || 20;
-
+    updateUIElements();
     renderHomeBossesGrid();
   } catch (err) {
     console.error("Failed to load databases:", err);
@@ -325,6 +312,7 @@ function handleRouting() {
     document.querySelectorAll('.sidebar-link').forEach(link => link.classList.remove('active'));
     if (navMobs) navMobs.classList.add('active');
 
+    updateUIElements();
     renderMobsGrid();
   } else if (hash.startsWith('#included-mods')) {
     if (viewHome) viewHome.style.display = 'none';
@@ -532,11 +520,13 @@ function updateUIElements() {
   const select = $('#mob-mod-select');
 
   if (select && modsList.length > 0) {
-    select.innerHTML = `<option value="all">All Mods (${mobsDatabase.length || 155})</option>` +
-      modsList.map(m => {
+    const documentedMods = modsList.filter(m => m.documented !== false);
+    select.innerHTML = `<option value="all">All Mods (${mobsDatabase.length})</option>` +
+      documentedMods.map(m => {
         const count = mobsDatabase.filter(mob => mob.modSlug === m.slug).length;
         return `<option value="${m.slug}">${m.emoji || '📦'} ${m.name} (${count})</option>`;
       }).join('');
+    select.value = currentModFilter;
   }
 }
 

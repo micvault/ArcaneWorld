@@ -13,6 +13,21 @@
     "documented": true
   },
   {
+    "id": "alexscaves",
+    "name": "Alex's Caves",
+    "slug": "alexs-caves",
+    "icon": "https://cdn.modrinth.com/data/50Jfa44U/d8f074d207797b5e4aa4bd9d555ea65529f796d1_96.webp",
+    "emoji": "🦖",
+    "description": "Alex's Caves adds six rare underground cave biomes to the Overworld, each with unique mobs, resources, structures, mechanics and dangerous encounters.",
+    "categories": [
+      "mobs",
+      "worldgen",
+      "adventure"
+    ],
+    "entryCount": 44,
+    "documented": true
+  },
+  {
     "id": "ice-and-fire",
     "name": "Ice and Fire: Dragons",
     "slug": "ice-and-fire",
