@@ -275,9 +275,9 @@ function renderHomeBossesGrid() {
         </div>
         <div class="home-boss-card__info">
           <div class="home-boss-card__name">${boss.name}</div>
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 4px;">
-            <span class="home-boss-card__mod" style="margin-bottom:0;">${boss.modName || 'Mod Entity'}</span>
-            <span style="font-size: 0.65rem; font-weight: 700; color: ${badgeColor}; background: rgba(255,255,255,0.06); padding: 1px 5px; border-radius: 3px;">${typeLabel}</span>
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 4px; width: 100%;">
+            <span class="home-boss-card__mod" style="margin-bottom:0; flex: 1; min-width: 0;">${boss.modName || 'Mod Entity'}</span>
+            <span style="font-size: 0.65rem; font-weight: 700; color: ${badgeColor}; background: rgba(255,255,255,0.08); padding: 1px 5px; border-radius: 3px; white-space: nowrap; flex-shrink: 0; display: inline-block;">${typeLabel}</span>
           </div>
           <div class="home-boss-card__hp">❤️ ${boss.health} HP</div>
         </div>
