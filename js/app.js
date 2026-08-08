@@ -40,7 +40,7 @@ function getWikiUrl(mob) {
   if (mob.wikiUrl) return mob.wikiUrl;
   const base = wikiBases[mob.modId];
   if (!base) return null;
-  
+
   const overrides = {
     'blobfish': 'Blobfish_(mob)',
     'cosmic-cod': 'Cosmic_Cod_(mob)',
@@ -48,7 +48,7 @@ function getWikiUrl(mob) {
     'barakoa': 'Barakoas',
     'frostmaw': 'Frostmaws'
   };
-  
+
   let pageName = overrides[mob.id] || mob.name.replace(/\s+/g, '_');
   return base + encodeURIComponent(pageName);
 }
@@ -248,9 +248,9 @@ function renderHomeBossesGrid() {
   const container = $('#home-bosses-grid');
   if (!container) return;
 
-  const bosses = mobsDatabase.filter(m => 
-    m.type === 'boss' || 
-    m.type === 'miniboss' || 
+  const bosses = mobsDatabase.filter(m =>
+    m.type === 'boss' ||
+    m.type === 'miniboss' ||
     (m.behavior && m.behavior.toLowerCase().includes('miniboss'))
   );
 
@@ -474,7 +474,7 @@ function handleRouting() {
 function openMobsPageWithType(type) {
   currentTypeFilter = type;
   currentModFilter = 'all';
-  
+
   // Sync select input
   const modSelect = $('#mob-mod-select');
   if (modSelect) modSelect.value = 'all';
@@ -707,7 +707,7 @@ function renderIncludedModsGrid() {
 function getSchoolIconHTML(schoolName, emojiFallback = '📖') {
   if (!schoolName) return emojiFallback;
   const name = schoolName.toLowerCase();
-  
+
   const iconMap = {
     'blood': { icon: 'assets/schools/schools/blood_icon.png', emoji: '🩸' },
     'eldritch': { icon: 'assets/schools/schools/eldritch_icon.png', emoji: '👁️' },
@@ -732,19 +732,19 @@ function getSchoolIconHTML(schoolName, emojiFallback = '📖') {
   if (entry && entry.icon) {
     return `<img src="${entry.icon}" alt="${schoolName}" style="width: 16px; height: 16px; object-fit: contain; vertical-align: middle; image-rendering: pixelated;" />`;
   }
-  
+
   return entry ? entry.emoji : emojiFallback;
 }
 
 function openSchoolDetailModal(book) {
   if (!book) return;
-  
+
   const rawStats = book.whenEquipped || book.bonuses || [];
   const bonusesList = Array.isArray(rawStats) && rawStats.length > 0
     ? rawStats.map(stat => `<div>${stat}</div>`).join('')
     : (typeof rawStats === 'string' && rawStats ? `<div>${rawStats}</div>` : '');
 
-  const iconHTML = book.image 
+  const iconHTML = book.image
     ? `<img src="${book.image}" alt="${book.name}" style="width: 32px; height: 32px; object-fit: contain;" />`
     : `<span style="font-size: 1.5rem;">${book.emoji || '📖'}</span>`;
 
@@ -811,7 +811,7 @@ function renderMagicSchoolsGrid() {
   }
 
   container.innerHTML = magicSchoolsList.map(book => {
-    const iconHTML = book.image 
+    const iconHTML = book.image
       ? `<img src="${book.image}" alt="${book.name}" style="width: 32px; height: 32px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));" />`
       : `<span style="font-size: 1.5rem;">${book.emoji || '📖'}</span>`;
 
@@ -823,8 +823,8 @@ function renderMagicSchoolsGrid() {
     const rawStats = book.whenEquipped || book.bonuses || [];
     const statsListHTML = Array.isArray(rawStats) && rawStats.length > 0
       ? `<div style="margin-top: 8px; padding: 6px 10px; background: rgba(15, 23, 42, 0.4); border-left: 2px solid var(--accent-purple); border-radius: 4px; font-size: 0.78rem; line-height: 1.5; color: #a5b4fc; font-weight: 500;">` +
-        rawStats.map(stat => `<div>${stat}</div>`).join('') +
-        `</div>`
+      rawStats.map(stat => `<div>${stat}</div>`).join('') +
+      `</div>`
       : '';
 
     const obtainText = (book.obtain && book.obtain !== 'Unknown') ? book.obtain : '';
@@ -953,6 +953,12 @@ function renderGuideDetailPage(slug) {
 
   if (slug === 'trading-mechanics' || slug === 'goblin-trader') {
     container.innerHTML = getGoblinTraderGuideHTML();
+    window.scrollTo(0, 0);
+    return;
+  }
+
+  if (slug === 'spellbook-guide' || slug === 'irons-spells') {
+    container.innerHTML = getSpellbookGuideHTML();
     window.scrollTo(0, 0);
     return;
   }
@@ -1377,4 +1383,186 @@ function renderFaqsGrid() {
       </div>
     </div>
   `).join('');
+}
+
+function getSpellbookGuideHTML() {
+  return `
+    <div class="guide-detail-page">
+      <a href="#guides" class="back-to-directory-btn">← Back to Guides Directory</a>
+
+      <div class="guide-detail-header" style="border-left: 4px solid var(--accent-purple);">
+        <div class="guide-detail-icon">📖</div>
+        <div class="guide-detail-title-group">
+          <h1>Iron's Spells 'n Spellbooks Master Guide</h1>
+          <div style="display: flex; gap: 8px; align-items: center; margin-top: 6px;">
+            <span class="guide-detail-badge">Iron's Spells 'n Spellbooks</span>
+            <span class="trader-badge trader-badge--overworld">✨ Magic & Spellcraft</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- OVERVIEW CARD -->
+      <div class="guide-detail-card">
+        <h3>✨ Becoming an Archmage in Arcane Universe 4.0</h3>
+        <p>
+          <strong>Iron's Spells 'n Spellbooks</strong> introduces an expansive spellcasting system featuring <strong>12 elemental schools</strong>, over <strong>80+ unique spells</strong>, customizable spellbooks, scroll crafting, arcane workstations, boss rituals, and enchanted wizard armor.
+        </p>
+      </div>
+
+      <!-- PROGRESSION PILLARS CARD -->
+      <div class="guide-detail-card">
+        <h3>🪄 Arcane Progression Steps</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 12px;">
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-dim); border-radius: 6px; padding: 14px;">
+            <h4 style="color: var(--accent-gold); font-size: 0.95rem; margin-bottom: 6px;">🌱 1. Early Game — Loot & Inscribe</h4>
+            <p style="font-size: 0.86rem; color: var(--text-muted); line-height: 1.6; margin: 0;">
+              Loot Wizard Towers, Catacombs, and Nether Pyramids to find <strong>Spell Scrolls</strong> and <strong>Ruined Spellbooks</strong>. Build an <strong>Inscription Table</strong> to socket scrolls into your Spellbook slots and assign your spell wheel hotkeys.
+            </p>
+          </div>
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-dim); border-radius: 6px; padding: 14px;">
+            <h4 style="color: var(--accent-purple); font-size: 0.95rem; margin-bottom: 6px;">⚒️ 2. Mid Game — Scroll Forge & Anvil</h4>
+            <p style="font-size: 0.86rem; color: var(--text-muted); line-height: 1.6; margin: 0;">
+              Craft a <strong>Scroll Forge</strong> and <strong>Magic Inks</strong> (Common → Legendary) to manufacture specific tier scrolls. Use the <strong>Arcane Anvil</strong> to combine duplicate scrolls, upgrade spell levels (up to Tier 10), and socket focus gems.
+            </p>
+          </div>
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-dim); border-radius: 6px; padding: 14px;">
+            <h4 style="color: #EF4444; font-size: 0.95rem; margin-bottom: 6px;">👑 3. Endgame — Boss Rituals & Relics</h4>
+            <p style="font-size: 0.86rem; color: var(--text-muted); line-height: 1.6; margin: 0;">
+              Construct the <strong>Altar of Calling</strong> to challenge elemental bosses like the <strong>Dead King</strong>. Craft Netherite and Dragonskin Spellbooks, equip Netherite Mage Armor, and maximize multi-school Spell Power.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- WORKSTATIONS TABLE -->
+      <div class="guide-detail-card">
+        <h3>🛠️ Arcane Workstations</h3>
+        <table class="guide-table">
+          <thead>
+            <tr>
+              <th style="width: 180px;">Workstation</th>
+              <th>Recipe / Requirements</th>
+              <th>Primary Function & Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Inscription Table</strong></td>
+              <td>Crafting Table + Wood Slabs + Feathers + Ink</td>
+              <td>Equip/Remove spell scrolls into spellbook slots. Customize hotbar order without destroying scrolls.</td>
+            </tr>
+            <tr>
+              <td><strong>Scroll Forge</strong></td>
+              <td>Smooth Stone + Arcane Essence + Paper + Focus Item</td>
+              <td>Craft specific spell scrolls using Magic Ink (Common to Legendary) and specialized elemental focus items.</td>
+            </tr>
+            <tr>
+              <td><strong>Arcane Anvil</strong></td>
+              <td>Amethyst Blocks + Crying Obsidian + Arcane Essence</td>
+              <td>Upgrade spell scroll levels by combining duplicate scrolls. Upgrade spellbooks and apply ancient spell runes.</td>
+            </tr>
+            <tr>
+              <td><strong>Altar of Calling</strong></td>
+              <td>Sculk / Nether Bricks + Gold Blocks + Catalyst</td>
+              <td>Perform boss rituals to summon high-tier elemental bosses (Dead King, Archevoker, Pyromancer) for exclusive loot.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- MAGIC SCHOOLS OVERVIEW TABLE -->
+      <div class="guide-detail-card">
+        <h3>✨ 12 Elemental Schools of Magic</h3>
+        <p style="margin-bottom: 12px;">Each school specializes in distinct combat playstyles, status ailments, and utility buffs:</p>
+        <table class="guide-table">
+          <thead>
+            <tr>
+              <th style="width: 140px;">School</th>
+              <th>Primary Attribute & Focus</th>
+              <th>Key Spells & Effects</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>🔥 <strong>Fire</strong></td><td>Direct Burst Damage & Burn DoT</td><td>Fireball, Wall of Fire, Heat Surge, Dragon's Breath</td></tr>
+            <tr><td>❄️ <strong>Ice</strong></td><td>Crowd Control, Slows & Frost Armor</td><td>Ice Spike, Frost Step, Glacier, Icicle Volley</td></tr>
+            <tr><td>⚡ <strong>Lightning</strong></td><td>Chain Damage, Teleport & Stuns</td><td>Chain Lightning, Lightning Lance, Charge, Ascension</td></tr>
+            <tr><td>✨ <strong>Holy</strong></td><td>Healing, Buffs & Undead Banishing</td><td>Heal, Fortify, Hallow, Blessing of Life, Sunbeam</td></tr>
+            <tr><td>🎭 <strong>Evocation</strong></td><td>Summons, Utility & Fang Traps</td><td>Summon Vex, Evoker Fangs, Spectral Hammer, Disarm</td></tr>
+            <tr><td>👁️ <strong>Eldritch</strong></td><td>Abyssal Damage & Void Manipulations</td><td>Abyssal Strike, Eldritch Blast, Telekinesis, Void Tentacles</td></tr>
+            <tr><td>🩸 <strong>Blood</strong></td><td>Lifesteal, Sacrificial Buffs & Wither</td><td>Blood Slash, Heartstop, Blood Siphon, Raise Dead</td></tr>
+            <tr><td>🔮 <strong>Ender</strong></td><td>Dimensional Mobility & Rifts</td><td>Teleport, Black Hole, Ender Wave, Magic Missile</td></tr>
+            <tr><td>🌿 <strong>Nature</strong></td><td>Poison, Vine Traps & Regen</td><td>Poison Breath, Vine Trap, Oakskin, Acid Orb</td></tr>
+            <tr><td>⚙️ <strong>Technomancy</strong></td><td>Constructs, Energy Shields & Turrets</td><td>Magic Arrow, Energy Shield, Overclock, Auto-Turret</td></tr>
+            <tr><td>🪨 <strong>Geomancy</strong></td><td>Earth Defense, Boulder Throws & Walls</td><td>Stomp, Earth Wall, Seismic Wave, Boulder Toss</td></tr>
+            <tr><td>🌪️ <strong>Wind</strong></td><td>Knockback, Gust Movement & Levitation</td><td>Wind Slash, Gale Force, Cyclone, Ascend Gust</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- SPELLBOOK TIERS TABLE -->
+      <div class="guide-detail-card">
+        <h3>📖 Spellbook Quality & Tier Classification</h3>
+        <p style="margin-bottom: 12px;">Higher tier spellbooks provide more spell slots, higher max mana pools, and boosted Spell Power multipliers:</p>
+        <table class="guide-table">
+          <thead>
+            <tr>
+              <th style="width: 150px;">Spellbook Tier</th>
+              <th style="width: 110px; text-align: center;">Spell Slots</th>
+              <th style="width: 140px; text-align: center;">Max Mana Boost</th>
+              <th>Special Equipping Bonuses</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Novice / Copper</strong></td><td style="text-align: center;">3–4 Slots</td><td style="text-align: center;">+100 Max Mana</td><td>Starter spellbook for entry-level scroll casting.</td></tr>
+            <tr><td><strong>Apprentice / Iron</strong></td><td style="text-align: center;">5–6 Slots</td><td style="text-align: center;">+150 Max Mana</td><td>+5% Overall Spell Power bonus.</td></tr>
+            <tr><td><strong>Advanced / Gold</strong></td><td style="text-align: center;">7–8 Slots</td><td style="text-align: center;">+200 Max Mana</td><td>+10% Cooldown Reduction.</td></tr>
+            <tr><td><strong>Master / Diamond</strong></td><td style="text-align: center;">9–10 Slots</td><td style="text-align: center;">+300 Max Mana</td><td>+10% Elemental Power for assigned school.</td></tr>
+            <tr><td><strong>Netherite / Dragonskin</strong></td><td style="text-align: center;">12–15 Slots</td><td style="text-align: center;">+400 Max Mana</td><td>+15% All Spell Power & +20% Cooldown Reduction.</td></tr>
+            <tr><td><strong>Unique / Artifact Books</strong></td><td style="text-align: center;">10–15 Slots</td><td style="text-align: center;">+250 to +500 Mana</td><td>Unique passive abilities (e.g. Book of Tempests, Volume of the Deep).</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- SCROLL CRAFTING & INKS TABLE -->
+      <div class="guide-detail-card">
+        <h3>📜 Magic Inks & Scroll Tier Ratings</h3>
+        <p style="margin-bottom: 12px;">Use the Scroll Forge to craft scrolls using paper, focus items, and Ink reagents corresponding to the scroll tier:</p>
+        <table class="guide-table">
+          <thead>
+            <tr>
+              <th style="width: 150px;">Magic Ink Quality</th>
+              <th style="width: 130px; text-align: center;">Scroll Tier Range</th>
+              <th>Required Focus Crafting Reagents</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="tier-pill tier-pill--common">🟩 Common Ink</span></td><td style="text-align: center;">Tier 1 – Tier 2</td><td>Copper Ingot, Arcane Essence, Paper</td></tr>
+            <tr><td><span class="tier-pill tier-pill--uncommon">🟦 Uncommon Ink</span></td><td style="text-align: center;">Tier 3 – Tier 4</td><td>Iron Ingot, Blaze Powder, Lapis Lazuli</td></tr>
+            <tr><td><span class="tier-pill tier-pill--rare">🟪 Rare Ink</span></td><td style="text-align: center;">Tier 5 – Tier 6</td><td>Gold Ingot, Amethyst Shard, Ender Pearl</td></tr>
+            <tr><td><span class="tier-pill tier-pill--epic">🟠 Epic Ink</span></td><td style="text-align: center;">Tier 7 – Tier 8</td><td>Diamond, Nether Quartz, Ghast Tear</td></tr>
+            <tr><td><span class="tier-pill tier-pill--legendary">🔴 Legendary Ink</span></td><td style="text-align: center;">Tier 9 – Tier 10</td><td>Netherite Scrap, Nether Star, Dragon Breath</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- SPELL CASTING HOTKEYS & TIPS -->
+      <div class="guide-detail-card">
+        <h3>💡 Spellcasting Controls & Combat Tips</h3>
+        <div style="background: rgba(147, 83, 211, 0.08); border: 1px solid rgba(147, 83, 211, 0.3); border-radius: 6px; padding: 14px; margin-bottom: 14px;">
+          <h4 style="color: var(--accent-purple); font-size: 0.95rem; margin-bottom: 8px;">🎮 Default Control Keybinds</h4>
+          <ul style="color: var(--text-main); font-size: 0.88rem; line-height: 1.7; margin: 0; padding-left: 20px;">
+            <li><strong>Open Spell Selection Wheel:</strong> Press <code>R</code> (hold to select spell with mouse cursor).</li>
+            <li><strong>Cast Selected Spell:</strong> Press V.</li>
+          </ul>
+        </div>
+
+        <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.25); border-radius: 6px; padding: 14px; display: flex; align-items: flex-start; gap: 12px;">
+          <span style="font-size: 1.3rem;">💡</span>
+          <div style="font-size: 0.86rem; color: var(--accent-gold); line-height: 1.6;">
+            <strong>Archmage Tip:</strong> Wear full Wizard Armor matching your primary magic school (e.g. Pyromancer Armor for Fire) to gain up to <strong>+50% School Spell Power</strong> and massive mana regeneration bonuses!
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
 }
