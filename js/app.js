@@ -945,6 +945,344 @@ function openGuideModal(guide) {
   openModal(contentHTML);
 }
 
+function renderGuideDetailPage(slug) {
+  const container = $('#guide-detail-container');
+  if (!container) return;
+
+  const guide = guidesList.find(g => g.slug === slug || g.id === slug);
+
+  if (slug === 'trading-mechanics' || slug === 'goblin-trader') {
+    container.innerHTML = getGoblinTraderGuideHTML();
+    window.scrollTo(0, 0);
+    return;
+  }
+
+  if (!guide) {
+    container.innerHTML = `
+      <div class="guide-detail-page">
+        <a href="#guides" class="back-to-directory-btn">← Back to Guides Directory</a>
+        <div class="guide-detail-card">
+          <h3>📖 Guide Not Found</h3>
+          <p>The requested guide page could not be located in the database.</p>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  const iconHTML = guide.image
+    ? `<img src="${guide.image}" alt="${guide.name}" style="width: 36px; height: 36px; object-fit: contain;" />`
+    : (guide.emoji || '📖');
+
+  container.innerHTML = `
+    <div class="guide-detail-page">
+      <a href="#guides" class="back-to-directory-btn">← Back to Guides Directory</a>
+
+      <div class="guide-detail-header">
+        <div class="guide-detail-icon">${iconHTML}</div>
+        <div class="guide-detail-title-group">
+          <h1>${guide.name}</h1>
+          <span class="guide-detail-badge">${guide.mod || 'Arcane Universe 4.0'}</span>
+        </div>
+      </div>
+
+      <div class="guide-detail-card">
+        <h3>📌 Overview & Summary</h3>
+        <p>${guide.description}</p>
+      </div>
+
+      <div class="guide-detail-card">
+        <h3>📖 Walkthrough & Instructions</h3>
+        <p>${guide.content || 'Detailed documentation for ' + guide.name + ' is under active development.'}</p>
+      </div>
+    </div>
+  `;
+  window.scrollTo(0, 0);
+}
+
+function getGoblinTraderGuideHTML() {
+  return `
+    <div class="guide-detail-page">
+      <a href="#guides" class="back-to-directory-btn">← Back to Guides Directory</a>
+
+      <div class="guide-detail-header" style="border-left: 4px solid #10B981;">
+        <div class="guide-detail-icon">👺</div>
+        <div class="guide-detail-title-group">
+          <h1>Goblin Traders & Trading Mechanics</h1>
+          <div style="display: flex; gap: 8px; align-items: center; margin-top: 6px;">
+            <span class="trader-badge trader-badge--overworld">🟢 Overworld Goblin Trader</span>
+            <span class="trader-badge trader-badge--nether">🔥 Nether Vein Goblin Trader</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- OVERVIEW CARD -->
+      <div class="guide-detail-card">
+        <h3>👺 Rare Wandering Merchants Overview</h3>
+        <p>
+          Goblin Traders adds two rare wandering merchants to Arcane Universe 4.0:
+          the <strong>🟢 Overworld Goblin Trader</strong> (encountered underground in caves) and the <strong>🔥 Vein Goblin Trader</strong> (encountered in the Nether).
+          Each trader rolls a randomized trade selection offering resources, collectibles, potions, and exclusive <strong>Goblin-Tuned</strong> equipment.
+        </p>
+      </div>
+
+      <!-- RARITY TIERS CARD -->
+      <div class="guide-detail-card">
+        <h3>💰 Trade Rarity Tiers</h3>
+        <p style="margin-bottom: 12px;">Trades are divided into five distinct quality tiers. Traders roll a random selection of offers from these pools:</p>
+        <table class="guide-table">
+          <thead>
+            <tr>
+              <th style="width: 140px;">Tier</th>
+              <th>Quality & Offer Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="tier-pill tier-pill--common">🟩 Common</span></td><td>Basic resources, raw ores, and essential utility items</td></tr>
+            <tr><td><span class="tier-pill tier-pill--uncommon">🟦 Uncommon</span></td><td>Useful materials, gunpowder, sponges, anvils, terracotta, books</td></tr>
+            <tr><td><span class="tier-pill tier-pill--rare">🟪 Rare</span></td><td>Experience bottles, music discs, armor trims, and pottery sherds</td></tr>
+            <tr><td><span class="tier-pill tier-pill--epic">🟠 Epic</span></td><td>Goblin-Tuned Chainmail armor and high-tier alchemy potions</td></tr>
+            <tr><td><span class="tier-pill tier-pill--legendary">🔴 Legendary</span></td><td>Goblin-Tuned Diamond/Netherite gear & Elytra upgrades</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 🟢 OVERWORLD GOBLIN TRADER -->
+      <div class="guide-detail-card" style="border-top: 3px solid #10B981;">
+        <h3 style="color: #10B981;"><span class="trader-badge trader-badge--overworld">🟢 Overworld Goblin Trader Trades</span></h3>
+        <p style="margin-bottom: 14px;">Encountered underground in Overworld caves. Offers resources, music discs, armor trims, potions, and Goblin-Tuned tools.</p>
+
+        <h4 style="color: #10B981; margin-top: 16px; font-size: 0.95rem;">🟩 Common Trades</h4>
+        <table class="guide-table">
+          <thead><tr><th>You Give</th><th>You Receive</th><th style="width: 130px; text-align: center;">Max Trades</th></tr></thead>
+          <tbody>
+            <tr><td>8 Apples</td><td>1 Emerald</td><td style="text-align: center;">24</td></tr>
+            <tr><td>1 Raw Iron</td><td>2 Iron Ingots</td><td style="text-align: center;">30</td></tr>
+            <tr><td>2 Raw Gold</td><td>3 Gold Ingots</td><td style="text-align: center;">30</td></tr>
+            <tr><td>1 Raw Copper</td><td>2 Copper Ingots</td><td style="text-align: center;">30</td></tr>
+            <tr><td>4 Rotten Flesh</td><td>1 Coal</td><td style="text-align: center;">24</td></tr>
+            <tr><td>1 Gravel</td><td>2 Flint</td><td style="text-align: center;">32</td></tr>
+            <tr><td>22–32 Cobblestone</td><td>1 Emerald</td><td style="text-align: center;">128</td></tr>
+          </tbody>
+        </table>
+
+        <h4 style="color: #3B82F6; margin-top: 20px; font-size: 0.95rem;">🟦 Uncommon Trades</h4>
+        <table class="guide-table">
+          <thead><tr><th>You Give</th><th>You Receive</th><th style="width: 130px; text-align: center;">Max Trades</th></tr></thead>
+          <tbody>
+            <tr><td>1 Emerald</td><td>2 Gunpowder</td><td style="text-align: center;">32</td></tr>
+            <tr><td>1 Turtle Egg</td><td>6 Emeralds</td><td style="text-align: center;">—</td></tr>
+            <tr><td>1 Pufferfish Bucket</td><td>8 Emeralds</td><td style="text-align: center;">4</td></tr>
+            <tr><td>8 Emeralds</td><td>1 Sponge</td><td style="text-align: center;">—</td></tr>
+            <tr><td>1 Damaged Anvil + 2 Iron Ingots</td><td>1 Anvil</td><td style="text-align: center;">2</td></tr>
+            <tr><td>1 Chipped Anvil + 1 Iron Ingot</td><td>1 Anvil</td><td style="text-align: center;">2</td></tr>
+            <tr><td>1 Clay</td><td>2 Terracotta</td><td style="text-align: center;">64</td></tr>
+            <tr><td>1 Leather + 2–3 Paper</td><td>2 Books</td><td style="text-align: center;">32</td></tr>
+            <tr><td>2 Amethyst Shards</td><td>1 Emerald</td><td style="text-align: center;">20</td></tr>
+          </tbody>
+        </table>
+
+        <h4 style="color: #A855F7; margin-top: 20px; font-size: 0.95rem;">🟪 Rare Trades — Utility, Discs, Trims & Sherds</h4>
+        <table class="guide-table">
+          <thead><tr><th>Category</th><th>You Give</th><th>You Receive</th><th style="width: 130px; text-align: center;">Max Trades</th></tr></thead>
+          <tbody>
+            <tr><td>Experience</td><td>2–3 Emeralds</td><td>1 Experience Bottle</td><td style="text-align: center;">64</td></tr>
+            <tr><td>Utility</td><td>16 Emeralds + 6–8 Paper</td><td>1 Name Tag</td><td style="text-align: center;">2</td></tr>
+            <tr><td>Blocks</td><td>4 Packed Ice</td><td>1 Blue Ice</td><td style="text-align: center;">64</td></tr>
+          </tbody>
+        </table>
+
+        <!-- MUSIC DISCS TABLE -->
+        <h5 style="color: var(--accent-gold); margin-top: 14px; font-size: 0.88rem;">🎵 Music Discs</h5>
+        <table class="guide-table">
+          <thead><tr><th>Cost (You Give)</th><th>Reward Music Disc</th><th style="width: 130px; text-align: center;">Max Trades</th></tr></thead>
+          <tbody>
+            <tr><td>16–28 Emeralds</td><td>Music Disc 11</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc 13</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Cat</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Blocks</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Far</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Mall</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Mellohi</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Stal</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Strad</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Ward</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Wait</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Otherside</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Relic</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Precipice</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Creator</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Music Disc Creator (Music Box)</td><td style="text-align: center;">1</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ARMOR TRIMS TABLE -->
+        <h5 style="color: var(--accent-gold); margin-top: 14px; font-size: 0.88rem;">🛡️ Armor Trims</h5>
+        <table class="guide-table">
+          <thead><tr><th>Cost (You Give)</th><th>Reward Armor Trim</th><th style="width: 130px; text-align: center;">Max Trades</th></tr></thead>
+          <tbody>
+            <tr><td>16–28 Emeralds</td><td>Wayfinder Armor Trim</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Raiser Armor Trim</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Shaper Armor Trim</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Host Armor Trim</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Ward Armor Trim</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Silence Armor Trim</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Eye Armor Trim</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Bolt Armor Trim</td><td style="text-align: center;">1</td></tr>
+            <tr><td>16–28 Emeralds</td><td>Flow Armor Trim</td><td style="text-align: center;">1</td></tr>
+          </tbody>
+        </table>
+
+        <!-- POTTERY SHERDS TABLE -->
+        <h5 style="color: var(--accent-gold); margin-top: 14px; font-size: 0.88rem;">🏺 Pottery Sherds (1 Brick + 2–4 Emeralds → 1 Sherd)</h5>
+        <table class="guide-table">
+          <thead><tr><th>Cost (You Give)</th><th>Possible Pottery Sherds</th><th style="width: 130px; text-align: center;">Max Trades</th></tr></thead>
+          <tbody>
+            <tr><td>1 Brick + 2–4 Emeralds</td><td>Angler, Archer, Arms Up, Blade, Brewer, Burn, Danger</td><td style="text-align: center;">1</td></tr>
+            <tr><td>1 Brick + 2–4 Emeralds</td><td>Explorer, Flow, Friend, Guster, Heart, Heartbreak, Howl</td><td style="text-align: center;">1</td></tr>
+            <tr><td>1 Brick + 2–4 Emeralds</td><td>Miner, Mourner, Plenty, Prize, Scrape, Sheaf, Shelter, Skull, Snort</td><td style="text-align: center;">1</td></tr>
+          </tbody>
+        </table>
+
+        <!-- EPIC TRADES TABLE -->
+        <h4 style="color: #F97316; margin-top: 20px; font-size: 0.95rem;">🟠 Epic Trades — Goblin-Tuned Chainmail & Potions</h4>
+        <table class="guide-table">
+          <thead><tr><th>You Give</th><th>Reward Item</th><th style="width: 130px; text-align: center;">Max Trades</th><th>Special Attributes</th></tr></thead>
+          <tbody>
+            <tr><td>1–3 Iron Ingots + 6–14 Emeralds</td><td>Goblin-Tuned Chainmail Helmet</td><td style="text-align: center;">1</td><td>Epic rarity, increased durability, custom Goblin modifiers</td></tr>
+            <tr><td>1–3 Iron Ingots + 6–14 Emeralds</td><td>Goblin-Tuned Chainmail Chestplate</td><td style="text-align: center;">1</td><td>Epic rarity, increased durability, custom Goblin modifiers</td></tr>
+            <tr><td>1–3 Iron Ingots + 6–14 Emeralds</td><td>Goblin-Tuned Chainmail Leggings</td><td style="text-align: center;">1</td><td>Epic rarity, increased durability, custom Goblin modifiers</td></tr>
+            <tr><td>1–3 Iron Ingots + 6–14 Emeralds</td><td>Goblin-Tuned Chainmail Boots</td><td style="text-align: center;">1</td><td>Epic rarity, increased durability, custom Goblin modifiers</td></tr>
+            <tr><td>2 Emeralds + 1 Glass Bottle</td><td>Potion of Night Vision / Invisibility</td><td style="text-align: center;">4</td><td>Alchemy potion</td></tr>
+            <tr><td>2 Emeralds + 1 Glass Bottle</td><td>Potion of Leaping / Strong Leaping</td><td style="text-align: center;">4</td><td>Alchemy potion</td></tr>
+            <tr><td>2 Emeralds + 1 Glass Bottle</td><td>Potion of Fire Resistance / Swiftness</td><td style="text-align: center;">4</td><td>Alchemy potion</td></tr>
+            <tr><td>2 Emeralds + 1 Glass Bottle</td><td>Potion of Water Breathing / Healing</td><td style="text-align: center;">4</td><td>Alchemy potion</td></tr>
+            <tr><td>2 Emeralds + 1 Glass Bottle</td><td>Potion of Regeneration / Strength / Slow Falling</td><td style="text-align: center;">4</td><td>Alchemy potion</td></tr>
+          </tbody>
+        </table>
+
+        <!-- LEGENDARY TRADES TABLE -->
+        <h4 style="color: #EF4444; margin-top: 20px; font-size: 0.95rem;">🔴 Legendary Trades — Goblin-Tuned Diamond Tools & Elytra</h4>
+        <table class="guide-table">
+          <thead><tr><th>You Give</th><th>Reward Item</th><th style="width: 130px; text-align: center;">Max Trades</th><th>Item Attributes</th></tr></thead>
+          <tbody>
+            <tr><td>1 Nether Star + 1 Dragon Head</td><td>Goblin-Tuned Diamond Pickaxe</td><td style="text-align: center;">1</td><td>Enhanced durability, custom mining efficiency</td></tr>
+            <tr><td>1 Nether Star + 1 Dragon Head</td><td>Goblin-Tuned Diamond Shovel</td><td style="text-align: center;">1</td><td>Enhanced durability, custom digging efficiency</td></tr>
+            <tr><td>1 Nether Star + 1 Dragon Head</td><td>Goblin-Tuned Diamond Axe</td><td style="text-align: center;">1</td><td>Enhanced durability, custom chopping efficiency</td></tr>
+            <tr><td>1 Nether Star + 1 Dragon Head</td><td>Goblin-Tuned Diamond Hoe</td><td style="text-align: center;">1</td><td>Enhanced durability, custom farming efficiency</td></tr>
+            <tr><td>24–36 Emeralds + 1 Elytra</td><td>Goblin-Tuned Elytra Upgrade</td><td style="text-align: center;">1</td><td>Upgraded flight durability & momentum modifiers</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 🔥 VEIN GOBLIN TRADER -->
+      <div class="guide-detail-card" style="border-top: 3px solid #EF4444;">
+        <h3 style="color: #EF4444;"><span class="trader-badge trader-badge--nether">🔥 Vein Goblin Trader (Nether) Trades</span></h3>
+        <p style="margin-bottom: 14px;">Encountered in the Nether. Sells Nether materials, Totems of Undying, Wither Skulls, and Goblin-Tuned Netherite Armor.</p>
+
+        <h4 style="color: #10B981; margin-top: 16px; font-size: 0.95rem;">🟩 Common Trades</h4>
+        <table class="guide-table">
+          <thead><tr><th>You Give</th><th>You Receive</th><th style="width: 130px; text-align: center;">Max Trades</th></tr></thead>
+          <tbody>
+            <tr><td>8 Carrots</td><td>1 Emerald</td><td style="text-align: center;">16</td></tr>
+            <tr><td>1 Glowstone Block</td><td>4 Glowstone Dust</td><td style="text-align: center;">32</td></tr>
+            <tr><td>48–64 Netherrack</td><td>1 Emerald</td><td style="text-align: center;">64</td></tr>
+            <tr><td>1 Emerald</td><td>2 Nether Wart</td><td style="text-align: center;">—</td></tr>
+          </tbody>
+        </table>
+
+        <h4 style="color: #3B82F6; margin-top: 20px; font-size: 0.95rem;">🟦 Uncommon Trades</h4>
+        <table class="guide-table">
+          <thead><tr><th>You Give</th><th>You Receive</th><th style="width: 130px; text-align: center;">Max Trades</th><th>Special Note</th></tr></thead>
+          <tbody>
+            <tr><td>2 Netherite Ingots</td><td><strong>1 Totem of Undying</strong></td><td style="text-align: center;">—</td><td>Extremely valuable endgame trade!</td></tr>
+            <tr><td>4 Ancient Debris</td><td>5 Netherite Scrap</td><td style="text-align: center;">20</td><td>Bonus scrap conversion</td></tr>
+            <tr><td>1 Nether Wart + 1 Nether Brick</td><td>1 Red Nether Bricks</td><td style="text-align: center;">128</td><td>Decorative Nether block</td></tr>
+            <tr><td>1 Golden Carrot</td><td>2 Emeralds</td><td style="text-align: center;">8</td><td>Currency conversion</td></tr>
+            <tr><td>1 Nether Quartz Ore</td><td>1 Experience Bottle</td><td style="text-align: center;">32</td><td>XP bottle trade</td></tr>
+          </tbody>
+        </table>
+
+        <h4 style="color: #A855F7; margin-top: 20px; font-size: 0.95rem;">🟪 Rare Trades</h4>
+        <table class="guide-table">
+          <thead><tr><th>You Give</th><th>You Receive</th><th style="width: 130px; text-align: center;">Max Trades</th></tr></thead>
+          <tbody>
+            <tr><td>8–24 Golden Carrots</td><td>1 Wither Skeleton Skull</td><td style="text-align: center;">—</td></tr>
+            <tr><td>3–9 Diamonds</td><td>1 Netherite Upgrade Smithing Template</td><td style="text-align: center;">1</td></tr>
+            <tr><td>24–32 Emeralds</td><td>1 Rib Armor Trim</td><td style="text-align: center;">1</td></tr>
+            <tr><td>24–32 Emeralds</td><td>1 Pigstep Music Disc</td><td style="text-align: center;">1</td></tr>
+          </tbody>
+        </table>
+
+        <h4 style="color: #F97316; margin-top: 20px; font-size: 0.95rem;">🟠 Epic Trades — Nether Potions</h4>
+        <table class="guide-table">
+          <thead><tr><th>You Give</th><th>Reward Potion</th><th style="width: 130px; text-align: center;">Max Trades</th></tr></thead>
+          <tbody>
+            <tr><td>2 Emeralds + 1 Glass Bottle</td><td>Potion of Slowness / Strong Slowness</td><td style="text-align: center;">4</td></tr>
+            <tr><td>2 Emeralds + 1 Glass Bottle</td><td>Potion of Harming / Strong Harming</td><td style="text-align: center;">4</td></tr>
+            <tr><td>2 Emeralds + 1 Glass Bottle</td><td>Potion of Poison / Strong / Long Poison</td><td style="text-align: center;">4</td></tr>
+            <tr><td>2 Emeralds + 1 Glass Bottle</td><td>Potion of Weakness / Wind Charged</td><td style="text-align: center;">4</td></tr>
+            <tr><td>2 Emeralds + 1 Glass Bottle</td><td>Potion of Weaving / Oozing / Infested</td><td style="text-align: center;">4</td></tr>
+          </tbody>
+        </table>
+
+        <h4 style="color: #EF4444; margin-top: 20px; font-size: 0.95rem;">🔴 Legendary Trades — Goblin-Tuned Netherite Armor</h4>
+        <table class="guide-table">
+          <thead><tr><th>You Give</th><th>Reward Armor Piece</th><th style="width: 130px; text-align: center;">Max Trades</th><th>Custom Attributes & Bonuses</th></tr></thead>
+          <tbody>
+            <tr><td>2 Nether Stars + 1 Dragon Head</td><td>Goblin-Tuned Netherite Helmet</td><td style="text-align: center;">1</td><td>+Armor, +Armor Toughness, Knockback Resistance</td></tr>
+            <tr><td>2 Nether Stars + 1 Dragon Head</td><td>Goblin-Tuned Netherite Chestplate</td><td style="text-align: center;">1</td><td>+Armor, +Armor Toughness, Knockback Resistance</td></tr>
+            <tr><td>2 Nether Stars + 1 Dragon Head</td><td>Goblin-Tuned Netherite Leggings</td><td style="text-align: center;">1</td><td>+Armor, +Armor Toughness, Movement Speed Bonus</td></tr>
+            <tr><td>2 Nether Stars + 1 Dragon Head</td><td>Goblin-Tuned Netherite Boots</td><td style="text-align: center;">1</td><td>+Step-Height Increase, Fall Damage Reduction</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- ⭐ QUICK COMPARISON REFERENCE TABLE -->
+      <div class="guide-detail-card">
+        <h3>⭐ Quick Reference Comparison Table</h3>
+        <table class="guide-table">
+          <thead>
+            <tr>
+              <th>Feature / Trade Type</th>
+              <th style="text-align: center; color: #10B981;">🟢 Overworld Goblin</th>
+              <th style="text-align: center; color: #EF4444;">🔥 Vein Goblin (Nether)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Dimension Spawn Location</td><td style="text-align: center;">Overworld Caves</td><td style="text-align: center;">The Nether</td></tr>
+            <tr><td>Basic Resource Trades</td><td style="text-align: center;">✅ Yes</td><td style="text-align: center;">✅ Yes</td></tr>
+            <tr><td>Music Discs Offered</td><td style="text-align: center;">✅ 16 Vanilla & Mod Discs</td><td style="text-align: center;">Pigstep Music Disc</td></tr>
+            <tr><td>Armor Trims Offered</td><td style="text-align: center;">✅ 9 Trim Templates</td><td style="text-align: center;">Rib Armor Trim</td></tr>
+            <tr><td>Alchemy Potions</td><td style="text-align: center;">✅ Overworld Potions</td><td style="text-align: center;">✅ Nether/Combat Potions</td></tr>
+            <tr><td>Goblin-Tuned Equipment</td><td style="text-align: center;">✅ Chainmail & Diamond</td><td style="text-align: center;">✅ Netherite Armor</td></tr>
+            <tr><td>Elytra Upgrade Trade</td><td style="text-align: center;">✅ Yes</td><td style="text-align: center;">❌ No</td></tr>
+            <tr><td>Totem of Undying Trade</td><td style="text-align: center;">❌ No</td><td style="text-align: center;">✅ Yes (2 Netherite Ingots)</td></tr>
+            <tr><td>Netherite Materials & Scrap</td><td style="text-align: center;">❌ No</td><td style="text-align: center;">✅ Yes</td></tr>
+            <tr><td>Fights Back When Hit</td><td style="text-align: center;">⚠️ Yes</td><td style="text-align: center;">⚠️ Yes</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- BEHAVIOR & TIPS -->
+      <div class="guide-detail-card">
+        <h3>🧌 Goblin Behavior & Name Tag Preservation</h3>
+        <p style="margin-bottom: 12px; line-height: 1.6;">
+          Goblin Traders wander caves, look at prospective customers, sit down, panic from fire, and avoid water.
+          <strong style="color: #EF4444;">Caution:</strong> Goblins will fight back aggressively if attacked!
+        </p>
+        <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.25); border-radius: 6px; padding: 14px; display: flex; align-items: flex-start; gap: 12px;">
+          <span style="font-size: 1.3rem;">💡</span>
+          <div style="font-size: 0.86rem; color: var(--accent-gold); line-height: 1.6;">
+            <strong>Pro Survival Tip:</strong> Always inspect the entire trade menu before leaving a Goblin Trader.
+            Apply a <strong>Name Tag</strong> to any trader offering rare items (Goblin-Tuned armor, Totems, or Smithing Templates) to prevent them from despawning naturally!
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
 function openFaqModal(faq) {
   if (!faq) return;
   const contentHTML = `
