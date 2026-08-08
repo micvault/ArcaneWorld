@@ -1399,6 +1399,7 @@ function getSpellbookGuideHTML() {
             <span class="trader-badge trader-badge--overworld">✨ Magic & Spellcraft</span>
           </div>
         </div>
+        <a href="https://iron.wiki/" target="_blank" rel="noopener noreferrer" class="btn-wiki" style="margin-left: auto; text-decoration: none; white-space: nowrap;">🌐 Official Wiki (iron.wiki) ➔</a>
       </div>
 
       <!-- OVERVIEW CARD -->
@@ -1561,6 +1562,21 @@ function getSpellbookGuideHTML() {
           <div style="font-size: 0.86rem; color: var(--accent-gold); line-height: 1.6;">
             <strong>Archmage Tip:</strong> Wear full Wizard Armor matching your primary magic school (e.g. Pyromancer Armor for Fire) to gain up to <strong>+50% School Spell Power</strong> and massive mana regeneration bonuses!
           </div>
+        </div>
+      </div>
+
+      <!-- OFFICIAL WIKI EXTERNAL LINK CARD -->
+      <div class="guide-detail-card" style="border-left: 4px solid var(--accent-blue); background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(21, 27, 39, 0.95));">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
+          <div>
+            <h3 style="color: var(--accent-blue); margin-bottom: 4px;">🌐 Official Iron's Spells 'n Spellbooks Wiki</h3>
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin: 0;">
+              Looking for full spell stats, complete armor attributes, developer documentation, or patch changelogs? Visit the official website.
+            </p>
+          </div>
+          <a href="https://iron.wiki/" target="_blank" rel="noopener noreferrer" class="btn-wiki" style="font-size: 0.9rem; padding: 10px 18px; text-decoration: none; white-space: nowrap;">
+            Visit iron.wiki Full Guide ➔
+          </a>
         </div>
       </div>
     </div>
