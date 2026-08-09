@@ -26,7 +26,7 @@
         }
       ],
       "notes": "Atlatitans spawn from Amber Monoliths for a limited period after Luxtructosaurus has been defeated. Tree Stars can lure and breed them; Serene Salad temporarily enables riding.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Atlatitanbox.png/800px-Atlatitanbox.png",
+      "image": "assets/mobs/rendered/alexscaves/atlatitan.png",
       "tags": [
         "dinosaur",
         "neutral",
@@ -57,7 +57,7 @@
         }
       ],
       "notes": "Watch the ceiling. Shooting the winch is an effective way to force a Boundroid onto the ground.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_boundroid_1.png/800px-Mob_boundroid_1.png",
+      "image": "assets/mobs/rendered/alexscaves/boundroid.png",
       "tags": [
         "mechanical",
         "hostile",
@@ -92,7 +92,7 @@
         }
       ],
       "notes": "A Brainiac carrying a Waste Drum can drop the drum when killed. It is immune to Irradiated and acid.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_brainiac_1.png/800px-Mob_brainiac_1.png",
+      "image": "assets/mobs/rendered/alexscaves/brainiac.png",
       "tags": [
         "undead",
         "hostile",
@@ -118,7 +118,7 @@
         }
       ],
       "notes": "Candicorns spawn in herds and can be bred with Candy Canes. Their charge is useful for both travel and combat.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_candicorn_1.png/800px-Mob_candicorn_1.png",
+      "image": "assets/mobs/rendered/alexscaves/candicorn.png",
       "tags": [
         "candy",
         "neutral",
@@ -149,7 +149,7 @@
         }
       ],
       "notes": "Caniacs can damage other hostile mobs while charging, potentially causing them to retaliate against the Caniac.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_caniac_1.png/800px-Mob_caniac_1.png",
+      "image": "assets/mobs/rendered/alexscaves/caniac.png",
       "tags": [
         "candy",
         "hostile",
@@ -174,7 +174,7 @@
         }
       ],
       "notes": "Only small Caramel Cubes can drop Caramel. The puddles are especially dangerous when several cubes are fighting together.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_caramel_cube_1.png/800px-Mob_caramel_cube_1.png",
+      "image": "assets/mobs/rendered/alexscaves/caramel_cube.png",
       "tags": [
         "candy",
         "hostile",
@@ -205,7 +205,7 @@
         }
       ],
       "notes": "Torches and other bright light are an effective way to scare Corrodents away. They can burrow through many blocks.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_corrodent_1.png/800px-Mob_corrodent_1.png",
+      "image": "assets/mobs/rendered/alexscaves/corrodent.png",
       "tags": [
         "burrowing",
         "hostile",
@@ -224,7 +224,7 @@
       "behavior": "A cautious aquatic humanoid that initially stalks outsiders from a distance. It can flee when threatened, use an Ink Bomb when cornered, and participate in Pearl bartering at an Abyssal Altar.",
       "drops": [],
       "notes": "Deep Ones are part of a shared society with Deep One Knights and Mages. Their attitude can change depending on how the player treats them.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_deep_one_1.png/800px-Mob_deep_one_1.png",
+      "image": "assets/mobs/rendered/alexscaves/deep_one.png",
       "tags": [
         "aquatic",
         "neutral",
@@ -243,7 +243,7 @@
       "behavior": "An armored aquatic Deep One that uses a trident or Ortholance in combat. Provoking one can cause nearby Deep Ones, Knights and Mages to retaliate together.",
       "drops": [],
       "notes": "Deep One Knights can barter for combat-focused items including tridents, Ortholances and other equipment.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_deep_one_knight_1.png/800px-Mob_deep_one_knight_1.png",
+      "image": "assets/mobs/rendered/alexscaves/deep_one_knight.png",
       "tags": [
         "aquatic",
         "neutral",
@@ -262,7 +262,7 @@
       "behavior": "A neutral aquatic spellcaster that attacks enemies with ranged water magic. When outside water it can create a bubble-like effect to help it float.",
       "drops": [],
       "notes": "Deep One Mages can barter for magical and valuable items at Abyssal Altars.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_deep_one_mage_1.png/800px-Mob_deep_one_mage_1.png",
+      "image": "assets/mobs/rendered/alexscaves/deep_one_mage.png",
       "tags": [
         "aquatic",
         "neutral",
@@ -288,7 +288,7 @@
         }
       ],
       "notes": "Each additional head increases the merged Ferrouslime's health and damage. They are immune to Magnetizing.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_ferrouslime_1.png/800px-Mob_ferrouslime_1.png",
+      "image": "assets/mobs/rendered/alexscaves/ferrouslime.png",
       "tags": [
         "slime",
         "hostile",
@@ -314,7 +314,7 @@
         }
       ],
       "notes": "Forsaken are created by Underzealot rituals rather than normal spawning. Their sonic attacks are especially dangerous to sound-based creatures.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_forsaken_1.png/800px-Mob_forsaken_1.png",
+      "image": "assets/mobs/rendered/alexscaves/forsaken.png",
       "tags": [
         "miniboss",
         "hostile",
@@ -340,7 +340,7 @@
         }
       ],
       "notes": "The gas cloud applies Irradiated and lasts for a significant time, so avoid attacking Gammaroaches at close range without a plan.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gammaroach_1.png/800px-Mob_gammaroach_1.png",
+      "image": "assets/mobs/rendered/alexscaves/gammaroach.png",
       "tags": [
         "radioactive",
         "neutral",
@@ -365,7 +365,7 @@
         }
       ],
       "notes": "Rare candies deposited by Gingerbread Men can contribute toward creating Gingerbread Armor in a Gingerbarrel. They can also lose limbs when damaged.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gingerbread_man_1.png/800px-Mob_gingerbread_man_1.png",
+      "image": "assets/mobs/rendered/alexscaves/gingerbread_man.png",
       "tags": [
         "candy",
         "neutral",
@@ -391,30 +391,12 @@
         }
       ],
       "notes": "Avoid placing bright lights carelessly in the Forlorn Hollows if you do not want to attract predators to Gloomoths.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gloomoth_1.png/800px-Mob_gloomoth_1.png",
+      "image": "assets/mobs/rendered/alexscaves/gloomoth.png",
       "tags": [
         "passive",
         "flying",
         "light",
         "prey"
-      ]
-    },
-    {
-      "id": "golden-frog",
-      "name": "Golden Frog",
-      "type": "passive",
-      "biomes": [
-        "Primordial Caves"
-      ],
-      "health": 10,
-      "behavior": "A golden-orange frog variant with the same basic behavior as vanilla frogs. Tadpoles that grow up in the Primordial Caves become Golden Frogs.",
-      "drops": [],
-      "notes": "Golden Frogs can eat small magma cubes and produce Carmine Froglights.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_golden_frog_1.png/800px-Mob_golden_frog_1.png",
-      "tags": [
-        "passive",
-        "frog",
-        "variant"
       ]
     },
     {
@@ -434,7 +416,7 @@
         }
       ],
       "notes": "Gossamer Worms cannot survive indefinitely outside water. Bucketed worms do not naturally despawn.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gossamer_worm_1.png/800px-Mob_gossamer_worm_1.png",
+      "image": "assets/mobs/rendered/alexscaves/gossamer_worm.png",
       "tags": [
         "aquatic",
         "passive",
@@ -464,7 +446,7 @@
         }
       ],
       "notes": "Can be bred with Tree Stars. Trampling its eggs provokes nearby Grottoceratops.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_grottoceratops_1.png/800px-Mob_grottoceratops_1.png",
+      "image": "assets/mobs/rendered/alexscaves/grottoceratops.png",
       "tags": [
         "dinosaur",
         "neutral",
@@ -489,7 +471,7 @@
         }
       ],
       "notes": "Two Candy Cane Hooks allow a player to control a ridden Gum Worm. It can burrow through much of the terrain.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gum_worm_1.png/800px-Mob_gum_worm_1.png",
+      "image": "assets/mobs/rendered/alexscaves/gum_worm.png",
       "tags": [
         "candy",
         "neutral",
@@ -520,7 +502,7 @@
         }
       ],
       "notes": "A Tasty Disc Fragment is dropped when a Gumbeeper is killed by a Caniac. Charged Gumbeepers have stronger gumballs and a larger arsenal.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gumbeeper_1.png/800px-Mob_gumbeeper_1.png",
+      "image": "assets/mobs/rendered/alexscaves/gumbeeper.png",
       "tags": [
         "candy",
         "hostile",
@@ -551,7 +533,7 @@
         }
       ],
       "notes": "The Sweetish Fish drop is color-dependent; the wiki notes a bug that can also cause red fish to drop from other colors.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_gummy_bear_1.png/800px-Mob_gummy_bear_1.png",
+      "image": "assets/mobs/rendered/alexscaves/gummy_bear.png",
       "tags": [
         "candy",
         "neutral",
@@ -597,7 +579,7 @@
         }
       ],
       "notes": "Turn off submarine floodlights to avoid attracting Hullbreakers. They are neutral and persist on Peaceful, but can become dangerous when investigating bright targets.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_hullbreaker_1.png/800px-Mob_hullbreaker_1.png",
+      "image": "assets/mobs/rendered/alexscaves/hullbreaker.png",
       "tags": [
         "aquatic",
         "neutral",
@@ -623,7 +605,7 @@
         }
       ],
       "notes": "Lanternfish can be captured with a Water Bucket and cooked for food.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_lanternfish_1.png/800px-Mob_lanternfish_1.png",
+      "image": "assets/mobs/rendered/alexscaves/lanternfish.png",
       "tags": [
         "aquatic",
         "passive",
@@ -668,7 +650,7 @@
         }
       ],
       "notes": "Only three Licowitches can occupy a Licowitch Tower at once. The Sugar Staff is a rare drop.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_licowitch_1.png/800px-Mob_licowitch_1.png",
+      "image": "assets/mobs/rendered/alexscaves/licowitch.png",
       "tags": [
         "candy",
         "hostile",
@@ -695,7 +677,7 @@
         }
       ],
       "notes": "The boss battle changes the surrounding volcanic environment. Its defeat also enables the appearance of living Atlatitans.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_luxtructosaurus_1.png/800px-Mob_luxtructosaurus_1.png",
+      "image": "assets/mobs/rendered/alexscaves/luxtructosaurus.png",
       "tags": [
         "boss",
         "dinosaur",
@@ -721,7 +703,7 @@
         }
       ],
       "notes": "Body blocks are also left behind when it dies, provided mobGriefing allows it. Anvils, stonecutters and magnets can alter its attack damage.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_magnetron_1.png/800px-Mob_magnetron_1.png",
+      "image": "assets/mobs/rendered/alexscaves/magnetron.png",
       "tags": [
         "mechanical",
         "hostile",
@@ -747,7 +729,7 @@
         }
       ],
       "notes": "The chain limits its movement range. If it is killed before detonating, its Depth Charge can be used as an underwater-capable explosive.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_mine_guardian_1.png/800px-Mob_mine_guardian_1.png",
+      "image": "assets/mobs/rendered/alexscaves/mine_guardian.png",
       "tags": [
         "aquatic",
         "hostile",
@@ -773,7 +755,7 @@
         }
       ],
       "notes": "Notors normally do not attack. Avoid letting one scan you if you are trying to stay hidden from Magnetic Cave monsters.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_notor_1.png/800px-Mob_notor_1.png",
+      "image": "assets/mobs/rendered/alexscaves/notor.png",
       "tags": [
         "passive",
         "flying",
@@ -804,7 +786,7 @@
         }
       ],
       "notes": "A Fusion Disc Fragment can drop when a Nucleeper is killed by Tremorzilla's energy beam. Lightning creates a charged variant with a larger explosion.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_nucleeper_1.png/800px-Mob_nucleeper_1.png",
+      "image": "assets/mobs/rendered/alexscaves/nucleeper.png",
       "tags": [
         "hostile",
         "explosive",
@@ -829,7 +811,7 @@
         }
       ],
       "notes": "Radgill is useful for taming Raycats. It is immune to Acid and Irradiated.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_radgill_1.png/800px-Mob_radgill_1.png",
+      "image": "assets/mobs/rendered/alexscaves/radgill.png",
       "tags": [
         "aquatic",
         "passive",
@@ -855,7 +837,7 @@
         }
       ],
       "notes": "Raycats are excellent companions for Toxic Caves exploration because nearby Nucleepers avoid them.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_raycat_1.png/800px-Mob_raycat_1.png",
+      "image": "assets/mobs/rendered/alexscaves/raycat.png",
       "tags": [
         "passive",
         "tameable",
@@ -891,7 +873,7 @@
         }
       ],
       "notes": "Relicheirus can be bred with Tree Stars and produces a large egg.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_relicheirus_1.png/800px-Mob_relicheirus_1.png",
+      "image": "assets/mobs/rendered/alexscaves/relicheirus.png",
       "tags": [
         "dinosaur",
         "neutral",
@@ -917,7 +899,7 @@
         }
       ],
       "notes": "Digesting food produces Muck (11.1%), Pearl (5.56%) or Marine Snow (83.3%) according to the wiki's rounded values.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_sea_pig_1.png/800px-Mob_sea_pig_1.png",
+      "image": "assets/mobs/rendered/alexscaves/sea_pig.png",
       "tags": [
         "aquatic",
         "passive",
@@ -937,7 +919,7 @@
       "behavior": "A flying neutral pterosaur that travels in flocks and can be tamed with Trilocaris Tails. Tamed Subterranodons can be ridden as airborne mounts, though their flight stamina requires periodic landings.",
       "drops": [],
       "notes": "They can be bred with cod and hatch from eggs. A player nearby when eggs hatch can automatically become the hatchling's owner.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_subterranodon_1.png/800px-Mob_subterranodon_1.png",
+      "image": "assets/mobs/rendered/alexscaves/subterranodon.png",
       "tags": [
         "dinosaur",
         "neutral",
@@ -963,7 +945,7 @@
         }
       ],
       "notes": "There are five color variants. When killed while on fire, the fish drops Gelatin instead. They can be captured with Purple Soda buckets.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_sweetish_fish_1.png/800px-Mob_sweetish_fish_1.png",
+      "image": "assets/mobs/rendered/alexscaves/sweetish_fish.png",
       "tags": [
         "candy",
         "aquatic",
@@ -999,7 +981,7 @@
         }
       ],
       "notes": "The floating weapon is a separate entity and can sometimes get caught on blocks while pursuing a target.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_teletor_1.png/800px-Mob_teletor_1.png",
+      "image": "assets/mobs/rendered/alexscaves/teletor.png",
       "tags": [
         "mechanical",
         "hostile",
@@ -1030,7 +1012,7 @@
         }
       ],
       "notes": "Its footsteps can shake the screen and disturb nearby water. It targets Subterranodons, Grottoceratops and Relicheirus.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_tremorsaurus_1.png/800px-Mob_tremorsaurus_1.png",
+      "image": "assets/mobs/rendered/alexscaves/tremorsaurus.png",
       "tags": [
         "dinosaur",
         "hostile",
@@ -1062,7 +1044,7 @@
         }
       ],
       "notes": "It is hatched by exposing a Tremorzilla Egg to a Nuclear Bomb or Nucleeper explosion. Waste Drums can be used to tame it.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_tremorzilla_1.png/800px-Mob_tremorzilla_1.png",
+      "image": "assets/mobs/rendered/alexscaves/tremorzilla.png",
       "tags": [
         "giant",
         "neutral",
@@ -1089,7 +1071,7 @@
         }
       ],
       "notes": "Trilocaris can be bucketed. They are useful as food and as a taming item source for Subterranodons.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_trilocaris_1.png/800px-Mob_trilocaris_1.png",
+      "image": "assets/mobs/rendered/alexscaves/trilocaris.png",
       "tags": [
         "aquatic",
         "neutral",
@@ -1115,7 +1097,7 @@
         }
       ],
       "notes": "Tripodfish can be captured with a Water Bucket and cooked for food.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_tripodfish_1.png/800px-Mob_tripodfish_1.png",
+      "image": "assets/mobs/rendered/alexscaves/tripodfish.png",
       "tags": [
         "aquatic",
         "passive",
@@ -1145,7 +1127,7 @@
         }
       ],
       "notes": "Three or more additional Underzealots must participate in a sacrifice ritual. Underzealots also fear and destroy many light sources.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_underzealot_1.png/800px-Mob_underzealot_1.png",
+      "image": "assets/mobs/rendered/alexscaves/underzealot.png",
       "tags": [
         "cultist",
         "hostile",
@@ -1165,7 +1147,7 @@
       "behavior": "A pack-hunting dinosaur that targets passive animals and nearby players. It can leap at targets, open wooden doors and raid chests for meat and eggs. Elder Vallumraptors lead packs and coordinate attacks.",
       "drops": [],
       "notes": "A wild Vallumraptor can be tamed by letting it steal and eat a Dinosaur Nugget from a chest, then feeding it a Serene Salad while it naps. Tamed ones can enter a stealth-healing state at low health.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_vallumraptor_1.png/800px-Mob_vallumraptor_1.png",
+      "image": "assets/mobs/rendered/alexscaves/vallumraptor.png",
       "tags": [
         "dinosaur",
         "hostile",
@@ -1196,7 +1178,7 @@
         }
       ],
       "notes": "Underzealots can capture Vespers for rituals that create Forsaken.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_vesper_1.png/800px-Mob_vesper_1.png",
+      "image": "assets/mobs/rendered/alexscaves/vesper.png",
       "tags": [
         "flying",
         "hostile",
@@ -1227,7 +1209,7 @@
         }
       ],
       "notes": "Watchers are created by rituals rather than normal spawning. Their detection range can reach 256 blocks.",
-      "image": "https://alexscaves.wiki.gg/images/thumb/Mob_watcher_1.png/800px-Mob_watcher_1.png",
+      "image": "assets/mobs/rendered/alexscaves/watcher.png",
       "tags": [
         "ritual",
         "hostile",

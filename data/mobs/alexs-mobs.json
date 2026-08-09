@@ -15,7 +15,7 @@
       "behavior": "Alligator Snapping Turtle is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/a7/Alligator_Snapping_Turtle.png",
+      "image": "assets/mobs/rendered/alexsmobs/alligator_snapping_turtle.png",
       "tags": [
         "passive"
       ]
@@ -43,7 +43,7 @@
         }
       ],
       "notes": "Will actively chase prey in rivers. Watch deep jungle waters.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/a7/Green_Anaconda.png",
+      "image": "assets/mobs/rendered/alexsmobs/anaconda.png",
       "tags": [
         "aquatic",
         "ambush",
@@ -61,7 +61,7 @@
       "behavior": "Anteater is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/5/5b/Anteater.png",
+      "image": "assets/mobs/rendered/alexsmobs/anteater.png",
       "tags": [
         "passive"
       ]
@@ -84,7 +84,7 @@
         }
       ],
       "notes": "Tamed eagles can scout ahead when commanded.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/4c/Bald_Eagle.png",
+      "image": "assets/mobs/rendered/alexsmobs/bald_eagle.png",
       "tags": [
         "flyable",
         "tameable",
@@ -109,7 +109,7 @@
         }
       ],
       "notes": "Farming them is a great passive slime source.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/c/c2/Banana_Slug_1.png",
+      "image": "assets/mobs/rendered/alexsmobs/banana_slug.png",
       "tags": [
         "passive"
       ]
@@ -125,7 +125,7 @@
       "behavior": "Bison is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/f/f6/Bison.png",
+      "image": "assets/mobs/rendered/alexsmobs/bison.png",
       "tags": [
         "passive"
       ]
@@ -147,7 +147,7 @@
         }
       ],
       "notes": "Keep them in a bucket of deep sea water to maintain their shape.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/b/bc/Blobfish_Mob.png",
+      "image": "assets/mobs/rendered/alexsmobs/blobfish.png",
       "tags": [
         "passive",
         "aquatic"
@@ -164,7 +164,7 @@
       "behavior": "Chirps in tree canopies. Flees from footsteps.",
       "drops": [],
       "notes": "Good atmosphere mob.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/87/Blue_Jay.png",
+      "image": "assets/mobs/rendered/alexsmobs/blue_jay.png",
       "tags": [
         "passive",
         "flying"
@@ -187,7 +187,7 @@
         }
       ],
       "notes": "Stay away from lava margins in the Nether. Fire resistance helps.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/46/Bone_Serpent.png",
+      "image": "assets/mobs/rendered/alexsmobs/bone_serpent.png",
       "tags": [
         "hostile",
         "nether",
@@ -205,7 +205,7 @@
       "behavior": "Bunfungus is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/4e/Bunfungus.png",
+      "image": "assets/mobs/rendered/alexsmobs/bunfungus.png",
       "tags": [
         "passive"
       ]
@@ -227,7 +227,7 @@
         }
       ],
       "notes": "Highly protective of their calves.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/07/Cachalot_Whale.png",
+      "image": "assets/mobs/rendered/alexsmobs/cachalot_whale.png",
       "tags": [
         "neutral",
         "aquatic"
@@ -244,7 +244,7 @@
       "behavior": "Caiman is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/72/Caiman.png",
+      "image": "assets/mobs/rendered/alexsmobs/caiman.png",
       "tags": [
         "tameable",
         "passive"
@@ -261,7 +261,7 @@
       "behavior": "Capuchin Monkey is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/36/Capuchin_Monkey.png",
+      "image": "assets/mobs/rendered/alexsmobs/capuchin_monkey.png",
       "tags": [
         "tameable",
         "passive"
@@ -285,7 +285,7 @@
         }
       ],
       "notes": "Cooked catfish is a very solid early-game food option.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/2/29/Small_Catfish.png",
+      "image": "assets/mobs/rendered/alexsmobs/catfish.png",
       "tags": [
         "passive",
         "aquatic"
@@ -326,7 +326,7 @@
       "behavior": "Survives almost anything. Can breed with rotten flesh. Plays maracas if given them.",
       "drops": [],
       "notes": "Immune to poison and wither status effects.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/d9/Cockroach.png",
+      "image": "assets/mobs/rendered/alexsmobs/cockroach.png",
       "tags": [
         "passive",
         "insect"
@@ -349,7 +349,7 @@
         }
       ],
       "notes": "Glows in the dark, lighting deep ocean trenches naturally.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/92/Blue_Comb_Jelly.png",
+      "image": "assets/mobs/rendered/alexsmobs/comb_jelly.png",
       "tags": [
         "passive",
         "aquatic"
@@ -366,7 +366,7 @@
       "behavior": "Cosmaw is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/6/63/Cosmaw.png",
+      "image": "assets/mobs/rendered/alexsmobs/cosmaw.png",
       "tags": [
         "tameable",
         "passive"
@@ -389,7 +389,7 @@
         }
       ],
       "notes": "Can be caught in water buckets. Useful for decorating sky aquariums.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/01/Cosmic_Cod_Mob.png",
+      "image": "assets/mobs/rendered/alexsmobs/cosmic_cod.png",
       "tags": [
         "passive",
         "end"
@@ -412,7 +412,7 @@
         }
       ],
       "notes": "Use a shield to prevent them from landing on you.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/75/Crimson_Mosquito.png",
+      "image": "assets/mobs/rendered/alexsmobs/crimson_mosquito.png",
       "tags": [
         "hostile",
         "nether",
@@ -437,7 +437,7 @@
         }
       ],
       "notes": "Fight them on land where they are slower and have poor turning circles. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/d6/Crocodile.png",
+      "image": "assets/mobs/rendered/alexsmobs/crocodile.png",
       "tags": [
         "hostile",
         "aquatic",
@@ -463,7 +463,7 @@
         }
       ],
       "notes": "Tamed crows can harvest crops automatically in a small radius.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/f/fa/Crow.png",
+      "image": "assets/mobs/rendered/alexsmobs/crow.png",
       "tags": [
         "helper",
         "tameable",
@@ -481,7 +481,7 @@
       "behavior": "Devil's Hole Pupfish is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/2/21/Devils_Hole_Pupfish.png",
+      "image": "assets/mobs/rendered/alexsmobs/devils_hole_pupfish.png",
       "tags": [
         "passive"
       ]
@@ -497,7 +497,7 @@
       "behavior": "Dropbear is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/33/Dropbear.png",
+      "image": "assets/mobs/rendered/alexsmobs/dropbear.png",
       "tags": [
         "passive"
       ]
@@ -520,7 +520,7 @@
         }
       ],
       "notes": "Excellent transport mount for long overland trading trips. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/76/Female_Elephant.png",
+      "image": "assets/mobs/rendered/alexsmobs/elephant.png",
       "tags": [
         "neutral",
         "mountable",
@@ -538,7 +538,7 @@
       "behavior": "Emu is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/7b/Emu_1.png",
+      "image": "assets/mobs/rendered/alexsmobs/emu.png",
       "tags": [
         "passive"
       ]
@@ -560,7 +560,7 @@
         }
       ],
       "notes": "Excellent air transport in the End before obtaining Elytra. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/e/e8/Endergrade.png",
+      "image": "assets/mobs/rendered/alexsmobs/endergrade.png",
       "tags": [
         "neutral",
         "end",
@@ -580,7 +580,7 @@
       "behavior": "Enderiophage is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/d4/Enderiophage.png",
+      "image": "assets/mobs/rendered/alexsmobs/enderiophage.png",
       "tags": [
         "passive"
       ]
@@ -602,7 +602,7 @@
         }
       ],
       "notes": "Keep them pushed back with knockback weapons.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/6/6e/Farseer.png",
+      "image": "assets/mobs/rendered/alexsmobs/farseer.png",
       "tags": [
         "hostile",
         "end"
@@ -626,7 +626,7 @@
         }
       ],
       "notes": "Can be placed in custom flower pots to decorate bases. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/ad/Flutter.png",
+      "image": "assets/mobs/rendered/alexsmobs/flutter.png",
       "tags": [
         "passive",
         "flower",
@@ -644,7 +644,7 @@
       "behavior": "Annoying insect that buzzes around animals and waste. Can be bred with rotten flesh.",
       "drops": [],
       "notes": "Can be used to catch spiders or breed other animals.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/0c/Fly.png",
+      "image": "assets/mobs/rendered/alexsmobs/fly.png",
       "tags": [
         "passive",
         "flying",
@@ -662,7 +662,7 @@
       "behavior": "Flying Fish is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/b/bc/Flying_Fish.png",
+      "image": "assets/mobs/rendered/alexsmobs/flying_fish.png",
       "tags": [
         "passive"
       ]
@@ -678,7 +678,7 @@
       "behavior": "Frilled Shark is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/af/Frilled_Shark.png",
+      "image": "assets/mobs/rendered/alexsmobs/frilled_shark.png",
       "tags": [
         "passive"
       ]
@@ -701,7 +701,7 @@
         }
       ],
       "notes": "Stay indoors during blizzards. They track targets by heat signatures.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/4a/Spiked_Froststalker.png",
+      "image": "assets/mobs/rendered/alexsmobs/froststalker.png",
       "tags": [
         "hostile",
         "cold"
@@ -725,7 +725,7 @@
         }
       ],
       "notes": "Good early game food source on savannas.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/4a/Gazelle.png",
+      "image": "assets/mobs/rendered/alexsmobs/gazelle.png",
       "tags": [
         "passive"
       ]
@@ -741,7 +741,7 @@
       "behavior": "Neutral monkey. Grooms pack members. Flashes teeth if approached too fast.",
       "drops": [],
       "notes": "Walk slowly near them to avoid warning signs.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/3e/Gelada_Monkey.png",
+      "image": "assets/mobs/rendered/alexsmobs/gelada_monkey.png",
       "tags": [
         "neutral"
       ]
@@ -763,7 +763,7 @@
         }
       ],
       "notes": "Usually spawns deep below sea levels.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/72/Giant_Squid.png",
+      "image": "assets/mobs/rendered/alexsmobs/giant_squid.png",
       "tags": [
         "neutral",
         "aquatic"
@@ -786,7 +786,7 @@
         }
       ],
       "notes": "Tamed gorillas protect their owner and throw heavy rocks at targets.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/84/Gorilla.png",
+      "image": "assets/mobs/rendered/alexsmobs/gorilla.png",
       "tags": [
         "neutral",
         "tameable"
@@ -810,7 +810,7 @@
         }
       ],
       "notes": "Can be ridden if equipped with a saddle once tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/84/Grizzly_Bear.png",
+      "image": "assets/mobs/rendered/alexsmobs/grizzly_bear.png",
       "tags": [
         "combat",
         "mountable",
@@ -829,7 +829,7 @@
       "behavior": "Guster is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/a4/Guster.png",
+      "image": "assets/mobs/rendered/alexsmobs/guster.png",
       "tags": [
         "passive"
       ]
@@ -852,7 +852,7 @@
         }
       ],
       "notes": "Safe to swim with unless you take damage, which triggers their aggro.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/4/4f/Hammerhead_Shark.png",
+      "image": "assets/mobs/rendered/alexsmobs/hammerhead_shark.png",
       "tags": [
         "neutral",
         "aquatic"
@@ -869,7 +869,7 @@
       "behavior": "Pollinates flowers. Sits on player shoulder if fed sugar water.",
       "drops": [],
       "notes": "Provides speed boost on shoulder. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/32/Hummingbird_1.png",
+      "image": "assets/mobs/rendered/alexsmobs/hummingbird.png",
       "tags": [
         "passive",
         "flying",
@@ -887,7 +887,7 @@
       "behavior": "Jerboa is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/7a/Jerboa.png",
+      "image": "assets/mobs/rendered/alexsmobs/jerboa.png",
       "tags": [
         "passive"
       ]
@@ -909,7 +909,7 @@
         }
       ],
       "notes": "Feed them carrots to breed. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/5/56/Kangaroo.png",
+      "image": "assets/mobs/rendered/alexsmobs/kangaroo.png",
       "tags": [
         "neutral",
         "tameable"
@@ -938,7 +938,7 @@
         }
       ],
       "notes": "Venom persists for 30 seconds. Carry Antidote if farming these. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/93/Komodo_Dragon.png",
+      "image": "assets/mobs/rendered/alexsmobs/komodo_dragon.png",
       "tags": [
         "venomous",
         "hostile",
@@ -956,7 +956,7 @@
       "behavior": "Laviathan is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/f/fa/Laviathan.png",
+      "image": "assets/mobs/rendered/alexsmobs/laviathan.png",
       "tags": [
         "tameable",
         "passive"
@@ -974,7 +974,7 @@
       "behavior": "Hunts leaves to grow fungus in nests. Neutral unless hive is attacked.",
       "drops": [],
       "notes": "Can be used to farm mushroom blocks easily by leading them to leaves.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/04/Leafcutter_Ant.png",
+      "image": "assets/mobs/rendered/alexsmobs/leafcutter_ant.png",
       "tags": [
         "neutral",
         "hive"
@@ -998,7 +998,7 @@
         }
       ],
       "notes": "Lobster tail can be cooked for high saturation food.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/9f/Lobster.png",
+      "image": "assets/mobs/rendered/alexsmobs/lobster.png",
       "tags": [
         "passive",
         "aquatic"
@@ -1015,7 +1015,7 @@
       "behavior": "Long-legged canid. Neutral. Hunts small rodents at night.",
       "drops": [],
       "notes": "Will protect you if tamed with bones.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/f/f9/Maned_Wolf.png",
+      "image": "assets/mobs/rendered/alexsmobs/maned_wolf.png",
       "tags": [
         "neutral"
       ]
@@ -1031,7 +1031,7 @@
       "behavior": "Mantis Shrimp is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/b/b2/Green_Mantis_Shrimp_1.png",
+      "image": "assets/mobs/rendered/alexsmobs/mantis_shrimp.png",
       "tags": [
         "tameable",
         "passive"
@@ -1048,7 +1048,7 @@
       "behavior": "Mimic Octopus is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/84/Mimic_Octopus.png",
+      "image": "assets/mobs/rendered/alexsmobs/mimic_octopus.png",
       "tags": [
         "tameable",
         "passive"
@@ -1071,7 +1071,7 @@
         }
       ],
       "notes": "Hold an empty hand or a weak block to counter their copy ability.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/df/Mimicube.png",
+      "image": "assets/mobs/rendered/alexsmobs/mimicube.png",
       "tags": [
         "hostile",
         "end",
@@ -1101,7 +1101,7 @@
         }
       ],
       "notes": "Can be bred with dandelions.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/78/Antlered_Moose.png",
+      "image": "assets/mobs/rendered/alexsmobs/moose.png",
       "tags": [
         "neutral",
         "cold"
@@ -1118,7 +1118,7 @@
       "behavior": "Amphibious fish. Neutral. Can hop on land and swim.",
       "drops": [],
       "notes": "Often sunbathes on mud blocks. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/e/e3/Mudskipper.png",
+      "image": "assets/mobs/rendered/alexsmobs/mudskipper.png",
       "tags": [
         "neutral",
         "aquatic",
@@ -1142,7 +1142,7 @@
         }
       ],
       "notes": "Regenerates mushrooms on back. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/73/Mungus.png",
+      "image": "assets/mobs/rendered/alexsmobs/mungus.png",
       "tags": [
         "passive",
         "mushroom",
@@ -1161,7 +1161,7 @@
       "behavior": "Murmur is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/c/c2/Murmur.png",
+      "image": "assets/mobs/rendered/alexsmobs/murmur.png",
       "tags": [
         "passive"
       ]
@@ -1184,7 +1184,7 @@
         }
       ],
       "notes": "パックハンター. Avoid swimming near them in freezing waters.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/c/c9/Orca_0.png",
+      "image": "assets/mobs/rendered/alexsmobs/orca.png",
       "tags": [
         "neutral",
         "aquatic",
@@ -1209,7 +1209,7 @@
         }
       ],
       "notes": "Helpful early-game pet to find hidden ores. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/5/5d/Platypus.png",
+      "image": "assets/mobs/rendered/alexsmobs/platypus.png",
       "tags": [
         "aquatic",
         "tameable",
@@ -1228,7 +1228,7 @@
       "behavior": "Rare bird. Blends with logs. Neutral. Emits spooky call at night.",
       "drops": [],
       "notes": "Excellent camouflaging animal.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/38/Potoo.png",
+      "image": "assets/mobs/rendered/alexsmobs/potoo.png",
       "tags": [
         "neutral",
         "flying"
@@ -1252,7 +1252,7 @@
         }
       ],
       "notes": "Keep your chests locked or closed, or keep a tamed dog nearby to scare them.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/7c/Raccoon.png",
+      "image": "assets/mobs/rendered/alexsmobs/raccoon.png",
       "tags": [
         "passive",
         "tameable"
@@ -1270,7 +1270,7 @@
       "behavior": "Squeaks when it rains. Sits on lilypads.",
       "drops": [],
       "notes": "Puff up to double size if threatened.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/89/Cream_Rain_Frog.png",
+      "image": "assets/mobs/rendered/alexsmobs/rain_frog.png",
       "tags": [
         "passive"
       ]
@@ -1293,7 +1293,7 @@
         }
       ],
       "notes": "Listen for the rattling sound. Stay away to avoid the venom.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/6/6c/Rattlesnake.png",
+      "image": "assets/mobs/rendered/alexsmobs/rattlesnake.png",
       "tags": [
         "hostile",
         "desert",
@@ -1317,7 +1317,7 @@
         }
       ],
       "notes": "Bait their charge into hard blocks to stun them, which is the only way to obtain their horn safely without killing them.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/33/Rhinoceros.png",
+      "image": "assets/mobs/rendered/alexsmobs/rhinoceros.png",
       "tags": [
         "neutral"
       ]
@@ -1340,7 +1340,7 @@
         }
       ],
       "notes": "Hard to catch. Useful benchmark for speed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/05/Roadrunner.png",
+      "image": "assets/mobs/rendered/alexsmobs/roadrunner.png",
       "tags": [
         "fast",
         "passive"
@@ -1364,7 +1364,7 @@
         }
       ],
       "notes": "Dodge the roll. Once they hit a block, they fall on their back and are vulnerable.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/ab/Rocky_Roller.png",
+      "image": "assets/mobs/rendered/alexsmobs/rocky_roller.png",
       "tags": [
         "hostile"
       ]
@@ -1380,7 +1380,7 @@
       "behavior": "Sea Bear is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/6/60/Sea_Bear.png",
+      "image": "assets/mobs/rendered/alexsmobs/sea_bear.png",
       "tags": [
         "passive"
       ]
@@ -1403,7 +1403,7 @@
         }
       ],
       "notes": "Keep food tucked away in your inventory to prevent thefts.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/9a/Seagull.png",
+      "image": "assets/mobs/rendered/alexsmobs/seagull.png",
       "tags": [
         "passive",
         "flying"
@@ -1427,7 +1427,7 @@
         }
       ],
       "notes": "Seals will occasionally bring you gifts from underwater.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/8/8e/Seal.png",
+      "image": "assets/mobs/rendered/alexsmobs/seal.png",
       "tags": [
         "passive",
         "aquatic",
@@ -1451,7 +1451,7 @@
         }
       ],
       "notes": "Useful protector near your swamp bases to keep crocodiles clear.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/96/Shoebill.png",
+      "image": "assets/mobs/rendered/alexsmobs/shoebill.png",
       "tags": [
         "neutral",
         "aquatic"
@@ -1474,7 +1474,7 @@
         }
       ],
       "notes": "Their charges can knock you back significantly. Use shields to stun them.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/2/28/Skelewag.png",
+      "image": "assets/mobs/rendered/alexsmobs/skelewag.png",
       "tags": [
         "hostile",
         "aquatic"
@@ -1497,7 +1497,7 @@
         }
       ],
       "notes": "Kill them quietly.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/ad/Skreecher.png",
+      "image": "assets/mobs/rendered/alexsmobs/skreecher.png",
       "tags": [
         "hostile",
         "caves"
@@ -1514,7 +1514,7 @@
       "behavior": "Skunk is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/7/79/Skunk.png",
+      "image": "assets/mobs/rendered/alexsmobs/skunk.png",
       "tags": [
         "passive"
       ]
@@ -1536,7 +1536,7 @@
         }
       ],
       "notes": "Very agile climber.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/2/24/Snow_Leopard.png",
+      "image": "assets/mobs/rendered/alexsmobs/snow_leopard.png",
       "tags": [
         "passive",
         "cold"
@@ -1559,7 +1559,7 @@
         }
       ],
       "notes": "They are attracted to souls. Keep torches or bright lights around to minimize their aggression.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/d7/Soul_Vulture.png",
+      "image": "assets/mobs/rendered/alexsmobs/soul_vulture.png",
       "tags": [
         "hostile",
         "nether",
@@ -1577,7 +1577,7 @@
       "behavior": "Spectre is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/90/Spectre.png",
+      "image": "assets/mobs/rendered/alexsmobs/spectre.png",
       "tags": [
         "passive"
       ]
@@ -1593,7 +1593,7 @@
       "behavior": "Straddler is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/c/cd/Straddler.png",
+      "image": "assets/mobs/rendered/alexsmobs/straddler.png",
       "tags": [
         "passive"
       ]
@@ -1609,7 +1609,7 @@
       "behavior": "Stradpole is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/5/50/Stradpole.png",
+      "image": "assets/mobs/rendered/alexsmobs/stradpole.png",
       "tags": [
         "passive"
       ]
@@ -1626,7 +1626,7 @@
       "behavior": "Glides between trees. Tameable with sweet berries. Sits on shoulder.",
       "drops": [],
       "notes": "Prevents fall damage if sitting on your shoulder. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/b/b2/Sugar_Glider.png",
+      "image": "assets/mobs/rendered/alexsmobs/sugar_glider.png",
       "tags": [
         "passive",
         "tameable"
@@ -1649,7 +1649,7 @@
         }
       ],
       "notes": "Follow them to get slow falling when navigating steep mountain peaks.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/6/66/Sunbird.png",
+      "image": "assets/mobs/rendered/alexsmobs/sunbird.png",
       "tags": [
         "passive",
         "flying",
@@ -1674,7 +1674,7 @@
         }
       ],
       "notes": "Paralysis freezes your movement completely for 5 seconds. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/08/Tarantula_Hawk.png",
+      "image": "assets/mobs/rendered/alexsmobs/tarantula_hawk.png",
       "tags": [
         "venomous",
         "flying",
@@ -1693,7 +1693,7 @@
       "behavior": "Tasmanian Devil is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/a8/Tasmanian_Devil.png",
+      "image": "assets/mobs/rendered/alexsmobs/tasmanian_devil.png",
       "tags": [
         "passive"
       ]
@@ -1715,7 +1715,7 @@
         }
       ],
       "notes": "Often found in muddy banks.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/9/94/Terrapin.png",
+      "image": "assets/mobs/rendered/alexsmobs/terrapin.png",
       "tags": [
         "hostile",
         "aquatic"
@@ -1739,7 +1739,7 @@
         }
       ],
       "notes": "Very stealthy. Listen for rustling leaves in jungle brush.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/ae/Tiger.png",
+      "image": "assets/mobs/rendered/alexsmobs/tiger.png",
       "tags": [
         "hostile",
         "ambush"
@@ -1756,7 +1756,7 @@
       "behavior": "Toucan is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/0/03/Toucan_1.png",
+      "image": "assets/mobs/rendered/alexsmobs/toucan.png",
       "tags": [
         "passive"
       ]
@@ -1773,7 +1773,7 @@
       "behavior": "Passive, aquatic mobs that die if left on land for too long. Intimidates Crimson Mosquitoes, causing them to fly away.",
       "drops": [],
       "notes": "Can be collected using a Water Bucket. Can be bred using Carrots.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/1/16/Triops.png",
+      "image": "assets/mobs/rendered/alexsmobs/triops.png",
       "tags": [
         "passive",
         "breedable",
@@ -1791,7 +1791,7 @@
       "behavior": "Tusklin is a creature added by Alex's Mobs.",
       "drops": [],
       "notes": "",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/1/18/Tusklin.png",
+      "image": "assets/mobs/rendered/alexsmobs/tusklin.png",
       "tags": [
         "passive"
       ]
@@ -1813,7 +1813,7 @@
         }
       ],
       "notes": "Can only be damaged by magic, such as Splash Potions. Reveals hidden ores in the walls of the mineshaft when active.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/a/a8/Underminer.png",
+      "image": "assets/mobs/rendered/alexsmobs/underminer.png",
       "tags": [
         "neutral"
       ]
@@ -1840,7 +1840,7 @@
         }
       ],
       "notes": "Bring slow falling potions. The worm can hit you even if you are falling in the void.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/d/d8/Void_Worm.png",
+      "image": "assets/mobs/rendered/alexsmobs/void_worm.png",
       "tags": [
         "boss",
         "end",
@@ -1864,7 +1864,7 @@
         }
       ],
       "notes": "Shield its melee rush to survive. Use ranged combat.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/3/3b/Warped_Mosco.png",
+      "image": "assets/mobs/rendered/alexsmobs/warped_mosco.png",
       "tags": [
         "boss",
         "nether",
@@ -1888,7 +1888,7 @@
         }
       ],
       "notes": "Useful for clearing out Nether mobs near your base passively. Can be tamed.",
-      "image": "https://static.wikia.nocookie.net/alexs-mobs-unofficial/images/5/51/Warped_Toad.png",
+      "image": "assets/mobs/rendered/alexsmobs/warped_toad.png",
       "tags": [
         "nether",
         "tameable",

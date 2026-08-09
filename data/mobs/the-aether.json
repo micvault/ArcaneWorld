@@ -21,7 +21,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a passive mob. Known for resting on players' heads and slowing falls while carried.",
-      "image": "https://aether.wiki.gg/images/thumb/A1_Aerbunny_Modern.png/150px-A1_Aerbunny_Modern.png?adfa3e",
+      "image": "assets/mobs/rendered/aether/aerbunny.png",
       "tags": [
         "passive",
         "aether",
@@ -39,7 +39,7 @@
       "behavior": "Massive passive creature that drifts through the Aether sky and does not attack players.",
       "drops": [],
       "notes": "Listed by the Aether wiki as a passive mob. More of an ambient sky giant than a combat target.",
-      "image": "https://aether.wiki.gg/images/Aerwhale_Render.png",
+      "image": "assets/mobs/rendered/aether/aerwhale.png",
       "tags": [
         "passive",
         "aether",
@@ -69,7 +69,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a passive mob. Can be saddled and ridden in classic Aether gameplay.",
-      "image": "https://aether.wiki.gg/images/Flying_Cow_Still_Render.png",
+      "image": "assets/mobs/rendered/aether/flying_cow.png",
       "tags": [
         "passive",
         "aether",
@@ -99,7 +99,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a passive mob. Moas are a signature Aether mount, with variants that differ in jump and flight capability.",
-      "image": "https://aether.wiki.gg/images/Modern_Blue_Moa.png",
+      "image": "assets/mobs/rendered/aether/moa.png",
       "tags": [
         "passive",
         "aether",
@@ -124,7 +124,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a passive mob. A familiar pig-like creature adapted for the sky dimension.",
-      "image": "https://aether.wiki.gg/images/Phyg_Still_Render.png",
+      "image": "assets/mobs/rendered/aether/phyg.png",
       "tags": [
         "passive",
         "aether",
@@ -154,7 +154,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a passive mob. Functions as the Aether's sheep-like livestock.",
-      "image": "https://aether.wiki.gg/images/thumb/Sheepuff_Render.png/150px-Sheepuff_Render.png?67e9a4",
+      "image": "assets/mobs/rendered/aether/sheepuff.png",
       "tags": [
         "passive",
         "aether",
@@ -172,7 +172,7 @@
       "behavior": "Neutral air entity that moves like a small wind current and can disrupt nearby players or mobs.",
       "drops": [],
       "notes": "Listed by the Aether wiki as a neutral mob. The linked detail page is currently a placeholder, so stats are conservative.",
-      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/a/ad/Hostile_Whirlwind.jpg/revision/latest/scale-to-width-down/1000?cb=20180126123321",
+      "image": "assets/mobs/rendered/aether/whirlwind.png",
       "tags": [
         "neutral",
         "aether",
@@ -196,7 +196,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a neutral mob. Valkyries are tied to Silver Dungeon progression and the Valkyrie Queen encounter.",
-      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/d/d5/Valkyrie.png/revision/latest?cb=20180126123535",
+      "image": "assets/mobs/rendered/aether/valkyrie.png",
       "tags": [
         "neutral",
         "aether",
@@ -220,7 +220,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a hostile mob. Keep distance to avoid poison pressure.",
-      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/c/c4/Display_Aechor_Plant.png/revision/latest/scale-to-width-down/150?cb=20180811193651",
+      "image": "assets/mobs/rendered/aether/aechor_plant.png",
       "tags": [
         "hostile",
         "aether",
@@ -245,7 +245,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a hostile mob. Blue Swets are the common hostile Swet variant.",
-      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/5/5d/Display_Swet.png/revision/latest/scale-to-width-down/150?cb=20180227174641",
+      "image": "assets/mobs/rendered/aether/blue_swet.png",
       "tags": [
         "hostile",
         "aether",
@@ -274,7 +274,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a hostile mob. Treat it like a rarer, more valuable Swet encounter.",
-      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/5/5d/Display_Swet.png/revision/latest/scale-to-width-down/150?cb=20180227174641",
+      "image": "assets/mobs/rendered/aether/golden_swet.png",
       "tags": [
         "hostile",
         "aether",
@@ -299,7 +299,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a hostile mob. Separate from similarly named creatures in other mods.",
-      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/0/04/Display_Cockatrice.png/revision/latest/scale-to-width-down/150?cb=20180811193742",
+      "image": "assets/mobs/rendered/aether/cockatrice.png",
       "tags": [
         "hostile",
         "aether",
@@ -317,7 +317,7 @@
       "behavior": "Hostile wind entity that attacks players and disrupts movement.",
       "drops": [],
       "notes": "Listed by the Aether wiki as a hostile mob. The linked detail page is currently a placeholder, so stats are conservative.",
-      "image": "https://static.wikia.nocookie.net/aethermod/images/a/ad/Hostile_Whirlwind.jpg/revision/latest/scale-to-width-down/1000?cb=20110904224939",
+      "image": "assets/mobs/rendered/aether/evil_whirlwind.png",
       "tags": [
         "hostile",
         "aether",
@@ -341,7 +341,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a hostile mob. Dangerous near island edges because knockback can send players into the void.",
-      "image": "https://aether.wiki.gg/images/A1_Zephyr_Modern.png",
+      "image": "assets/mobs/rendered/aether/zephyr.png",
       "tags": [
         "hostile",
         "aether",
@@ -360,7 +360,7 @@
       "behavior": "Hostile dungeon guardian that attacks intruders inside Bronze Dungeons.",
       "drops": [],
       "notes": "Listed by the Aether wiki as a hostile mob. Commonly associated with Slider's dungeon path.",
-      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/0/0f/Display_Sentry_Guardian.png/revision/latest/scale-to-width-down/150?cb=20180126123038",
+      "image": "assets/mobs/rendered/aether/sentry.png",
       "tags": [
         "hostile",
         "aether",
@@ -384,7 +384,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a hostile mob. Approach suspicious chests carefully in dungeon areas.",
-      "image": "https://static.wikia.nocookie.net/aether_gamepedia_en/images/0/03/Display_Mimic.png/revision/latest/scale-to-width-down/150?cb=20180126123029",
+      "image": "assets/mobs/rendered/aether/mimic.png",
       "tags": [
         "hostile",
         "aether",
@@ -402,7 +402,7 @@
       "behavior": "Hostile fire servant connected to the Sun Spirit encounter.",
       "drops": [],
       "notes": "Listed by the Aether wiki as a hostile mob. Expect fire pressure around Gold Dungeon combat.",
-      "image": "https://wiki.craftland.org/w/images/a/a2/Sunspirit.png",
+      "image": "assets/mobs/rendered/aether/fire_minion.png",
       "tags": [
         "hostile",
         "aether",
@@ -427,7 +427,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a boss mob. Can only be fought intentionally in its dungeon arena.",
-      "image": "https://aether.wiki.gg/images/thumb/SliderActive_Render.png/150px-SliderActive_Render.png?e8a4a5",
+      "image": "assets/mobs/rendered/aether/slider.png",
       "tags": [
         "boss",
         "aether",
@@ -451,7 +451,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a boss mob. Usually challenged after collecting enough Victory Medals from Valkyries.",
-      "image": "https://aether.wiki.gg/images/thumb/Valkyrie_Queen_Render.png/150px-Valkyrie_Queen_Render.png?63387a",
+      "image": "assets/mobs/rendered/aether/valkyrie_queen.png",
       "tags": [
         "boss",
         "aether",
@@ -475,7 +475,7 @@
         }
       ],
       "notes": "Listed by the Aether wiki as a boss mob. Fire resistance and careful arena movement are valuable.",
-      "image": "https://aether.wiki.gg/images/Modern_Sun_Spirit.png",
+      "image": "assets/mobs/rendered/aether/sun_spirit.png",
       "tags": [
         "boss",
         "aether",

@@ -309,7 +309,7 @@
         }
       ],
       "notes": "Tamed if hatched from a rotten egg. Will defend its owner with its death gaze.",
-      "image": "https://static.wikia.nocookie.net/ice-and-fire-mod/images/a/ae/Cockatrice_Male_and_Female.png",
+      "image": "assets/mobs/rendered/aether/cockatrice.png",
       "tags": [
         "hostile",
         "tameable"
